@@ -6,9 +6,9 @@ archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
-prePushFailures: 0
+prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 1, usable-at-360px: 1 }
 ---
 
 # Plan: biologie-pflanzen, first version
@@ -235,7 +235,7 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Zeichnungen in Auftrag geben (Fable-Agent, SVG, CC BY-SA 4.0): Pflanze mit Organen, Lebenskreis-Stationen; Foto der ganzen Pflanze oder Zeichnung; Dateiseiten der Fotos öffnen, Bilder ansehen, Nachweis in src/images. Zeigt: Bildbasis für Seite 1.
+- [x] Zeichnungen in Auftrag geben (Fable-Agent, SVG, CC BY-SA 4.0): Pflanze mit Organen, Lebenskreis-Stationen; Foto der ganzen Pflanze oder Zeichnung; Dateiseiten der Fotos öffnen, Bilder ansehen, Nachweis in src/images. Zeigt: Bildbasis für Seite 1.
 - [ ] Musterseite Pflanzenorgane (Kapitel 1): Einstieg-Vermutung, labelled-figure mit Datenfile pflanzenteile.yaml, matching, true-false mit Grund, Komponente Lebenskreis (Stufe 1). Zeigt die Pflanze zum Zerlegen und den ersten Teil des Lebenskreises.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix

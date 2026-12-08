@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Bau der Pflanze und der Blüte
 summary: Du lernst die Organe einer Blütenpflanze kennen, zerlegst eine Blüte und verfolgst den Weg des Pollens.
-pages: [bluete-und-bestaeubung]
+pages: [pflanzenorgane, bluete-und-bestaeubung]

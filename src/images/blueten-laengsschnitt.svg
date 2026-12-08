@@ -5,7 +5,7 @@
   <defs>
     <g id="haelfte">
       <!-- Kronblatt -->
-      <path d="M 334 432 C 250 430 90 380 70 250 C 60 165 130 105 192 150 C 262 200 322 330 348 422 Z" fill="#E58FB2"/>
+      <path d="M 334 432 C 250 430 90 380 70 250 C 60 165 130 105 192 150 C 236 182 304 336 340 428 Z" fill="#E58FB2"/>
       <path d="M 320 410 C 250 370 170 300 130 215" fill="none" stroke-width="2" stroke-dasharray="2 9"/>
       <!-- Kelchblatt -->
       <path d="M 336 442 C 290 440 228 470 186 524 C 252 530 322 504 352 466 Z" fill="#4F8F3A"/>
@@ -13,25 +13,25 @@
       <!-- Staubfäden -->
       <g fill="none">
         <path d="M 334 430 C 302 382 262 334 242 296" stroke-width="12"/>
-        <path d="M 350 432 C 337 362 317 296 302 246" stroke-width="12"/>
+        <path d="M 356 432 C 346 362 328 296 314 246" stroke-width="12"/>
         <path d="M 334 430 C 302 382 262 334 242 296" stroke="#F2D95C" stroke-width="6"/>
-        <path d="M 350 432 C 337 362 317 296 302 246" stroke="#F2D95C" stroke-width="6"/>
+        <path d="M 356 432 C 346 362 328 296 314 246" stroke="#F2D95C" stroke-width="6"/>
       </g>
       <!-- Staubbeutel -->
       <g transform="rotate(-28 232 272)">
         <ellipse cx="232" cy="272" rx="17" ry="27" fill="#E8903A"/>
         <path d="M 232 247 L 232 297" fill="none" stroke-width="2"/>
       </g>
-      <g transform="rotate(-14 296 220)">
-        <ellipse cx="296" cy="220" rx="17" ry="27" fill="#E8903A"/>
-        <path d="M 296 195 L 296 245" fill="none" stroke-width="2"/>
+      <g transform="rotate(-14 308 220)">
+        <ellipse cx="308" cy="220" rx="17" ry="27" fill="#E8903A"/>
+        <path d="M 308 195 L 308 245" fill="none" stroke-width="2"/>
       </g>
       <!-- Pollen -->
       <g fill="#F2C400" stroke-width="1.5">
         <circle cx="222" cy="262" r="4"/><circle cx="238" cy="284" r="4"/><circle cx="226" cy="282" r="4"/><circle cx="240" cy="262" r="4"/>
         <circle cx="206" cy="246" r="4"/><circle cx="252" cy="244" r="4"/>
-        <circle cx="288" cy="210" r="4"/><circle cx="303" cy="230" r="4"/><circle cx="290" cy="232" r="4"/><circle cx="303" cy="208" r="4"/>
-        <circle cx="276" cy="188" r="4"/><circle cx="316" cy="186" r="4"/>
+        <circle cx="300" cy="210" r="4"/><circle cx="315" cy="230" r="4"/><circle cx="302" cy="232" r="4"/><circle cx="315" cy="208" r="4"/>
+        <circle cx="288" cy="188" r="4"/><circle cx="328" cy="186" r="4"/>
       </g>
     </g>
   </defs>
@@ -46,7 +46,7 @@
     <!-- Griffel -->
     <rect x="392" y="168" width="16" height="170" fill="#A9CF7A"/>
     <!-- Fruchtknoten -->
-    <ellipse cx="400" cy="392" rx="58" ry="68" fill="#A9CF7A"/>
+    <ellipse cx="400" cy="392" rx="64" ry="68" fill="#A9CF7A"/>
     <ellipse cx="400" cy="390" rx="39" ry="44" fill="#F4F8E6" stroke-width="2.5"/>
     <!-- Samenanlagen -->
     <g transform="rotate(-8 382 392)"><ellipse cx="382" cy="392" rx="13" ry="21" fill="#8A5A2B" stroke-width="2.5"/></g>

@@ -12,7 +12,7 @@ blocks:
         alt: Eine Honigbiene sitzt an langen, hellen Staubblättern einer Blüte. An ihrem Hinterbein hängt ein gelber, runder Klumpen.
         caption: Eine Honigbiene an einer Blüte. Der gelbe Klumpen hängt an ihrem Hinterbein.
         source: https://commons.wikimedia.org/wiki/File:Honey_bee_collecting_nectar.jpg
-        licence: CC BY-SA 4.0, Prasan Shrestha, Ausschnitt nicht verändert, nur verkleinert
+        licence: CC BY-SA 4.0, Prasan Shrestha, nur verkleinert
       - type: single-choice
         id: gelber-klumpen
         text: Was ist der gelbe Klumpen am Bein der Biene?
@@ -32,26 +32,200 @@ blocks:
         explanation: Pollen ist der Blütenstaub. Er entsteht in den Staubblättern, und die Biene trägt ihn von Blüte zu Blüte.
   - type: section
     id: erklaerung
-    title: So ist eine Blüte gebaut
+    title: Wie eine Blüte gebaut ist und was der Pollen tut
+    blocks:
+      - type: section
+        id: bau
+        title: Der Bau der Blüte
+        blocks:
+          - type: text
+            text: |
+              Eine Blüte dient der Fortpflanzung. Der weibliche Teil sitzt in der Mitte: das **Fruchtblatt**. Darum
+              stehen die männlichen Teile, die **Staubblätter**. Außen liegen die bunten **Kronblätter** und die
+              grünen **Kelchblätter**.
+          - type: labelled-figure
+            image: images/blueten-laengsschnitt.svg
+            alt: "Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8) mit je einer Eizelle."
+            caption: Eine Blüte, der Länge nach aufgeschnitten.
+            legend: true
+            labels:
+              - { marker: "1", x: 32.8, y: 81.7, text: Kelchblatt }
+              - { marker: "2", x: 18.8, y: 41.7, text: Kronblatt }
+              - { marker: "3", x: 29, y: 45.3, text: Staubbeutel (bildet den Pollen) }
+              - { marker: "4", x: 64.6, y: 59.9, text: Staubfaden }
+              - { marker: "5", x: 50, y: 25, text: Narbe (fängt den Pollen auf) }
+              - { marker: "6", x: 50, y: 41.7, text: Griffel }
+              - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten }
+              - { marker: "8", x: 47.5, y: 65, text: Samenanlage (mit der Eizelle) }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+          - type: definition
+            term: Staubblatt
+            explanation: Der männliche Teil der Blüte. Der Staubbeutel an seiner Spitze bildet den Pollen.
+          - type: definition
+            term: Fruchtblatt
+            explanation: Der weibliche Teil der Blüte. Es besteht aus Narbe, Griffel und Fruchtknoten.
+          - type: definition
+            term: Samenanlage
+            explanation: Ein kleiner Körper im Fruchtknoten. In ihm liegt die Eizelle. Aus der Samenanlage wird später der Samen.
+      - type: section
+        id: bestaeubung
+        title: Bestäubung durch Insekt oder Wind
+        blocks:
+          - type: text
+            text: |
+              Der **Pollen** muss auf die **Narbe** einer Blüte derselben Art kommen. Dieses Übertragen heißt
+              **Bestäubung**. Die Pflanze kann nicht laufen, darum helfen Tiere oder der Wind.
+          - type: table
+            caption: Insektenblüte und Windblüte im Vergleich
+            header: ["Merkmal", "Insektenblüte", "Windblüte"]
+            rowHeaders: true
+            rows:
+              - ["Kronblätter", "groß und bunt", "klein, unauffällig oder ganz ohne"]
+              - ["Duft und Nektar", "ja, sie locken Insekten an", "nein"]
+              - ["Pollen", "klebrig, wenig", "trocken, leicht und sehr viel"]
+              - ["Narbe", "klein und klebrig", "groß und federig, fängt Pollen aus der Luft"]
+              - ["Beispiele", "Kirsche, Raps, Apfel", "Hasel, Gräser, Roggen"]
+          - type: figure
+            image: images/haselkaetzchen.jpg
+            alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
+            caption: Ein Haselstrauch im Frühjahr. Die vielen Kätzchen hängen locker an den Zweigen.
+            source: https://commons.wikimedia.org/wiki/File:Ehrenbach,_hazel_catkins.jpg
+            licence: CC0 1.0, Gerda Arendt, nur verkleinert
+      - type: section
+        id: befruchtung
+        title: Von der Bestäubung zur Befruchtung
+        blocks:
+          - type: text
+            text: |
+              Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
+              den Griffel bis zur Samenanlage. Dort **verschmelzen** die Pollenzelle und die Eizelle. Das ist die
+              **Befruchtung**.
+          - type: labelled-figure
+            image: images/pollenschlauch.svg
+            alt: "Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4)."
+            caption: Der Weg des Pollens, stark vereinfacht.
+            legend: true
+            labels:
+              - { marker: "1", x: 55.6, y: 18, text: Narbe mit Pollenkorn }
+              - { marker: "2", x: 50, y: 41.7, text: Pollenschlauch im Griffel }
+              - { marker: "3", x: 43.1, y: 80.8, text: Samenanlage }
+              - { marker: "4", x: 50, y: 75, text: Eizelle }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+          - type: definition
+            term: Befruchtung
+            explanation: Die Pollenzelle und die Eizelle verschmelzen. Danach kann aus der Samenanlage ein Samen werden.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: blueten-teile-benennen
+        text: Benenne die Teile der Blüte. Ordne jede Nummer dem richtigen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/blueten-laengsschnitt.svg
+            alt: "Längsschnitt durch eine Blüte mit acht Nummern: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage."
+            legend: false
+            labels:
+              - { marker: "1", x: 32.8, y: 81.7, text: Kelchblatt }
+              - { marker: "2", x: 18.8, y: 41.7, text: Kronblatt }
+              - { marker: "3", x: 29, y: 45.3, text: Staubbeutel }
+              - { marker: "4", x: 64.6, y: 59.9, text: Staubfaden }
+              - { marker: "5", x: 50, y: 25, text: Narbe }
+              - { marker: "6", x: 50, y: 41.7, text: Griffel }
+              - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten }
+              - { marker: "8", x: 47.5, y: 65, text: Samenanlage }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Staubbeutel und Staubfaden gehören zum Staubblatt. Narbe, Griffel und Fruchtknoten gehören zum Fruchtblatt.
+      - type: matching
+        id: blueten-teile-aufgaben
+        text: Was macht dieser Teil der Blüte? Verbinde jeden Teil mit seiner Aufgabe.
+        pairs:
+          - { left: Kronblatt, right: lockt Insekten an }
+          - { left: Staubbeutel, right: bildet den Pollen }
+          - { left: Narbe, right: fängt den Pollen auf }
+          - { left: Fruchtknoten, right: umschließt die Samenanlagen }
+          - { left: Kelchblatt, right: schützt die Knospe }
+        explanation: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
+      - type: ordering
+        id: weg-des-pollens
+        text: "Bringe den Weg des Pollens in die richtige Reihenfolge: vom Staubbeutel bis zur Eizelle."
+        items:
+          - Der Pollen entsteht im Staubbeutel.
+          - Ein Insekt oder der Wind trägt den Pollen weg.
+          - Der Pollen bleibt auf der Narbe einer Blüte derselben Art hängen.
+          - Der Pollenschlauch wächst durch den Griffel nach unten.
+          - Die Pollenzelle verschmilzt mit der Eizelle.
+        explanation: Die Bestäubung endet auf der Narbe. Die Befruchtung kommt erst am Ende.
+      - type: single-choice
+        id: bestaeubung-oder-befruchtung
+        text: Was ist Bestäubung?
+        options:
+          - text: Der Pollen kommt auf die Narbe einer Blüte.
+            correct: true
+            info: Bei der Bestäubung wird nur der Pollen übertragen, durch ein Tier oder den Wind.
+          - text: Die Pollenzelle und die Eizelle verschmelzen.
+            correct: false
+            info: Das ist die Befruchtung. Sie kommt erst nach der Bestäubung, im Fruchtknoten.
+          - text: Aus der Blüte wird eine Frucht.
+            correct: false
+            info: Das geschieht erst nach der Befruchtung. Dann wächst der Fruchtknoten zur Frucht.
+          - text: Eine Biene sammelt Nektar.
+            correct: false
+            info: Nektar ist Futter für das Insekt. Für die Pflanze zählt nur, dass dabei Pollen an der Biene hängen bleibt.
+        explanation: Bestäubung und Befruchtung sind zwei Schritte nacheinander.
+      - type: single-choice
+        id: hasel-bestaeubung
+        text: Wie werden die Blüten des Haselstrauchs bestäubt?
+        material:
+          - type: figure
+            image: images/haselkaetzchen.jpg
+            alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
+            caption: Die Haselkätzchen im Frühjahr.
+            source: https://commons.wikimedia.org/wiki/File:Ehrenbach,_hazel_catkins.jpg
+            licence: CC0 1.0, Gerda Arendt, nur verkleinert
+        options:
+          - text: Durch den Wind
+            correct: true
+            info: Die Kätzchen schütteln viel trockenen, leichten Pollen in die Luft. Im Frühjahr fliegen noch kaum Insekten.
+          - text: Durch Bienen
+            correct: false
+            info: Die Haselblüten haben keine bunten Blütenblätter und keinen Nektar. Bienen finden dort wenig.
+          - text: Durch Schmetterlinge
+            correct: false
+            info: Schmetterlinge suchen Nektar, und der fehlt der Hasel. Außerdem sind im Winter und Frühjahr kaum welche unterwegs.
+        explanation: Wer keine Insekten anlockt, braucht viel Pollen, der leicht ist und weit fliegt. Das passt zur Windblüte.
+      - type: true-false
+        id: bunt-noetig
+        text: "Eine Blüte muss bunt sein, sonst kann sie nicht bestäubt werden."
+        answer: false
+        explanation: Windblüten wie die der Gräser und der Hasel sind klein und unauffällig. Sie brauchen keine Farbe, weil der Wind den Pollen trägt.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
     blocks:
       - type: text
-        text: |
-          Eine Blüte dient der Fortpflanzung der Pflanze. In der Mitte sitzt der weibliche Teil, das **Fruchtblatt**.
-          Darum stehen die männlichen Teile, die **Staubblätter**. Außen schützen die **Kronblätter** und die
-          **Kelchblätter** die Blüte.
-      - type: labelled-figure
-        image: images/blueten-laengsschnitt.svg
-        alt: "Längsschnitt durch eine Blüte. 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage."
-        caption: Eine Blüte, der Länge nach aufgeschnitten.
-        legend: true
-        labels:
-          - { marker: "1", x: 50, y: 50, text: Kelchblatt }
-          - { marker: "2", x: 50, y: 50, text: Kronblatt }
-          - { marker: "3", x: 50, y: 50, text: Staubbeutel }
-          - { marker: "4", x: 50, y: 50, text: Staubfaden }
-          - { marker: "5", x: 50, y: 50, text: Narbe }
-          - { marker: "6", x: 50, y: 50, text: Griffel }
-          - { marker: "7", x: 50, y: 50, text: Fruchtknoten }
-          - { marker: "8", x: 50, y: 50, text: Samenanlage }
-        source: eigene Zeichnung
-        licence: CC-BY-SA-4.0
+        text: Du kennst jetzt den Bau der Blüte und den Weg des Pollens. Im Lebenskreis kommt die Bestäubung dazu.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 3
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft), 3. Bestäubung (jetzt neu),
+          4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).

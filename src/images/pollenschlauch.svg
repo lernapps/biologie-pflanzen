@@ -7,8 +7,8 @@
     <!-- Fruchtknoten außen -->
     <ellipse cx="400" cy="455" rx="160" ry="112" fill="#A9CF7A"/>
     <!-- Griffel außen -->
-    <rect x="362" y="120" width="76" height="244" fill="#A9CF7A"/>
-    <rect x="363.5" y="346" width="73" height="28" fill="#A9CF7A" stroke="none"/>
+    <rect x="362" y="120" width="76" height="227" fill="#A9CF7A"/>
+    <rect x="363.5" y="340" width="73" height="34" fill="#A9CF7A" stroke="none"/>
     <!-- Hohlraum im Fruchtknoten -->
     <ellipse cx="400" cy="455" rx="128" ry="85" fill="#F4F8E6"/>
     <!-- Kanal im Griffel -->

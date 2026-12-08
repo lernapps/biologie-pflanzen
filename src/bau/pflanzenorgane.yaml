@@ -1,0 +1,121 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Pflanzenorgane
+description: "Wurzel, Sprossachse, Blatt und Blüte benennen und ihre Aufgaben erklären."
+competencies: [pflanzenorgane]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was wäre, wenn die Wurzel fehlt?
+    blocks:
+      - type: single-choice
+        id: wurzel-ab
+        text: Du schneidest bei einer Kressepflanze die Wurzel ab und stellst die Pflanze ins Licht. Was passiert wahrscheinlich?
+        options:
+          - text: Die Pflanze welkt nach kurzer Zeit.
+            correct: true
+            info: Ohne Wurzel kann die Pflanze kein Wasser mehr aufnehmen. Die Blätter verlieren Wasser und werden schlaff.
+          - text: Die Pflanze wächst ganz normal weiter.
+            correct: false
+            info: Das gelingt nicht. Die Wurzel nimmt das Wasser auf, das die Pflanze zum Leben braucht.
+          - text: Die Pflanze bildet sofort Blüten.
+            correct: false
+            info: Blüten bilden sich nicht schneller. Ohne Wasser sterben die Teile der Pflanze eher ab.
+        explanation: Die Wurzel gehört zu den Organen der Pflanze. Jedes Organ hat eine Aufgabe, die die Pflanze nicht entbehren kann.
+  - type: section
+    id: erklaerung
+    title: Die Organe einer Blütenpflanze
+    blocks:
+      - type: text
+        text: |
+          Eine **Samenpflanze** wie die Kresse hat vier Organe: die **Wurzel**, die **Sprossachse** (der Stängel),
+          die **Blätter** und die **Blüte**. Ein **Organ** ist ein Teil des Körpers mit einer bestimmten Aufgabe.
+      - type: labelled-figure
+        image: images/pflanze-organe.svg
+        alt: "Eine ganze Blütenpflanze, im Boden aufgeschnitten gezeigt. Über der Erde trägt die grüne Sprossachse (3) oben eine rosa Blüte (1) und an den Seiten vier grüne Blätter (2). Unter der Erdlinie wächst die dicke Hauptwurzel (4) nach unten, von ihr zweigen dünnere Seitenwurzeln (5) ab."
+        caption: Eine Blütenpflanze, im Boden aufgeschnitten.
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 15, text: Blüte }
+          - { marker: "2", x: 38.7, y: 53.1, text: Blatt }
+          - { marker: "3", x: 50, y: 43.7, text: Sprossachse }
+          - { marker: "4", x: 50, y: 74.2, text: Hauptwurzel }
+          - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: table
+        caption: Die Organe und ihre Aufgaben
+        header: ["Organ", "Aufgabe"]
+        rowHeaders: true
+        rows:
+          - ["Wurzel", "hält die Pflanze im Boden fest und nimmt Wasser mit Mineralstoffen auf"]
+          - ["Sprossachse", "trägt Blätter und Blüten und leitet Wasser nach oben"]
+          - ["Blatt", "stellt mit Licht Traubenzucker her"]
+          - ["Blüte", "dient der Fortpflanzung"]
+      - type: note
+        title: Woher bekommt die Pflanze ihre Nahrung?
+        blocks:
+          - type: text
+            text: |
+              Aus dem Boden kommen Wasser und Mineralstoffe. Den Traubenzucker, den die Pflanze als Nahrung braucht,
+              stellt sie im Blatt selbst her.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: organe-benennen
+        text: Benenne die Teile der Pflanze. Ordne jede Nummer dem richtigen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/pflanze-organe.svg
+            alt: "Eine Blütenpflanze im Boden mit fünf Nummern: 1 Blüte, 2 Blatt, 3 Sprossachse, 4 Hauptwurzel, 5 Seitenwurzel."
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 15, text: Blüte }
+              - { marker: "2", x: 38.7, y: 53.1, text: Blatt }
+              - { marker: "3", x: 50, y: 43.7, text: Sprossachse }
+              - { marker: "4", x: 50, y: 74.2, text: Hauptwurzel }
+              - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
+      - type: matching
+        id: organe-aufgaben
+        text: Was macht dieses Organ? Verbinde jedes Organ mit seiner Aufgabe.
+        pairs:
+          - { left: Wurzel, right: nimmt Wasser auf und hält die Pflanze fest }
+          - { left: Sprossachse, right: trägt Blätter und Blüten }
+          - { left: Blatt, right: stellt Traubenzucker her }
+          - { left: Blüte, right: dient der Fortpflanzung }
+        explanation: Der Bau passt zur Aufgabe. Die Wurzel verzweigt sich im Boden, das Blatt ist flach und fängt viel Licht.
+      - type: true-false
+        id: nahrung-aus-dem-boden
+        text: "Eine Pflanze holt ihre ganze Nahrung aus dem Boden."
+        answer: false
+        explanation: Aus dem Boden kommen Wasser und Mineralstoffe. Den Traubenzucker stellt die Pflanze im Blatt mit Licht selbst her.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kennst jetzt die Organe der Pflanze. Der Lebenskreis beginnt mit der Pflanze.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 1
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung (kommt noch),
+          4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
