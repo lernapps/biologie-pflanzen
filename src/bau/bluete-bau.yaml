@@ -36,7 +36,7 @@ blocks:
             text: |
               Auf der letzten Seite hast du die Blüte als Organ kennengelernt. Mit ihr pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
               Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
-              Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum herum stehen die **Staubblätter**. Sie bilden
+              Es besteht aus Narbe, Griffel und Fruchtknoten. Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum herum stehen die **Staubblätter**. Sie bestehen aus Staubfaden und Staubbeutel und bilden
               den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
               **Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
           - type: definition
@@ -49,28 +49,38 @@ blocks:
             term: Samenanlage
             explanation: Ein kleiner Körper im Fruchtknoten. In ihm liegt die Eizelle, die weibliche Zelle. Aus der Samenanlage wird später der Samen.
           - type: labelled-figure
-            image: images/blueten-laengsschnitt.svg
-            alt: "Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8)."
-            caption: Eine Blüte. Das Bild zeigt sie der Länge nach durchgeschnitten. Im 3D-Modell blendest du mit dem Augen-Symbol Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere.
+            image: images/bluete-3d.jpg
+            alt: "Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, offene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1)."
+            caption: Eine Blüte als 3D-Modell. Klicke auf „3D-Modell laden“ und drehe sie. Mit dem Augen-Symbol blendest du Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere.
             legend: true
             labels:
-              - { marker: "1", x: 32.8, y: 81.7, node: Kelchblatt, text: Kelchblatt }
-              - { marker: "2", x: 18.8, y: 41.7, node: Kronblatt, text: Kronblatt }
-              - {
-                  marker: "3",
-                  x: 29,
-                  y: 45.3,
-                  node: Staubbeutel,
-                  text: "Staubbeutel (Teil des Staubblatts, bildet den Pollen)",
-                }
-              - { marker: "4", x: 64.6, y: 59.9, node: Staubfaden, text: Staubfaden (Teil des Staubblatts) }
-              - { marker: "5", x: 50, y: 25, node: Narbe, text: "Narbe (Teil des Fruchtblatts, fängt den Pollen auf)" }
-              - { marker: "6", x: 50, y: 41.7, node: Griffel, text: Griffel (Teil des Fruchtblatts) }
-              - { marker: "7", x: 56.5, y: 65, node: Fruchtknoten, text: Fruchtknoten (Teil des Fruchtblatts) }
-              - { marker: "8", x: 47.5, y: 65, node: Samenanlage, text: Samenanlage (mit der Eizelle) }
+              - { marker: "1", x: 45.4, y: 62.2, node: Kelchblatt, text: Kelchblatt }
+              - { marker: "2", x: 33.3, y: 55, node: Kronblatt, text: Kronblatt }
+              - { marker: "3", x: 35.8, y: 24.7, node: Staubbeutel, text: Staubbeutel }
+              - { marker: "4", x: 42.5, y: 28.9, node: Staubfaden, text: Staubfaden }
+              - { marker: "5", x: 50, y: 16.4, node: Narbe, text: Narbe }
+              - { marker: "6", x: 50.2, y: 26, node: Griffel, text: Griffel }
+              - { marker: "7", x: 44.3, y: 42.2, node: Fruchtknoten, text: Fruchtknoten }
+              - { marker: "8", x: 52.5, y: 40.9, node: Samenanlage, text: Samenanlage }
             source: eigene Zeichnung
             licence: CC BY-SA 4.0, Oliver Jägle
             model: models/bluete.glb
+          - type: labelled-figure
+            image: images/blueten-laengsschnitt.svg
+            alt: "Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8)."
+            caption: Dieselbe Blüte als Zeichnung, der Länge nach durchgeschnitten.
+            legend: true
+            labels:
+              - { marker: "1", x: 32.8, y: 81.7, text: Kelchblatt }
+              - { marker: "2", x: 18.8, y: 41.7, text: Kronblatt }
+              - { marker: "3", x: 29, y: 45.3, text: Staubbeutel }
+              - { marker: "4", x: 64.6, y: 59.9, text: Staubfaden }
+              - { marker: "5", x: 50, y: 25, text: Narbe }
+              - { marker: "6", x: 50, y: 41.7, text: Griffel }
+              - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten }
+              - { marker: "8", x: 47.5, y: 65, text: Samenanlage }
+            source: eigene Zeichnung
+            licence: CC BY-SA 4.0, Oliver Jägle
           - type: definition
             term: Pollen
             explanation: Der gelbe Blütenstaub. Er entsteht im Staubbeutel.

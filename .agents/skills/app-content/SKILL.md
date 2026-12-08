@@ -97,7 +97,7 @@ Wiederholungsseite.
 - Nicht gefunden: Kokosnuss, Springkraut, Kartoffelknolle (Foto gesehen, aber unübersichtlich), Pollen-REM (Download
   scheiterte). Fotos der Wikimedia-Dateien prüfen: Der Titel kann täuschen (eine „Strawberry Runners“-Datei war ein
   Konzertfoto).
-- 3D: noch keins; die Blüte-Seite würde mit dem 3D-Betrachter deutlich besser (gemeldet).
+- 3D: `src/models/bluete.glb` (eigenes Modell, Nachweis `src/models/bluete.yaml`) auf `bau/bluete-bau` als `labelled-figure` mit `model`. Poster ist ein Rendering der ersten Ansicht (`images/bluete-3d.jpg`), die Marker-Positionen x, y gelten dafür und bestimmen im Betrachter, an welchem Punkt des Teils der Marker sitzt. Legendentexte kurz halten (nur der Name des Teils); die Zeichnung des Längsschnitts steht als zweite Abbildung darunter. Die Namen der Teile (`node`) sind die Gruppen im Modell: Kelchblatt, Kronblatt, Staubbeutel, Staubfaden, Narbe, Griffel, Fruchtknoten, Samenanlage.
 
 ## Sources
 

@@ -74,10 +74,10 @@ blocks:
             caption: Der Weg des Pollens, stark vereinfacht.
             legend: true
             labels:
-              - { marker: "1", x: 45.8, y: 8.3, text: "Pollenkorn (gelb, liegt auf der Narbe)" }
-              - { marker: "2", x: 50, y: 41.7, text: Pollenschlauch im Griffel }
+              - { marker: "1", x: 45.8, y: 8.3, text: Pollenkorn }
+              - { marker: "2", x: 50, y: 41.7, text: Pollenschlauch }
               - { marker: "3", x: 43.1, y: 80.8, text: Samenanlage }
-              - { marker: "4", x: 50, y: 75, text: Eizelle (am Ende des Schlauchs trifft die männliche Zelle auf sie) }
+              - { marker: "4", x: 50, y: 75, text: Eizelle }
             source: eigene Zeichnung
             licence: CC BY-SA 4.0, Oliver Jägle
           - type: definition
