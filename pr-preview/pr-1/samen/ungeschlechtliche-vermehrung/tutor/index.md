@@ -75,10 +75,10 @@ Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber au
 
 Wege ohne Samen, ihr Bau und warum er passt:
 - Weg | Bau, Aufgabe und Grund
-- Ausläufer (Erdbeere) | Lang, dünn, wächst über den Boden. Weil er am Boden entlangläuft, erreicht er neue Stellen. Dort bildet er Wurzeln, und eine Tochterpflanze wächst. Solange die Verbindung besteht, bekommt sie Wasser und Nahrung von der Mutter.
-- Knolle (Kartoffel) | Ein dicker Teil im Boden, voll mit Vorrat. Weil sie Vorrat enthält, kann aus einem ihrer Augen ein neuer Trieb wachsen, auch ohne Blätter.
+- Ausläufer (Erdbeere) | Lang, dünn, wächst über den Boden. Weil er dünn ist, braucht er wenig Material und kann weit wachsen. Weil er am Boden entlangläuft, erreicht er neue Stellen. Dort bildet er Wurzeln, und eine Tochterpflanze wächst. Solange die Verbindung besteht, bekommt sie Wasser und Nahrung von der Mutter.
+- Knolle (Kartoffel) | Ein dicker Teil im Boden, voll mit Vorrat, mit Augen (kleine Knospen). Weil sie Vorrat enthält, kann aus einem ihrer Augen ein neuer Trieb wachsen, auch ohne Blätter.
 - Brutblatt (Kalanchoe) | Winzige Pflänzchen am Blattrand mit eigenen Blättchen. Weil sie schon fertig gebaut sind, wachsen sie an, wenn sie abfallen.
-- Steckling (Geranie, Weide) | Ein abgeschnittener Trieb. Weil Pflanzen aus einem Stück neue Wurzeln bilden können, wächst er zu einer neuen Pflanze.
+- Steckling (Geranie, Weide) | Ein abgeschnittener Trieb. Weil er Wasser und Vorrat enthält, kann er an der Schnittstelle neue Wurzeln bilden, bis er selbst Wasser aufnimmt. Dann wächst er zu einer neuen Pflanze.
 
 Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett. Bildunterschrift: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
 

@@ -44,7 +44,7 @@ Verstehen, wie Früchte und Samen durch Wind, Wasser und Tiere verbreitet werden
 ### Die Pusteblume genau ansehen
 
 Sieh dir die Pusteblume an: Jedes weiße Schirmchen hängt an einer winzigen Frucht. Wo hängt es, wie sind die
-Haare angeordnet, und wie schwer ist so eine Frucht wohl? Gleich siehst du, wie auch andere Früchte gebaut sind.
+Haare angeordnet, und wie groß ist so eine Frucht wohl im Vergleich zum Schirm? Gleich siehst du, wie auch andere Früchte gebaut sind.
 
 Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund. Bildunterschrift: Eine Pusteblume. Jedes weiße Schirmchen trägt eine kleine Frucht.
 
@@ -53,7 +53,7 @@ Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, wei
 #### Frucht und Samen
 
 Auf der letzten Seite war die Befruchtung der Schluss. Danach wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
-Samenanlage geworden ist. Eine Frucht ist nicht nur Obst: Auch kleine, trockene Früchte mit Flügel oder
+Samenanlage geworden ist. Die Frucht schützt die Samen, bis sie reif sind, wie eine Verpackung, und hilft oft bei ihrer Reise. Eine Frucht ist nicht nur Obst: Auch kleine, trockene Früchte mit Flügel oder
 Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebenfalls eine Frucht.
 
 - **Frucht**: Sie entsteht aus dem Fruchtknoten der Blüte und umgibt die Samen.
@@ -71,6 +71,7 @@ Frucht und Bau, Weg der Verbreitung und warum er passt:
 - Schirm aus feinen Haaren (Löwenzahn) | Wind. Weil die Frucht winzig und der Schirm groß ist, fängt er viel Luft. Die Frucht schwebt weit.
 - Luftgefüllte, schwimmfähige Hülle (Kokosnuss, Seerose) | Wasser. Weil Luft leichter ist als Wasser, schwimmt die Frucht oder der Samen und treibt mit der Strömung.
 - Haken am Kopf (Klette) | Tiere. Weil die Haken sich im Fell verhaken, wird der Kopf mit den Früchten mitgetragen.
+- Schwere, harte Nuss (Hasel) | Tiere. Weil die Nuss schwer ist, trägt der Wind sie nicht. Eichhörnchen und Eichelhäher verstecken sie als Vorrat, und manche vergessen sie, dann können sie keimen.
 - Saftiges Fruchtfleisch mit hartem Kern (Kirsche) | Tiere. Weil sie lecker ist, wird sie gefressen. Der harte Kern übersteht die Verdauung, und der Samen kommt mit dem Kot weit entfernt wieder heraus.
 
 - **Verbreitung**: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
