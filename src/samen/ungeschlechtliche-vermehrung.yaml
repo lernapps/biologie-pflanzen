@@ -34,8 +34,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**: männliche Zelle
-              und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt ihren Eltern, ist aber nicht
+              Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**, denn dabei verbinden sich zwei Zellen: männliche Zelle
+              und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt der Pflanze, die den Pollen und die Eizelle geliefert hat, ist aber nicht
               ganz gleich.
           - type: text
             text: |
@@ -59,12 +59,6 @@ blocks:
         blocks:
           - type: text
             text: Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
-          - type: figure
-            image: images/brutblatt-kalanchoe.jpg
-            alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
-            caption: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
-            source: https://commons.wikimedia.org/wiki/File:Vivipary_in_Kalanchoe_daigremontiana.jpg
-            licence: CC BY-SA 3.0, Gmihail
           - type: labelled-figure
             image: images/erdbeere-auslaeufer.svg
             alt: "Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze."
@@ -76,7 +70,7 @@ blocks:
               - { marker: "3", x: 59, y: 47.7, text: Tochterpflanze }
               - { marker: "4", x: 58.5, y: 73.3, text: Wurzeln der Tochterpflanze }
             source: eigene Zeichnung
-            licence: CC-BY-SA-4.0
+            licence: CC BY-SA 4.0, Oliver Jägle
           - type: table
             caption: Wege der ungeschlechtlichen Vermehrung
             header: ["Weg", "So geht es", "Beispiel"]
@@ -86,6 +80,18 @@ blocks:
               - ["Brutblatt", "Kleine Pflänzchen am Blatt fallen ab und wurzeln", "Kalanchoe (Brutblatt)"]
               - ["Knolle", "Ein dicker Teil im Boden treibt neue Pflanzen aus", "Kartoffel"]
               - ["Steckling", "Ein abgeschnittener Trieb bildet Wurzeln", "Geranie, Weide"]
+          - type: figure
+            image: images/brutblatt-kalanchoe.jpg
+            alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
+            caption: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
+            source: https://commons.wikimedia.org/wiki/File:Vivipary_in_Kalanchoe_daigremontiana.jpg
+            licence: CC BY-SA 3.0, Gmihail
+          - type: definition
+            term: Knolle
+            explanation: Ein dicker Teil im Boden, in dem die Pflanze Vorräte speichert, zum Beispiel die Kartoffel. Aus den Augen wachsen neue Triebe.
+          - type: definition
+            term: Steckling
+            explanation: Ein abgeschnittener Trieb, der Wurzeln bildet und zu einer neuen Pflanze wird.
           - type: definition
             term: Ausläufer
             explanation: Ein langer, dünner Trieb, der über den Boden wächst. An ihm entstehen Tochterpflanzen.
@@ -153,7 +159,7 @@ blocks:
     title: Das hast du geschafft
     blocks:
       - type: text
-        text: Du kannst jetzt zwei Wege unterscheiden. Im Lebenskreis siehst du eine Abkürzung von der Pflanze zur neuen Pflanze.
+        text: Du kannst jetzt zwei Wege unterscheiden. Im Lebenskreis siehst du eine Abkürzung von der Pflanze zur neuen Pflanze. Als Nächstes geht es um die Keimung.
       - type: vue-component
         component: Lebenskreis
         props:

@@ -22,7 +22,7 @@ blocks:
             info: Zu viele Pflanzen auf einem Fleck wachsen schlecht.
           - text: Aus Früchten, die unter der Mutter liegen, wächst nie etwas.
             correct: false
-            info: Doch, einige keimen auch dort. Aber es bleibt eng.
+            info: Doch, einige wachsen auch dort an. Aber es bleibt eng.
           - text: Die Mutterpflanze würde die jungen Pflanzen auffressen.
             correct: false
             info: Pflanzen fressen nichts. Sie nehmen anderen nur Platz und Licht.
@@ -40,7 +40,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Nach der Befruchtung wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
+              Auf der letzten Seite war die Befruchtung der Schluss. Danach wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
               Samenanlage geworden ist. Eine Frucht ist nicht nur Obst: Auch kleine, trockene Früchte mit Flügel oder
               Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebenfalls eine Frucht.
           - type: definition
@@ -55,7 +55,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Fällt ein Samen direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum sind die meisten
+              Fällt eine Frucht direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum sind die meisten
               Früchte so gebaut, dass sie weit reisen: mit dem Wind, mit Wasser oder mit Tieren.
           - type: table
             caption: Drei Wege der Verbreitung
@@ -64,7 +64,7 @@ blocks:
             rows:
               - ["Wind", "leicht, mit Flügel oder Schirm", "Ahorn, Löwenzahn"]
               - ["Wasser", "schwimmt, Luft in der Hülle", "Kokosnuss, Seerose"]
-              - ["Tiere", "Haken am Fruchtstand oder saftig", "Klette, Kirsche"]
+              - ["Tiere", "Haken am Kopf mit den Früchten oder saftig", "Klette, Kirsche"]
           - type: definition
             term: Verbreitung
             explanation: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
@@ -106,7 +106,7 @@ blocks:
     blocks:
       - type: single-choice
         id: ohne-haare
-        text: "Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Windkanal fliegen. Was erwartest du?"
+        text: "Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Wind fliegen. Was erwartest du im Vergleich zu einer Haselnuss?"
         options:
           - text: Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss.
             correct: true
@@ -122,10 +122,14 @@ blocks:
         id: frucht-und-weg
         text: Du findest unbekannte Früchte. Wie werden sie wahrscheinlich verbreitet? Verbinde jede Beschreibung mit einem Weg.
         pairs:
-          - { left: sehr leicht und mit einem Haarschopf, right: Der Wind trägt sie }
-          - { left: kugelig mit vielen Haken und wächst am Wegrand, right: Sie bleibt im Fell hängen }
-          - { left: groß mit einer luftgefüllten Faserhülle und wächst am Strand, right: Sie schwimmt auf dem Wasser }
-          - { left: saftig und süß mit einem harten Kern, right: Ein Tier frisst sie }
+          - left: "sehr leicht und mit einem Haarschopf"
+            right: Der Wind trägt sie
+          - left: "kugelig mit vielen Haken und wächst am Wegrand"
+            right: Sie bleibt im Fell hängen
+          - left: "groß mit einer luftgefüllten, schwimmfähigen Hülle und wächst am Strand"
+            right: Sie schwimmt auf dem Wasser
+          - left: "saftig und süß mit einem harten Kern"
+            right: Ein Tier frisst sie
         explanation: Aus dem Bau einer Frucht kann man ihren Weg ablesen.
       - type: single-choice
         id: klette-weg
@@ -140,7 +144,7 @@ blocks:
           - text: Nichts, denn die Köpfe fallen immer direkt unter der Pflanze zu Boden.
             correct: false
             info: Die Haken sorgen dafür, dass sie hängen bleiben.
-        explanation: Haken sind eine Angepasstheit an die Verbreitung durch Tiere.
+        explanation: Haken sind eine Angepasstheit, ein Merkmal, das zum Weg der Verbreitung durch Tiere passt.
       - type: multiple-choice
         id: aussagen-frucht
         text: Welche Aussagen über Früchte stimmen?
@@ -173,7 +177,7 @@ blocks:
     title: Das hast du geschafft
     blocks:
       - type: text
-        text: Du weißt jetzt, wie Früchte und Samen reisen. Im Lebenskreis kommen Frucht und Samen und die Verbreitung dazu.
+        text: Du weißt jetzt, wie Früchte und Samen reisen. Im Lebenskreis kommen Frucht und Samen und die Verbreitung dazu. Es gibt aber auch einen Weg ohne Samen.
       - type: vue-component
         component: Lebenskreis
         props:

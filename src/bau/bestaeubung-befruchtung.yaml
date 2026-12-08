@@ -26,7 +26,7 @@ blocks:
           - text: Mehr Äpfel, weil das Netz die Blüten vor Regen schützt.
             correct: false
             info: Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
-          - text: Äpfel ohne Kerne, weil der Pollen fehlt.
+          - text: Äpfel ohne Samen (Kerne), weil der Pollen fehlt.
             correct: false
             info: Ohne Befruchtung wächst meist keine Frucht heran.
         explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
@@ -42,7 +42,7 @@ blocks:
             text: |
               Der **Pollen** (das gelbe Pulver) muss auf die **Narbe** (die klebrige Spitze des Fruchtblatts) einer
               Blüte derselben Pflanzenart kommen, also Kirsche auf Kirsche. Dieses Übertragen heißt **Bestäubung**.
-              Die Pflanze kann nicht laufen, darum helfen Tiere oder der Wind.
+              Die Pflanze kann nicht laufen, darum helfen Tiere oder der Wind. Du kennst Narbe und Pollen von der letzten Seite.
           - type: table
             caption: Insektenblüte und Windblüte im Vergleich
             header: ["Merkmal", "Insektenblüte", "Windblüte"]
@@ -56,7 +56,7 @@ blocks:
           - type: figure
             image: images/haselkaetzchen.jpg
             alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
-            caption: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. In ihnen sitzen die männlichen Blüten, sie streuen Pollen in den Wind.
+            caption: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie tragen viele kleine Blüten mit Staubblättern und streuen Pollen in den Wind.
             source: https://commons.wikimedia.org/wiki/File:Ehrenbach,_hazel_catkins.jpg
             licence: CC0 1.0, Gerda Arendt
       - type: section
@@ -66,7 +66,7 @@ blocks:
           - type: text
             text: |
               Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
-              den Griffel bis zur Samenanlage. Im Schlauch wandert die männliche Zelle nach unten. Sie trifft die Eizelle und
+              den Griffel bis zur Samenanlage. Im Pollenkorn steckt die männliche Zelle. Sie wandert im Schlauch nach unten. Sie trifft die Eizelle und
               verschmilzt mit ihr.
           - type: labelled-figure
             image: images/pollenschlauch.svg
@@ -79,10 +79,16 @@ blocks:
               - { marker: "3", x: 43.1, y: 80.8, text: Samenanlage }
               - { marker: "4", x: 50, y: 75, text: Eizelle (am Ende des Schlauchs trifft die männliche Zelle auf sie) }
             source: eigene Zeichnung
-            licence: CC-BY-SA-4.0
+            licence: CC BY-SA 4.0, Oliver Jägle
+          - type: definition
+            term: Pollenschlauch
+            explanation: Ein dünner Schlauch, der aus dem Pollenkorn wächst. Er führt durch den Griffel bis zur Samenanlage.
+          - type: definition
+            term: Windblüte
+            explanation: Eine Blüte, die der Wind bestäubt. Sie ist klein und hat viel leichten Pollen.
           - type: definition
             term: Befruchtung
-            explanation: Die männliche Zelle und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
+            explanation: Die männliche Zelle aus dem Pollen und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
   - type: section
     id: uebung
     title: Übungen
@@ -150,7 +156,7 @@ blocks:
     title: Das hast du geschafft
     blocks:
       - type: text
-        text: Du kennst jetzt die Bestäubung und die Befruchtung. Im Lebenskreis ist die Station Bestäubung und Befruchtung dazugekommen.
+        text: Du kennst jetzt die Bestäubung und die Befruchtung. Im Lebenskreis ist die Station Bestäubung und Befruchtung dazugekommen. Als Nächstes wird aus der Blüte eine Frucht.
       - type: vue-component
         component: Lebenskreis
         props:

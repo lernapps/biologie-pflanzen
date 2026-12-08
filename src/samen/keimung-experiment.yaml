@@ -40,9 +40,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Samenkorn ist trocken und ruht. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
-              **Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern.
-              Anfangs lebt der Keimling von den Reservestoffen im Samen.
+              Auch der Samen deines Kresse-Töpfchens vom Anfang war einmal trocken und ruhte. Damit er keimt, braucht er Wasser, Wärme und Luft. Ob er Licht braucht, ist von Art zu Art verschieden. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
+              **Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern, den ersten kleinen Blättern.
+              Anfangs lebt der Keimling von den Reservestoffen im Samen, das sind Vorräte, die der Samen mitbringt.
           - type: definition
             term: Keimling
             explanation: Die kleine junge Pflanze im Samen. Sie wächst bei der Keimung heraus.
@@ -192,14 +192,14 @@ blocks:
           - Der trockene Samen quillt mit Wasser auf.
           - Die Samenschale platzt, und die Keimwurzel kommt heraus.
           - Der Keimspross wächst nach oben, die Keimblätter entfalten sich.
-          - Die ersten richtigen Laubblätter wachsen.
+          - Die ersten richtigen Blätter (Laubblätter) wachsen.
         explanation: Zuerst kommt das Wasser, dann bricht die Wurzel heraus, danach wächst der Spross, und zuletzt wachsen die ersten Laubblätter.
   - type: section
     id: rueckblick
     title: Der Kreis ist geschlossen
     blocks:
       - type: text
-        text: Aus dem Samen ist wieder eine Pflanze geworden. Im Lebenskreis sind jetzt alle Stationen geschafft.
+        text: Aus dem Samen ist wieder eine Pflanze geworden, so wie dein Kresse-Töpfchen vom Anfang. Im Lebenskreis sind jetzt alle Stationen geschafft, und er beginnt wieder von vorn.
       - type: vue-component
         component: Lebenskreis
         props:
