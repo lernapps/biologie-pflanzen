@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=frucht-woraus`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=blueten-teile-benennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/bluete-bau/?via=tutor#frucht-woraus`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/bluete-bau/?via=tutor#blueten-teile-benennen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,19 +41,31 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die Teile einer Blüte benennen und ihre Aufgaben erklären.
 
-### Woraus wird die Frucht?
+### Eine Blüte genau ansehen
 
-- Aufgabe `frucht-woraus` (unten)
+Du kennst die Blüte schon als Organ der Pflanze. Sieh dir diese Blüte genau an: Welche Teile erkennst du?
+Wie sehen sie aus: groß oder klein, bunt oder grün, glatt oder klebrig? Du kannst sie drehen und Teile ausblenden.
 
-### So ist eine Blüte gebaut
+Bild: Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, offene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1). Bildunterschrift: Eine Blüte als 3D-Modell. Klicke auf „3D-Modell laden“ und drehe sie. Mit dem Augen-Symbol blendest du Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
 
-#### Der Bau der Blüte
+### So ist eine Blüte gebaut und wozu
 
-Auf der letzten Seite hast du die Blüte als Organ kennengelernt. Mit ihr pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
-Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
-Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum herum stehen die **Staubblätter**. Sie bilden
-den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
-**Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
+#### Jedes Teil hat einen Bau und eine Aufgabe
+
+Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Jedes Teil der Blüte
+ist so gebaut, dass es dabei hilft. Bau und Aufgabe passen zusammen, und die Tabelle sagt, warum.
+
+Die Teile der Blüte, ihr Bau und warum er passt:
+- Teil | Bau, Aufgabe und Grund
+- Kelchblatt | Klein, grün und fest, außen um die Knospe. Weil es fest ist wie ein Laubblatt, schützt es die junge Blüte wie eine Verpackung.
+- Kronblatt | Groß, bunt und oft duftend. Weil es auffällt wie ein Werbeschild, finden Insekten die Blüte von weitem. Sie kommen, und das nützt der Pflanze.
+- Staubfaden und Staubbeutel | Der dünne Faden trägt den Beutel hoch hinaus, der Beutel öffnet sich außen. Weil er offen und gut erreichbar ist, bleibt Pollen leicht an einem Insekt hängen.
+- Narbe | Die klebrige Spitze oben auf dem Griffel. Weil sie klebrig ist, bleibt Pollen daran hängen, wie an einem Klebestreifen.
+- Griffel | Ein langer, dünner Stiel. Weil er lang ist, sitzt die Narbe oben, wo Insekten und Wind sie erreichen. In ihm führt später der Weg zur Samenanlage nach unten.
+- Fruchtknoten | Bauchig und ringsum geschlossen, außen am Fruchtblatt unten. Weil er geschlossen ist, schützt er die Samenanlagen, und später wird er zur Frucht.
+- Samenanlage | Ein kleiner Körper im Fruchtknoten mit einer Eizelle. Weil sie geschützt liegt, kann aus ihr nach der Befruchtung der Samen werden.
+
+Der Vergleich mit der Verpackung, dem Werbeschild und dem Klebestreifen passt nur zur Aufgabe: Die Teile sind lebendig und wachsen, Verpackung und Schild nicht.
 
 - **Staubblatt**: Der männliche Teil der Blüte. Es besteht aus dem Staubfaden und dem Staubbeutel an seiner Spitze. Der Staubbeutel bildet den Pollen.
 
@@ -61,7 +73,7 @@ den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Inse
 
 - **Samenanlage**: Ein kleiner Körper im Fruchtknoten. In ihm liegt die Eizelle, die weibliche Zelle. Aus der Samenanlage wird später der Samen.
 
-Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Eine Blüte. Das Bild zeigt sie der Länge nach durchgeschnitten. Im 3D-Modell blendest du mit dem Augen-Symbol Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel (Teil des Staubblatts, bildet den Pollen), 4 Staubfaden (Teil des Staubblatts), 5 Narbe (Teil des Fruchtblatts, fängt den Pollen auf), 6 Griffel (Teil des Fruchtblatts), 7 Fruchtknoten (Teil des Fruchtblatts), 8 Samenanlage (mit der Eizelle)
+Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Dieselbe Blüte als Zeichnung, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
 
 - **Pollen**: Der gelbe Blütenstaub. Er entsteht im Staubbeutel.
 
@@ -77,6 +89,10 @@ Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die gr�
 
 - Aufgabe `blueten-teile-aufgaben` (unten)
 
+- Aufgabe `frucht-woraus` (unten)
+
+- Aufgabe `narbe-haerchen` (unten)
+
 - Aufgabe `kaefer-kronblaetter` (unten)
 
 - Aufgabe `pinsel-bestaeubung` (unten)
@@ -86,19 +102,6 @@ Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die gr�
 Du kennst jetzt die Teile der Blüte. Im Lebenskreis ist die Blüte dazugekommen. Als Nächstes folgt der Weg des Pollens.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (jetzt neu), 3. Bestäubung und Befruchtung (kommt noch), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
-
-### Aufgabe frucht-woraus
-
-- Aufgabe: Aus einer Kirschblüte wird später eine Kirsche. Aus welchem Teil der Blüte wächst die Frucht?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus dem Fruchtknoten in der Mitte der Blüte – Der Fruchtknoten umschließt die Samenanlagen. Nach der Befruchtung wächst er zur Frucht heran.
-  - ✗ Aus den bunten Kronblättern – Die Kronblätter locken Insekten an und fallen später oft ab. Sie werden nicht zur Frucht.
-  - ✗ Aus den Staubblättern – Die Staubblätter bilden den Pollen. Danach verwelken sie.
-  - ✗ Aus der ganzen Blüte, alle Teile wachsen zusammen – Nur ein Teil der Blüte wird zur Frucht. Die meisten anderen Teile fallen ab oder vertrocknen.
-- Lösung: Aus dem Fruchtknoten in der Mitte der Blüte
-- Erklärung: Die Frucht wächst aus dem Fruchtknoten. Wie er in der Blüte liegt, siehst du gleich im Schnitt.
-- Link: [../?via=tutor#frucht-woraus](../?via=tutor#frucht-woraus)
 
 ### Aufgabe blueten-teile-benennen
 
@@ -115,6 +118,31 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Lösung: Kronblatt – lockt Insekten an; Staubbeutel – bildet den Pollen; Narbe – fängt den Pollen auf; Fruchtknoten – umschließt die Samenanlagen; Kelchblatt – schützt die junge Blüte
 - Erklärung: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
 - Link: [../?via=tutor#blueten-teile-aufgaben](../?via=tutor#blueten-teile-aufgaben)
+
+### Aufgabe frucht-woraus
+
+- Aufgabe: Aus einer Kirschblüte wird später eine Kirsche. Aus welchem Teil der Blüte wächst die Frucht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aus dem Fruchtknoten in der Mitte der Blüte – Der Fruchtknoten umschließt die Samenanlagen. Nach der Befruchtung wächst er zur Frucht heran.
+  - ✗ Aus den bunten Kronblättern – Die Kronblätter locken Insekten an und fallen später oft ab. Sie werden nicht zur Frucht.
+  - ✗ Aus den Staubblättern – Die Staubblätter bilden den Pollen. Danach verwelken sie.
+  - ✗ Aus der ganzen Blüte, alle Teile wachsen zusammen – Nur ein Teil der Blüte wird zur Frucht. Die meisten anderen Teile fallen ab oder vertrocknen.
+- Lösung: Aus dem Fruchtknoten in der Mitte der Blüte
+- Erklärung: Die Frucht wächst aus dem Fruchtknoten. Wie er in der Blüte liegt, siehst du gleich im Schnitt.
+- Link: [../?via=tutor#frucht-woraus](../?via=tutor#frucht-woraus)
+
+### Aufgabe narbe-haerchen
+
+- Aufgabe: Eine Wiesenblume hat eine Narbe mit vielen feinen, klebrigen Härchen. Was bringt dieser Bau der Pflanze?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ An den Härchen bleibt mehr Pollen hängen, die Blüte wird eher bestäubt. – Viele klebrige Härchen sind wie ein größerer Klebestreifen. Mehr Pollen bleibt hängen.
+  - ✗ Die Härchen locken Insekten durch ihre Farbe an. – Anlocken ist die Aufgabe der bunten Kronblätter.
+  - ✗ Die Härchen schützen die Samenanlagen vor Regen. – Das tut der geschlossene Fruchtknoten.
+- Lösung: An den Härchen bleibt mehr Pollen hängen, die Blüte wird eher bestäubt.
+- Erklärung: Aus dem Bau lässt sich die Aufgabe ablesen. Eine klebrige, große Narbe fängt Pollen gut auf.
+- Link: [../?via=tutor#narbe-haerchen](../?via=tutor#narbe-haerchen)
 
 ### Aufgabe kaefer-kronblaetter
 

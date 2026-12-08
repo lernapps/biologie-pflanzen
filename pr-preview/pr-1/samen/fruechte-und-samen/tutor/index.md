@@ -41,11 +41,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Verstehen, wie Früchte und Samen durch Wind, Wasser und Tiere verbreitet werden.
 
-### Was passiert mit der Pusteblume?
+### Die Pusteblume genau ansehen
+
+Sieh dir die Pusteblume an: Jedes weiße Schirmchen hängt an einer winzigen Frucht. Wo hängt es, wie sind die
+Haare angeordnet, und wie schwer ist so eine Frucht wohl? Gleich siehst du, wie auch andere Früchte gebaut sind.
 
 Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund. Bildunterschrift: Eine Pusteblume. Jedes weiße Schirmchen trägt eine kleine Frucht.
-
-- Aufgabe `warum-weit-weg` (unten)
 
 ### Wie Früchte und Samen reisen
 
@@ -64,11 +65,13 @@ Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebe
 Fällt eine Frucht direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum sind die meisten
 Früchte so gebaut, dass sie weit reisen: mit dem Wind, mit Wasser oder mit Tieren.
 
-Drei Wege der Verbreitung:
-- Weg | Bau von Frucht oder Samen | Beispiele
-- Wind | leicht, mit Flügel oder Schirm | Ahorn, Löwenzahn
-- Wasser | schwimmt, Luft in der Hülle | Kokosnuss, Seerose
-- Tiere | Haken am Kopf mit den Früchten oder saftig | Klette, Kirsche
+Frucht und Bau, Weg der Verbreitung und warum er passt:
+- Bau | Weg, Aufgabe und Grund
+- Flügel (Ahorn) | Wind. Weil der Flügel den Fall bremst und die Frucht dreht, sinkt sie langsam. Der Wind hat dann Zeit, sie weit zu tragen.
+- Schirm aus feinen Haaren (Löwenzahn) | Wind. Weil die Frucht winzig und der Schirm groß ist, fängt er viel Luft. Die Frucht schwebt weit.
+- Luftgefüllte, schwimmfähige Hülle (Kokosnuss, Seerose) | Wasser. Weil Luft leichter ist als Wasser, schwimmt die Frucht oder der Samen und treibt mit der Strömung.
+- Haken am Kopf (Klette) | Tiere. Weil die Haken sich im Fell verhaken, wird der Kopf mit den Früchten mitgetragen.
+- Saftiges Fruchtfleisch mit hartem Kern (Kirsche) | Tiere. Weil sie lecker ist, wird sie gefressen. Der harte Kern übersteht die Verdauung, und der Samen kommt mit dem Kot weit entfernt wieder heraus.
 
 - **Verbreitung**: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
 
@@ -83,6 +86,8 @@ wieder heraus. Manche Pflanzen, zum Beispiel das Springkraut, schleudern ihre Sa
 Bild: Mehrere kugelige Köpfe der Klette. Sie sind von vielen steifen, grünen Spitzen mit Haken umgeben. Einige tragen oben violette Blüten. Bildunterschrift: Köpfe der Klette. Die Spitzen haben kleine Haken. Die Früchte entstehen im Inneren.
 
 ### Übungen
+
+- Aufgabe `warum-weit-weg` (unten)
 
 - Aufgabe `ohne-haare` (unten)
 

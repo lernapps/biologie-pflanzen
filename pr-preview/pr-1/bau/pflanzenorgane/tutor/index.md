@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zwei-kressepflanzen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=organe-benennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/pflanzenorgane/?via=tutor#zwei-kressepflanzen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/pflanzenorgane/?via=tutor#organe-benennen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,34 +41,39 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wurzel, Sprossachse, Blatt und Blüte benennen und ihre Aufgaben erklären.
 
-### Zwei Kressepflanzen, eine welkt
+### Eine Pflanze genau ansehen
 
-- Aufgabe `zwei-kressepflanzen` (unten)
-
-### Die Organe einer Blütenpflanze
-
-Eine **Samenpflanze** wie die Kresse hat vier Organe: die **Wurzel**, die **Sprossachse** (der Stängel),
-die **Blätter** und die **Blüte**. Ein **Organ** ist ein Teil des Körpers mit einer bestimmten Aufgabe.
+Du kennst eine Kressepflanze vom Fensterbrett. Sieh sie dir genau an: Was ist über der Erde, was darunter?
+Und wie sieht jeder Teil aus: dünn oder dick, flach oder rund, verzweigt oder glatt?
 
 Bild: Eine ganze Blütenpflanze, im Boden aufgeschnitten gezeigt. Über der Erde trägt die grüne Sprossachse (3) oben eine rosa Blüte (1) und an den Seiten vier grüne Blätter (2). Unter der Erdlinie wächst die dicke Hauptwurzel (4) nach unten, von ihr zweigen dünnere Seitenwurzeln (5) ab. Bildunterschrift: Eine Blütenpflanze, im Boden aufgeschnitten. Beschriftungen: 1 Blüte, 2 Blatt, 3 Sprossachse, 4 Hauptwurzel, 5 Seitenwurzel
 
-Die Organe und ihre Aufgaben:
-- Organ | Aufgabe
-- Wurzel | hält die Pflanze fest, nimmt mit vielen feinen Wurzeln Wasser und Mineralstoffe auf
-- Sprossachse | trägt Blätter und Blüten und leitet Wasser nach oben
-- Blatt | stellt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze
-- Blüte | dient der Fortpflanzung
+### Wie jedes Organ gebaut ist und wozu es dient
+
+Eine **Samenpflanze** wie die Kresse hat vier Organe. Ein **Organ** ist ein Teil des Körpers mit einer
+bestimmten Aufgabe. Zu jedem Organ gehört ein Bau, der zu seiner Aufgabe passt: Der Bau ist der Grund, warum es
+die Aufgabe so gut erfüllt.
+
+Organe, ihr Bau und warum er passt:
+- Organ | Bau, Aufgabe und Grund
+- Wurzel | Sie verzweigt sich im Boden und hat viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.
+- Sprossachse | Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben und Zucker nach unten. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.
+- Blatt | Es ist flach, dünn und grün. Weil es flach ist, fängt es viel Licht auf, wie ein Sonnensegel. Weil es dünn ist, kommt Licht überall hin. Es ist grün durch das Blattgrün: Damit stellt das Blatt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze.
+- Blüte | Sie hat bunte Blätter und in der Mitte Teile für die Fortpflanzung. Weil sie bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.
+
+Der Vergleich mit dem Handtuch und dem Sonnensegel passt nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Segel tut das nicht.
 
 - **Mineralstoffe**: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.
 
-**Merke: Woher bekommt die Pflanze ihre Nahrung?**
-
-Aus dem Boden kommen Wasser und Mineralstoffe. Den Traubenzucker, den die Pflanze als Nahrung braucht,
-stellt sie im Blatt selbst her.
+- **Traubenzucker**: Der Zucker, den die Blätter herstellen. Er ist die Nahrung der Pflanze.
 
 ### Übungen
 
 - Aufgabe `organe-benennen` (unten)
+
+- Aufgabe `zwei-kressepflanzen` (unten)
+
+- Aufgabe `wueste-wurzel` (unten)
 
 - Aufgabe `organe-aufgaben` (unten)
 
@@ -82,19 +87,6 @@ Du kennst jetzt die Organe der Pflanze. Der Lebenskreis beginnt mit der Pflanze.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung und Befruchtung (kommt noch), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
-### Aufgabe zwei-kressepflanzen
-
-- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz (darin sind Mineralstoffe gelöst). Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen. – Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.
-  - ✗ Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser. – Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
-  - ✗ Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen. – Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
-  - ✗ Keine, denn die Blätter holen sich ihr Wasser aus der Luft. – Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
-- Lösung: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
-- Erklärung: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze, auch wenn der Rest gesund ist.
-- Link: [../?via=tutor#zwei-kressepflanzen](../?via=tutor#zwei-kressepflanzen)
-
 ### Aufgabe organe-benennen
 
 - Aufgabe: Benenne die Teile der Pflanze. Ordne jede Nummer dem richtigen Namen zu.
@@ -102,6 +94,31 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 - Lösung: 1 – Blüte; 2 – Blatt; 3 – Sprossachse; 4 – Hauptwurzel; 5 – Seitenwurzel
 - Erklärung: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
 - Link: [../?via=tutor#organe-benennen](../?via=tutor#organe-benennen)
+
+### Aufgabe zwei-kressepflanzen
+
+- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen. – Die Wurzel nimmt das Wasser auf. In trockener Erde gibt es keins.
+  - ✗ Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser. – Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
+  - ✗ Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen. – Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
+  - ✗ Keine, denn die Blätter holen sich ihr Wasser aus der Luft. – Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
+- Lösung: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
+- Erklärung: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze.
+- Link: [../?via=tutor#zwei-kressepflanzen](../?via=tutor#zwei-kressepflanzen)
+
+### Aufgabe wueste-wurzel
+
+- Aufgabe: Eine Pflanze in einer trockenen Gegend hat Wurzeln, die zehn Meter tief in den Boden reichen. Wozu ist dieser Bau gut?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die tiefen Wurzeln erreichen Wasser, das tief im Boden liegt. – Wurzeln nehmen Wasser auf. Je weiter sie reichen, desto mehr Wasser finden sie.
+  - ✗ Die Wurzeln tragen die Blätter hoch in die Luft. – Das macht die Sprossachse, nicht die Wurzel.
+  - ✗ Die Wurzeln stellen im Dunkeln Traubenzucker her. – Traubenzucker entsteht im Blatt, mit Licht.
+- Lösung: Die tiefen Wurzeln erreichen Wasser, das tief im Boden liegt.
+- Erklärung: Bau und Aufgabe gehören zusammen. Wer Wasser aufnehmen muss, hat Wurzeln, die dorthin reichen, wo es Wasser gibt.
+- Link: [../?via=tutor#wueste-wurzel](../?via=tutor#wueste-wurzel)
 
 ### Aufgabe organe-aufgaben
 
@@ -113,7 +130,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 
 ### Aufgabe gaertner-feinwurzeln
 
-- Aufgabe: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln nicht abzureißen. Warum?
+- Aufgabe: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln mit den Wurzelhaaren nicht abzureißen. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die feinen Wurzeln nehmen das Wasser auf, ohne sie kann die Pflanze nicht genug trinken. – Viele feine Wurzeln haben zusammen eine große Oberfläche. Mit ihr nimmt die Pflanze Wasser und Mineralstoffe auf.

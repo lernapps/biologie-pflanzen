@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=netz-ueber-zweig`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=weg-des-pollens`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/bestaeubung-befruchtung/?via=tutor#netz-ueber-zweig`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/bestaeubung-befruchtung/?via=tutor#weg-des-pollens`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,11 +41,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Den Weg des Pollens verfolgen und Bestäubung von Befruchtung unterscheiden.
 
-### Was holt die Biene?
+### Eine Biene in der Blüte
 
 Bild: Eine behaarte Biene sitzt in einer geöffneten, weiß-rosa Blüte zwischen gelben Staubblättern. Daneben stehen Knospen. Bildunterschrift: Eine Biene in einer Blüte, daneben noch Knospen.
 
-- Aufgabe `netz-ueber-zweig` (unten)
+Die Biene sitzt mitten in der Blüte. Sieh genau hin: Wo berührt sie die Blüte, und was ist an ihrem Körper
+hängen geblieben? Auf der letzten Seite hast du die Teile der Blüte kennengelernt. Hier siehst du, wie sie
+zusammenarbeiten.
 
 ### Vom Pollen zum Samen
 
@@ -63,15 +65,23 @@ Insektenblüte und Windblüte im Vergleich:
 - Narbe | klein, klebrig | groß, federig
 - Beispiele | Kirsche, Raps | Hasel, Gräser
 
+Warum die Blüten so gebaut sind:
+- Bau | Aufgabe und Grund
+- Groß, bunt, duftend, mit Nektar | Weil Insekten bunte, duftende Blüten suchen und dort Nektar finden, kommen sie. Dabei bleibt Pollen an ihnen hängen. Darum sind Insektenblüten auffällig.
+- Klebriger Pollen, wenig davon | Weil der Pollen am Körper des Insekts hängen bleiben soll. Ein Insekt fliegt gezielt zur nächsten Blüte, darum reicht wenig.
+- Klein, grün, ohne Duft | Weil bei der Windblüte kein Insekt angelockt werden muss. Der Wind tut die Arbeit.
+- Trockener, leichter Pollen in Mengen, große federige Narbe | Weil der Wind den Pollen nur trägt, wenn er leicht ist. Viele Körner gehen verloren, darum braucht die Pflanze sehr viele. Die große federige Narbe fängt Pollen aus der Luft wie ein Netz.
+
 Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie tragen viele kleine Blüten mit Staubblättern und streuen Pollen in den Wind.
 
 #### Von der Bestäubung zur Befruchtung
 
-Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
+Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
+männliche Zelle einen Weg, wie einen Tunnel. Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
 den Griffel bis zur Samenanlage. Im Pollenkorn steckt die männliche Zelle. Sie wandert im Schlauch nach unten. Sie trifft die Eizelle und
 verschmilzt mit ihr.
 
-Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn (gelb, liegt auf der Narbe), 2 Pollenschlauch im Griffel, 3 Samenanlage, 4 Eizelle (am Ende des Schlauchs trifft die männliche Zelle auf sie)
+Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn, 2 Pollenschlauch, 3 Samenanlage, 4 Eizelle
 
 - **Pollenschlauch**: Ein dünner Schlauch, der aus dem Pollenkorn wächst. Er führt durch den Griffel bis zur Samenanlage.
 
@@ -89,24 +99,13 @@ Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenko
 
 - Aufgabe `gras-ohne-insekten` (unten)
 
+- Aufgabe `netz-ueber-zweig` (unten)
+
 ### Das hast du geschafft
 
 Du kennst jetzt die Bestäubung und die Befruchtung. Im Lebenskreis ist die Station Bestäubung und Befruchtung dazugekommen. Als Nächstes wird aus der Blüte eine Frucht.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft), 3. Bestäubung und Befruchtung (jetzt neu), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
-
-### Aufgabe netz-ueber-zweig
-
-- Aufgabe: Eine Gärtnerin stülpt ein feines Netz über einen blühenden Apfelzweig. Es kommen keine Insekten heran. Andere Zweige bleiben frei. Was erwartest du im Herbst am Zweig unter dem Netz?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt. – Unter dem Netz fehlt die Hilfe der Insekten.
-  - ✗ Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden. – Ohne Besucher kommt der Pollen meist nicht an die Narbe.
-  - ✗ Mehr Äpfel, weil das Netz die Blüten vor Regen schützt. – Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
-  - ✗ Äpfel ohne Samen (Kerne), weil der Pollen fehlt. – Ohne Befruchtung wächst meist keine Frucht heran.
-- Lösung: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
-- Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
-- Link: [../?via=tutor#netz-ueber-zweig](../?via=tutor#netz-ueber-zweig)
 
 ### Aufgabe weg-des-pollens
 
@@ -153,3 +152,16 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Lösung: Der Wind trägt den Pollen von Blüte zu Blüte.
 - Erklärung: Wer den Wind nutzt, braucht keine bunte Blüte.
 - Link: [../?via=tutor#gras-ohne-insekten](../?via=tutor#gras-ohne-insekten)
+
+### Aufgabe netz-ueber-zweig
+
+- Aufgabe: Eine Gärtnerin stülpt ein feines Netz über einen blühenden Apfelzweig. Es kommen keine Insekten heran. Andere Zweige bleiben frei. Was erwartest du im Herbst am Zweig unter dem Netz?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt. – Unter dem Netz fehlt die Hilfe der Insekten.
+  - ✗ Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden. – Ohne Besucher kommt der Pollen meist nicht an die Narbe.
+  - ✗ Mehr Äpfel, weil das Netz die Blüten vor Regen schützt. – Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
+  - ✗ Äpfel ohne Samen (Kerne), weil der Pollen fehlt. – Ohne Befruchtung wächst meist keine Frucht heran.
+- Lösung: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
+- Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
+- Link: [../?via=tutor#netz-ueber-zweig](../?via=tutor#netz-ueber-zweig)

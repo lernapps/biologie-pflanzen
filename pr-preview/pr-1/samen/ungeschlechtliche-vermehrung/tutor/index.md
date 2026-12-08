@@ -41,9 +41,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Geschlechtliche Fortpflanzung und ungeschlechtliche Vermehrung bei Pflanzen unterscheiden.
 
-### Die süßeste Erdbeere
+### Eine Erdbeerpflanze genau ansehen
 
-- Aufgabe `suesse-erdbeere` (unten)
+Eine Erdbeerpflanze bildet Blüten und Früchte. Sieh dir die Zeichnung an: Es gibt aber auch einen langen,
+dünnen Trieb, der über den Boden läuft. Was wächst an ihm, und wo? Das ist neu, und du kannst gleich erklären, wozu es dient.
+
+Bild: Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze. Bildunterschrift: Eine Erdbeerpflanze mit Ausläufer. Beschriftungen: 1 Mutterpflanze, 2 Ausläufer, 3 Tochterpflanze, 4 Wurzeln der Tochterpflanze
 
 ### Mit und ohne Samen
 
@@ -61,6 +64,7 @@ Zwei Wege im Vergleich:
 - Merkmal | Mit Samen | Ohne Samen
 - Nötig | Blüte, Bestäubung, Befruchtung | ein Stück der Pflanze
 - Neue Pflanze | ähnlich, nicht gleich | wie eine Kopie
+- Grund | Zwei Zellen verbinden sich und mischen ihre Eigenschaften | Nur ein Stück wächst weiter, nichts mischt sich
 - Vorteil | viele verschiedene Pflanzen | gleiche Eigenschaften, geht schnell
 
 - **Ungeschlechtliche Vermehrung**: Ein Teil der Pflanze wächst zu einer neuen Pflanze. Dafür braucht man keine Blüte, keine Bestäubung und keinen Samen.
@@ -69,14 +73,12 @@ Zwei Wege im Vergleich:
 
 Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
 
-Bild: Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze. Bildunterschrift: Eine Erdbeerpflanze mit Ausläufer. Beschriftungen: 1 Mutterpflanze, 2 Ausläufer, 3 Tochterpflanze, 4 Wurzeln der Tochterpflanze
-
-Wege der ungeschlechtlichen Vermehrung:
-- Weg | So geht es | Beispiel
-- Ausläufer | Ein langer Trieb wächst über den Boden und bildet Tochterpflanzen | Erdbeere
-- Brutblatt | Kleine Pflänzchen am Blatt fallen ab und wurzeln | Kalanchoe (Brutblatt)
-- Knolle | Ein dicker Teil im Boden treibt neue Pflanzen aus | Kartoffel
-- Steckling | Ein abgeschnittener Trieb bildet Wurzeln | Geranie, Weide
+Wege ohne Samen, ihr Bau und warum er passt:
+- Weg | Bau, Aufgabe und Grund
+- Ausläufer (Erdbeere) | Lang, dünn, wächst über den Boden. Weil er am Boden entlangläuft, erreicht er neue Stellen. Dort bildet er Wurzeln, und eine Tochterpflanze wächst. Solange die Verbindung besteht, bekommt sie Wasser und Nahrung von der Mutter.
+- Knolle (Kartoffel) | Ein dicker Teil im Boden, voll mit Vorrat. Weil sie Vorrat enthält, kann aus einem ihrer Augen ein neuer Trieb wachsen, auch ohne Blätter.
+- Brutblatt (Kalanchoe) | Winzige Pflänzchen am Blattrand mit eigenen Blättchen. Weil sie schon fertig gebaut sind, wachsen sie an, wenn sie abfallen.
+- Steckling (Geranie, Weide) | Ein abgeschnittener Trieb. Weil Pflanzen aus einem Stück neue Wurzeln bilden können, wächst er zu einer neuen Pflanze.
 
 Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett. Bildunterschrift: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
 
@@ -88,11 +90,15 @@ Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele w
 
 ### Übungen
 
+- Aufgabe `suesse-erdbeere` (unten)
+
 - Aufgabe `ohne-samen` (unten)
 
 - Aufgabe `auslaeufer-ohne-bluete` (unten)
 
 - Aufgabe `steckling-geranie` (unten)
+
+- Aufgabe `kartoffel-keller` (unten)
 
 - Aufgabe `auslaeufer-schritte` (unten)
 
@@ -151,6 +157,18 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 - Lösung: Die Triebe sind Teile der Mutterpflanze und wie Kopien. Aus Samen könnten auch andere Farben entstehen.
 - Erklärung: Wer eine Pflanze genau so haben will, vermehrt sie mit Stecklingen, Ausläufern oder Knollen.
 - Link: [../?via=tutor#steckling-geranie](../?via=tutor#steckling-geranie)
+
+### Aufgabe kartoffel-keller
+
+- Aufgabe: Eine Kartoffelknolle liegt monatelang im dunklen Keller und treibt trotzdem lange Triebe. Wie ist das möglich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Knolle ist ein dicker Vorrat, von dem die Triebe leben. – Die Knolle ist ein Speicher. Sie versorgt die neuen Triebe, auch ohne Licht.
+  - ✗ Die Triebe stellen im Keller selbst Traubenzucker her. – Dafür brauchen Blätter Licht. Im Dunkeln geht das nicht.
+  - ✗ Die Triebe holen sich Nahrung aus der Kellerluft. – Aus der Luft allein können sie keine Nahrung beziehen.
+- Lösung: Die Knolle ist ein dicker Vorrat, von dem die Triebe leben.
+- Erklärung: Vom Bau auf die Aufgabe geschlossen. Wer viel Vorrat speichert, kann neue Triebe lange versorgen.
+- Link: [../?via=tutor#kartoffel-keller](../?via=tutor#kartoffel-keller)
 
 ### Aufgabe auslaeufer-schritte
 
