@@ -59,6 +59,12 @@ blocks:
                 ]
           - type: text
             text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt."
+          - type: definition
+            term: Keimwurzel
+            explanation: Die erste Wurzel des Keimlings. Sie bricht zuerst durch die Samenschale.
+          - type: definition
+            term: Reservestoffe
+            explanation: Der Vorrat im Samen. Von ihm lebt der Keimling, bis seine Blätter selbst Nahrung herstellen.
       - type: section
         id: versuch
         title: Die vier Schritte eines Versuchs

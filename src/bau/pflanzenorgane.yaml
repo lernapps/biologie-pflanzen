@@ -24,6 +24,15 @@ blocks:
           - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
         source: eigene Zeichnung
         licence: CC BY-SA 4.0, Oliver Jägle
+      - type: definition
+        term: Sprossachse
+        explanation: Der Stängel der Pflanze. Er trägt Blätter und Blüten.
+      - type: definition
+        term: Wurzelhaare
+        explanation: Winzige Härchen an den feinen Wurzeln. Mit ihnen nimmt die Wurzel Wasser auf.
+      - type: definition
+        term: Blattgrün
+        explanation: Der grüne Farbstoff im Blatt. Er fängt das Licht ein.
   - type: section
     id: erklaerung
     title: Wie jedes Organ gebaut ist und wozu es dient
@@ -40,10 +49,10 @@ blocks:
         rows:
           - [
               "Wurzel",
-              "Sie verzweigt sich im Boden und hat viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.",
+              "Die dicke Hauptwurzel wächst nach unten, dünnere Seitenwurzeln zweigen ab, und alle tragen viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.",
             ]
           - [
-              "Sprossachse",
+              "Sprossachse (der Stängel)",
               "Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben. Der Zucker fließt dorthin, wo er gebraucht wird, zum Beispiel zur Wurzel und zur Blüte. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.",
             ]
           - [
@@ -54,6 +63,9 @@ blocks:
               "Blüte",
               "Sie hat bunte Blätter und in der Mitte Teile, aus denen Samen entstehen. Aus den Samen wachsen neue Pflanzen: Das heißt Fortpflanzung. Weil die Blüte bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.",
             ]
+      - type: definition
+        term: Fortpflanzung
+        explanation: So entstehen neue Pflanzen, zum Beispiel aus Samen.
       - type: text
         text: "Die Vergleiche passen nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Strohhalm tut das nicht. Und ein Sonnensegel hält Licht ab, das Blatt nutzt es."
       - type: definition
@@ -86,7 +98,7 @@ blocks:
         explanation: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
       - type: single-choice
         id: zwei-kressepflanzen
-        text: "Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?"
+        text: "Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz (darin sind Mineralstoffe gelöst). Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?"
         options:
           - text: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
             correct: true

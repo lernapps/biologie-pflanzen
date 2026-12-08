@@ -23,6 +23,12 @@ blocks:
           - { marker: "4", x: 58.5, y: 73.3, text: Wurzeln der Tochterpflanze }
         source: eigene Zeichnung
         licence: CC BY-SA 4.0, Oliver Jägle
+      - type: definition
+        term: Trieb
+        explanation: Ein junger Zweig oder Stängel einer Pflanze, oft mit Blättern.
+      - type: definition
+        term: Tochterpflanze
+        explanation: Eine neue Pflanze, die an der Mutterpflanze entsteht, zum Beispiel am Ausläufer.
   - type: section
     id: erklaerung
     title: Mit und ohne Samen
@@ -133,7 +139,7 @@ blocks:
           - text: Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab.
             correct: true
             info: Die Pflänzchen wachsen am Blatt selbst und brauchen keine Befruchtung.
-          - text: Ein Apfelbaum bildet Früchte mit Kernen.
+          - text: Ein Apfelbaum bildet Früchte mit Kernen (das sind Samen).
             correct: false
             info: Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
         explanation: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Bei Sonnenblume und Apfel entstehen Samen nach der Befruchtung.

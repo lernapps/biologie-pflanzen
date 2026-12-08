@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du kennst die Blüte schon als Organ der Pflanze. Sieh dir diese Blüte genau an: Welche Teile erkennst du?
+          Du kennst die Blüte schon als Organ der Pflanze. Auch deine Kresse hat solche Blüten, nur winzige. Sieh dir diese Blüte genau an: Welche Teile erkennst du?
           Wie sehen sie aus: groß oder klein, bunt oder grün, glatt oder klebrig? Du kannst sie drehen und Teile ausblenden.
       - type: labelled-figure
         image: images/bluete-3d.jpg
@@ -28,6 +28,15 @@ blocks:
         source: eigene Zeichnung
         licence: CC BY-SA 4.0, Oliver Jägle
         model: models/bluete.glb
+      - type: definition
+        term: Kronblatt
+        explanation: Ein buntes Blatt der Blüte. Es lockt Insekten an.
+      - type: definition
+        term: Kelchblatt
+        explanation: Ein grünes Blatt außen an der Blüte. Es schützt die Knospe.
+      - type: definition
+        term: Fruchtknoten
+        explanation: Der bauchige Teil des Fruchtblatts. Er umschließt die Samenanlagen und wird später zur Frucht.
   - type: section
     id: erklaerung
     title: So ist eine Blüte gebaut und wozu
@@ -107,7 +116,7 @@ blocks:
             explanation: Der gelbe Blütenstaub. Er entsteht im Staubbeutel.
           - type: definition
             term: Narbe
-            explanation: Die klebrige Spitze des Fruchtblatts. Sie fängt den Pollen auf.
+            explanation: Die Spitze des Fruchtblatts. Sie fängt den Pollen auf. Bei Insektenblüten ist sie klebrig, bei Windblüten groß und federig.
           - type: definition
             term: Bestäubung
             explanation: Der Pollen kommt auf die Narbe einer Blüte. Ein Tier oder der Wind trägt ihn dorthin.
