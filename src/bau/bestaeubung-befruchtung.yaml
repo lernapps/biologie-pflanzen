@@ -13,6 +13,12 @@ blocks:
         caption: Eine Biene in einer Blüte, daneben noch Knospen.
         source: https://commons.wikimedia.org/wiki/File:Honey_bee_(%C3%81pis_mell%C3%ADfera)_on_quince_(Cyd%C5%8Dnia)_flower.jpg
         licence: CC BY-SA 3.0, Ввласенко
+      - type: definition
+        term: Pollen
+        explanation: Der gelbe Blütenstaub. Er entsteht im Staubbeutel und enthält die männlichen Zellen.
+      - type: definition
+        term: Bestäubung
+        explanation: Der Pollen kommt auf die Narbe einer Blüte. Ein Tier oder der Wind trägt ihn dorthin.
       - type: text
         text: |
           Die Biene sitzt mitten in der Blüte. Sieh genau hin: Wo berührt sie die Blüte, und was ist an ihrem Körper
@@ -75,6 +81,9 @@ blocks:
           - type: definition
             term: Kätzchen
             explanation: Hängende Gebilde mit vielen kleinen Blüten, zum Beispiel bei der Hasel.
+          - type: definition
+            term: Nektar
+            explanation: Ein süßer Saft in der Blüte. Insekten trinken ihn.
       - type: section
         id: befruchtung
         title: Von der Bestäubung zur Befruchtung
@@ -106,6 +115,9 @@ blocks:
           - type: definition
             term: Befruchtung
             explanation: Die männliche Zelle aus dem Pollen und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
+          - type: definition
+            term: Eizelle
+            explanation: Die weibliche Zelle in der Samenanlage.
   - type: section
     id: uebung
     title: Übungen

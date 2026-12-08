@@ -8,7 +8,7 @@ phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 7, usable-at-360px: 2 }
+failedChecks: { checks-pass: 7, usable-at-360px: 3 }
 ---
 
 # Plan: biologie-pflanzen, first version

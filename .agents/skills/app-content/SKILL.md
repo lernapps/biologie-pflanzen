@@ -74,6 +74,8 @@ Wiederholungsseite.
 - Vergleichen: eingebauter `table`-Block, `header` + `rowHeaders: true`, Zeilen = Merkmale, Spalten = Fälle, höchstens
   drei Spalten, kurze Zellen, kein Symbol ohne Wort (Form festgelegt in #407 für den Steckbrief-Vergleich).
 - Erklären aus dem Bau: Foto als `material`, Frage nach der Verbreitung (`klette-weg`).
+- Samenbau: `labelled-figure` `images/samen-aufbau.svg` (Ausschnitt aus Commons „Monocot dicot seed.svg“, CC BY-SA 3.0,
+  Cbenson1919; Buchstaben und Pfeile entfernt, eigene Marker 1–4) auf der Keimungsseite nach der Tabelle zum Samen.
 - Versuch planen: Übungskomponente `Keimungsplaner` (zwei Schalen, drei Faktoren; richtig, wenn sich die Schalen in
   genau dem gefragten Faktor unterscheiden; drei typische Fehler mit eigener Meldung). Seed 1, 2, 3 = Wasser, Licht,
   Temperatur. Daten lesen: Tabelle als `material` (`ergebnis-auswerten`, Werte erfunden und so gekennzeichnet).

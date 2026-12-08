@@ -57,6 +57,18 @@ blocks:
                   "Keimspross mit Keimblättern",
                   "Er wächst danach nach oben. Weil er zum Licht wächst, können die ersten Blätter bald Nahrung herstellen.",
                 ]
+          - type: labelled-figure
+            image: images/samen-aufbau.svg
+            alt: "Ein aufgeklappter Bohnensamen im Schnitt. Außen liegt die dunkelorange Samenschale (1). Den größten Teil füllen zwei dicke hellorange Keimblätter (2). Zwischen ihnen liegt der kleine Keimling: ein grüner Keimspross (3) und eine blaue Keimwurzel (4)."
+            caption: Ein Bohnensamen, aufgeklappt (Ausschnitt, ohne Beschriftung). Der Keimling sitzt zwischen den dicken Keimblättern.
+            legend: true
+            labels:
+              - { marker: "1", x: 4, y: 45, text: Samenschale }
+              - { marker: "2", x: 22, y: 60, text: Keimblatt }
+              - { marker: "3", x: 66, y: 29, text: Keimspross }
+              - { marker: "4", x: 58, y: 54, text: Keimwurzel }
+            source: https://commons.wikimedia.org/wiki/File:Monocot_dicot_seed.svg
+            licence: CC BY-SA 3.0, Cbenson1919
           - type: text
             text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt."
           - type: definition
