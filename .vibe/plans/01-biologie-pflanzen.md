@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks. Never change a key or a value by hand.
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
-archetype: null
+archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: explore
 # prePushFailures: failed pre-push runs, written by the hook.
@@ -27,13 +27,64 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- 1–2 sentences: what learners do, what they learn. -->
 
+Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → Blüte → Bestäubung → Frucht und Samen → Verbreitung → Keimung → neue Pflanze). Sie zerlegen eine virtuelle Pflanze und eine Blüte, folgen dem Weg des Pollens, planen einen Keimungsversuch (Vermutung, Variable, Kontrolle, Ergebnis) und unterscheiden geschlechtliche und ungeschlechtliche Vermehrung.
+
+
 ## Key decisions
 
 <!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
 
+- Archetyp `explainer` (Auftrag #407: Seiten mit Übungen und Komponenten; kein Spiel, kein Timer nötig).
+- Strang `biologie/vielfalt`; keine Sammel-Wiederholung nötig: Die fünf Bausteine haben keine Voraussetzung außerhalb des Explainers (Karte: pflanzenorgane ohne `requires`).
+- Nur Deutsch, keine Sprachausgabe (Regeln 2).
+- Lizenz: Code MIT, Inhalte CC BY-SA 4.0, Oliver Jägle (Regeln 2).
+
+
 ## Notes
 
 <!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+
+**Strang:** `biologie/vielfalt`, Stufe 5-6. Bausteine (Karte, Stand 2026-12-08): `pflanzenorgane` (Schritt 1) → `bluete-und-bestaeubung` (2) → `fruechte-und-samen` (3), `ungeschlechtliche-vermehrung` (3, requires bluete-und-bestaeubung), `keimung-experiment` (4, requires fruechte-und-samen). Keine Lücke in der Karte entdeckt.
+
+**Kapitel 1 · Bau der Pflanze und der Blüte:** `pflanzenorgane` (Ich kann Wurzel, Sprossachse und Blatt einer Samenpflanze benennen und ihre Aufgaben erklären.); `bluete-und-bestaeubung` (Ich kann den Aufbau einer Blüte beschreiben und erklären, wie es durch Bestäubung zur Befruchtung kommt.)
+**Kapitel 2 · Vom Samen zur neuen Pflanze:** `fruechte-und-samen` (Ich kann erklären, wie Früchte und Samen durch Wind, Wasser oder Tiere verbreitet werden.); `ungeschlechtliche-vermehrung` (Ich kann geschlechtliche Fortpflanzung und ungeschlechtliche Vermehrung bei Pflanzen, zum Beispiel durch Ausläufer, unterscheiden.); `keimung-experiment` (Ich kann ein Experiment zur Keimung planen, bei dem ich nur einen Faktor wie Wasser, Licht oder Temperatur verändere.)
+
+**Wie Lernende hinkommen (abgeleitet, nicht abgelesen) und Fehlvorstellungen:**
+- pflanzenorgane: virtuelle Pflanze, Organ anklicken/zuordnen, Aufgabe ableiten (Wurzel hält und nimmt Wasser auf: Versuch „was passiert ohne“). Fehlvorstellung: „Pflanzen holen ihre Nahrung aus dem Boden“ (Wasser und Mineralstoffe ja, Traubenzucker baut das Blatt; Details Fotosynthese → #405, hier nur Hinweis).
+- bluete-und-bestaeubung: Blüte als Legebild zerlegen; Pollenweg ordnen (Staubblatt → Tier/Wind → Narbe → Pollenschlauch → Samenanlage). Fehlvorstellungen: Bestäubung = Befruchtung; Bienen „machen“ Samen; Pollen erreicht die Eizelle direkt; alle Blüten sind bunt (Windbestäuber).
+- fruechte-und-samen: Windkanal (Flugdauer vergleichen), Klettfrucht am Fell; Verbreitungsart aus dem Bau der Frucht ableiten. Fehlvorstellung: Frucht = nur Obst (Frucht umschließt Samen: Ahorn, Löwenzahn, Haselnuss).
+- ungeschlechtliche-vermehrung: Kreis mit Abkürzung; Tochterpflanze erbgleich vs. Samen (Mischung zweier Eltern, hier nur „ähnlich/ nicht gleich“). Fehlvorstellung: „Ausläufer-Pflanze braucht keine Bestäubung, ist deshalb schlechter“.
+- keimung-experiment: Lernende planen: Vermutung, Variable, Kontrolle, Ergebnis; Auswertung von Tagesdaten; Fehler: mehrere Faktoren gleichzeitig ändern, keine Kontrolle. Fakten: Keimung braucht Wasser, Wärme (passende Temperatur), Sauerstoff; Licht je nach Art (Licht-/Dunkelkeimer). Keimling lebt zuerst von den Reservestoffen im Samen. Fehlvorstellung: „Samen brauchen Erde zum Keimen“ (Watte reicht).
+
+
+**Seiten (eine Kompetenz, eine Seite; Reihenfolge nach `requires`):**
+- Kapitel 1 `bau-pflanze-bluete`: (1) `pflanzenorgane` · (2) `bluete-und-bestaeubung` (großer Baustein: Blütenaufbau und Pollenweg; falls zu lang, zwei Seiten: Blütenbau, Bestäubung und Befruchtung).
+- Kapitel 2 `vom-samen-zur-pflanze`: (3) `fruechte-und-samen` · (4) `ungeschlechtliche-vermehrung` · (5) `keimung-experiment` (ggf. zwei Seiten: planen, auswerten).
+- Voraussetzungen außerhalb des Explainers: keine. Wiederholung am Kapitelanfang: nicht nötig. Der Lebenskreis (wiederkehrendes Bild) wächst von Seite zu Seite und steht als Übersicht am Kapitelende.
+- Öffnet-Zahlen: `pflanzenorgane` öffnet 21 Kompetenzen (u. a. Fotosynthese in #405, Ökosystem #415): Seite 1 muss sauber sein.
+
+**Wie Lernende hinkommen:** siehe oben (je Baustein). Einstieg jeder Seite = Tun vor Erklären (Zerlegen, Windkanal, Keimungsplan).
+
+**Umfang:** in: Organe Wurzel/Spross/Blatt/Blüte; Blütenteile Kelch-, Kron-, Staub-, Fruchtblatt, Narbe, Griffel, Fruchtknoten, Samenanlage; Insekten-/Windbestäubung; Befruchtung als Verschmelzen von Pollen- und Eizelle (Pollenschlauch kurz); Frucht aus Fruchtknoten, Samen aus Samenanlage; Verbreitung Wind/Wasser/Tiere (+Selbstausbreitung als Randnotiz); Keimungsbedingungen; Ausläufer, Ableger, Brutknospen/Knolle. Out: Fotosynthese (#405), Pflanzenzellen (#403), Bestimmen, Ökosystem (#415), doppelte Befruchtung, Meiose, Vererbung (#409), Diagramme von Blütenformeln, Moose/Farne. Fachwörter: Samenpflanze, Sprossachse; Kelchblatt, Kronblatt, Staubblatt, Fruchtblatt; Pollen; Bestäubung; Befruchtung; Samenanlage; Keimling.
+
+**Übungsmuster** (lernapps-exercise-patterns, Biologie): Teile und Aufgaben (`labelled-figure`, `matching`); Ordnen (`ordering`, „ordering+“ später bei Pollenweg, Lebenskreis, Keimstadien); Beurteilen (`true-false` mit Grund); Vergleich (Tabelle, Steckbrief-Vergleich aus #406 übernehmen, falls verfügbar); Vue-Komponenten: PflanzeZerlegen, BlueteLegebild, Windkanal, Keimungsplaner; Lebenskreis als wachsendes Bild.
+
+
+**Bilderliste (Recherche; Lizenz laut Commons-API `extmetadata`, die Dateiseite habe ich nicht einzeln geöffnet und die Bilder nicht angesehen, also vor Übernahme ungeprüft). Hinweis: Commons-API drosselte zwischendurch (429).**
+| Seite | Bild (File:…, Commons) | Urheber | Lizenz | Pixel | Grund |
+|---|---|---|---|---|---|
+| Pollen | Helianthus annuus pollen 1.jpg; Ersatz Misc pollen.jpg | Dartmouth Electron Microscope Facility | gemeinfrei | 1228×960 | REM, Pollenkörner; Maßstab prüfen |
+| Windbestäubung | Ehrenbach, hazel catkins.jpg; Ersatz Hazel catkins, Geisenheim.jpg | Gerda Arendt | CC0 | 4000×3000 | Haselkätzchen, hängende Staubblätter |
+| Insektenbestäubung | Honey bee collecting nectar.jpg (CC BY-SA 4.0, Prasan Shrestha, 7636×5091); Ersatz European honey bee extracts nectar.jpg (gemeinfrei, John Severns, 1620×1280); Hummel: Bumblebee October 2007-3.jpg (CC BY-SA 3.0, Alvesgaspar) | siehe Klammer | siehe Klammer | groß | Insekt an Blüte, Pollen am Körper (prüfen) |
+| Frucht entsteht | Apple-tree blossoms 2017 G3.jpg (gemeinfrei erklärt, George Chernilevsky, 5500×4000) | Chernilevsky | gemeinfrei | 5500×4000 | Apfelblüte; Apfel-Foto fehlt noch |
+| Flugfrüchte | Silver Maple Samaras.jpg (gemeinfrei, USFWS Midwest, 4648×3264); Ersatz Maple (Acer sp.) Samara, Saskatoon.jpg (CC BY-SA 4.0, Ryan Hodnett) | siehe Klammer | | groß | Schraubenflieger |
+| Klettfrüchte | Arctium lappa 2026 G2.jpg bzw. Arctium lappa BW 2026 G1.jpg (CC BY 4.0, Chernilevsky); ArctiumLappa4.jpg (CC BY-SA 3.0, Christian Fischer) | | | 2853–4800 px | Klette; Frucht am Fell noch nicht gefunden |
+| Keimung Bohne | Navy Bean Seed to Seedling Germination.jpg (CC BY-SA 4.0, B. Domangue, 2290×1635); Dicke Bohne (Vicia faba) Keimling, Josef Schlaghecken.jpg (CC BY-SA 4.0); Germinating seeds and seedlings of broad bean and goosegrass Wellcome V0043495.jpg (CC BY 4.0, historische Zeichnung) | | | | Stadien |
+| Keimungsversuch | Close-up of garden cress (Lepidium Sativum), 2025-01-19.jpeg (CC0, Nylki, 4032×3024); Kresse (Lepidium sativum) …, Josef Schlaghecken.jpg (CC BY-SA 4.0) | | | | Kresse im Versuch (Schalen mit Licht/Dunkel selbst zeichnen) |
+| **Lücken** | ganze Pflanze mit Wurzel; Blütenlängsschnitt; Löwenzahn-Schirmflieger; Gräserblüte; Kokosnuss am Strand; Springkraut-Frucht; Erdbeer-Ausläufer; Brutblatt; Kartoffelknolle; Pollenschlauch | | | | Suchen lieferte nur Buchscans oder nichts Passendes. Vorschlag: Pflanze, Blütenschnitt, Pollenschlauch, Lebenskreis, Ableger als Zeichnung (Fable-Agent); Fotos später mit gezielter Suche nachladen |
+
+**Quellen (nur als Suchtreffer gesehen, nicht vollständig geöffnet, ungeprüft im Detail):** KMK-Bildungsstandards Biologie MSA 2024 (https://www.iqb.hu-berlin.de/bista/subject/2024_06_13WeBiS_.pdf), Karte lernapps.net/apps/map/biologie, Schulmaterial zur Blüte (https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/bluetenstaende-bluete-und), Keimung (https://www.spektrum.de/lexikon/biologie/keimung/35764, https://lehrerfortbildung-bw.de/u_matnatech/bio/gym/bp2004/fb3/5_kenntnis/7_keim/450_keimung_und_wachstum). `.vibe/research-biologie.md` aus lernapps/apps: kein Zugriff in dieser Session (ungeprüft). Fakten übernehme ich, keine Sätze.
+
 
 ## Explore
 
@@ -44,33 +95,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -80,17 +133,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: (Auftrag #407, Orchestrator) Lebenskreis der Blütenpflanze verstehen: Bau, Bestäubung, Frucht und Samen, Verbreitung, Keimung, ungeschlechtliche Vermehrung. Lernende zerlegen eine virtuelle Pflanze und planen den Keimungsversuch selbst.
+- Learners: Biologie, Klasse 5-6, kein Vorwissen außer Alltag; Fachwörter werden pro Seite erklärt.
+- Model and focus: (guess) Katalog-Beispiele nicht geprüft; Fokus auf Beobachten (Fotos, Zerlegen, Windkanal) und Planen des Versuchs.
+- Hurdles: Fehlvorstellungen siehe Notes (Pflanzen essen Erde; Bestäubung = Befruchtung; Frucht = Obst; Samen brauchen Erde/Licht). Experimente: Keimungsversuch mit Kresse.
+- Content: aus dem Auftrag und Quellen, von mir geschrieben; kein eigenes Material des Orchestrators.
+- Amount: 2 Kapitel, 5 Bausteine, je Baustein 1-2 Seiten (guess: 8-9 Seiten), Selbsteinschätzung je Kapitel.
+- Languages: nur Deutsch (Regeln 2).
+- Look and feel: ruhig wie ein Arbeitsblatt (Runtime), Dunkelmodus der Runtime.
+- Terms: Lebenskreis, Blütenpflanze, Sprossachse, Staubblatt, Fruchtblatt, Bestäubung, Befruchtung, Keimung; Versuch: Vermutung, Variable, Kontrolle, Ergebnis.
+- Finding the app: (guess) „Blütenpflanzen Klasse 5 6 Bestäubung Keimung Versuch Erklärung“.
 
 ## Plan
 
@@ -101,10 +153,11 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
+- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
@@ -119,7 +172,9 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 
 ## Code
 
@@ -134,11 +189,16 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+      `.agents/skills/lernapps-explainer/references/blocks.md` and
+      `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
+      `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 <!-- tasks: pattern: the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
@@ -161,7 +221,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
