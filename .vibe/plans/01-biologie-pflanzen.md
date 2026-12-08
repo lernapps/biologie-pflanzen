@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -128,9 +128,10 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Schnitt, Lebenskreis, Komponenten passen. Schemata zeichnen lassen (Blütenlängsschnitt, Pollenschlauch, Lebenskreis, Pflanzenorgane); für Arten Fotos suchen (Löwenzahn, Erdbeer-Ausläufer, Kartoffel, Kokosnuss, Springkraut, Brutblatt, Gras), eine Anfrage nach der anderen mit Pause, eigener User-Agent, Dateiseite vor dem Einbau öffnen; ganze Pflanze darf Zeichnung sein. research-biologie.md per raw.githubusercontent.com. Je Fakt mindestens eine geöffnete Quelle, sonst ungeprüft. Stand auf work pushen.
 
 ### Answers
 
@@ -156,17 +157,17 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
@@ -178,6 +179,35 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
+
+**Seiten und Kapitel:** 5 Seiten, 2 Kapitel (siehe Notes); Skizzen in `.vibe/sketches/seiten.md`. Abschnitts-IDs auf jeder Seite gleich: `einstieg`, `erklaerung`, `uebung`, `rueckblick`. Voraussetzungen außerhalb: keine, also weder Wiederholungsseite noch Link.
+
+**Muster:**
+- Teile und Aufgaben (Organe, Blüte): `labelled-figure` + `matching` Teil ↔ Aufgabe; Daten `src/data/pflanzenteile.yaml` (je Teil einmal).
+- Ordnen (Pollenweg, Lebenskreis, Keimstadien): `ordering` heutige Version. **ordering+** bei Pollenweg, Lebenskreis, Keimstadien (Bilder, Kreislauf, Tastatur).
+- Beurteilen: `true-false` mit Grund im Feedback (Fehlvorstellungen) und `single-choice` mit typischem Fehler je Option.
+- Vergleichen: `table` (Wind- und Insektenblüte; geschlechtlich und ungeschlechtlich), Gestaltung wie Steckbrief aus #406 (offen).
+- Erklären aus dem Bau: Fruchtbild als `material` + `single-choice` „Wie wird sie verbreitet?“, Feedback begründet.
+- Versuch planen: Komponente `Keimungsplaner`; die Seite hat zusätzlich eine Pflichtfrage.
+- Daten lesen: Keimungstabelle über Tage aus `src/data/keimung.yaml`, `single-choice` zum Schluss.
+
+**Komponenten (nur wo kein Block reicht), je Lernhandlung:**
+- `Lebenskreis` (Anzeige, Prop `stufe`, Texte als Props, kein Text im SVG, `nojs`): Lernende sehen, wo sie im Kreis stehen und was schon dazukam. Wiederkehrendes Bild.
+- `Windkanal`: Lernende wählen eine Frucht, schalten Wind an und lesen die Flugweite als Balken ab. Grenze: Modellwerte aus `src/data/fruechte.yaml`, kein echter Versuch (steht auf der Seite).
+- `Keimungsplaner` (Übungskomponente): Lernende planen: Vermutung, eine Variable, Kontrolle; `check` prüft genau einen Faktor und gleiche Bedingungen sonst. Grenze: prüft den Plan, keine echte Keimung.
+- Virtuelle Pflanze zum Zerlegen: zuerst `labelled-figure` + `matching`; eine Zerlege-Komponente nur bei Bedarf. Meldung an den Orchestrator: Blüte (Seite 2) wird mit 3D-Betrachter deutlich besser.
+
+**Bilder:** Fotos aus Commons nach `src/images/` (Quelle, Urheber, Lizenz, Link; Dateiseite vor Einbau öffnen, Bild ansehen). Zeichnungen (Fable-Agent, CC BY-SA 4.0, Oliver Jägle): Pflanze mit Organen, Blütenlängsschnitt, Pollenschlauch, Lebenskreis, Ableger-Schema. 3D: Blüte als GLB in `assets/3d/` mit vorgerenderten Ansichten.
+
+**Engagement je Seite (Einstieg · Wechsel · Belohnung · Geschichte):**
+- Pflanzenorgane: Vermutung „Wurzel ab?“ · sehen → zuordnen → begründen · Lebenskreis Stufe 1 gewonnen · Geschichte: Kresse-Töpfchen auf dem Fensterbrett begleitet alle Seiten (guess).
+- Blüte und Bestäubung: Biene-Foto, „was holt sie, was bringt sie?“ · Legebild → Pollenweg ordnen → Wind vs. Insekt · Lebenskreis Stufe 2-3 · Töpfchen blüht.
+- Früchte und Samen: Ahornflügel fliegt · Windkanal ausprobieren → Zuordnen → beurteilen · Stufe 4-5 · Samen des Töpfchens fliegen.
+- Ungeschlechtliche Vermehrung: Erdbeer-Ausläufer sehen · Vergleich → zuordnen · Abkürzung im Kreis · Tochterpflanze.
+- Keimung: Vermutung wählen · Plan bauen → Tabelle lesen → Schluss · Kreis geschlossen, Rückblick · Das Töpfchen keimt wieder.
+
+**Wie ein späterer Agent weiterbaut:** neues Kapitel = Ordner mit `chapter.yaml`, Eintrag in `src/app.yaml`, Bausteine auf der Seite nennen, Daten in `src/data/`, Komponenten wie oben mit Test.
+
 
 ## Code
 
@@ -202,11 +232,20 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Zeichnungen in Auftrag geben (Fable-Agent, SVG, CC BY-SA 4.0): Pflanze mit Organen, Lebenskreis-Stationen; Foto der ganzen Pflanze oder Zeichnung; Dateiseiten der Fotos öffnen, Bilder ansehen, Nachweis in src/images. Zeigt: Bildbasis für Seite 1.
+- [ ] Musterseite Pflanzenorgane (Kapitel 1): Einstieg-Vermutung, labelled-figure mit Datenfile pflanzenteile.yaml, matching, true-false mit Grund, Komponente Lebenskreis (Stufe 1). Zeigt die Pflanze zum Zerlegen und den ersten Teil des Lebenskreises.
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite Blüte und Bestäubung: Zeichnung Blütenlängsschnitt und Pollenschlauch, Fotos Biene, Haselkätzchen, Pollen; Legebild (matching), Pollenweg (ordering, ordering+), Vergleichstabelle Wind und Insekt, Übung Bestäubung ≠ Befruchtung. Eventuell zwei Seiten.
+- [ ] Seite Verbreitung von Früchten und Samen: Fotos Ahorn, Pusteblume, Klette, Kokosnuss, Springkraut; Komponente Windkanal mit fruechte.yaml; Zuordnung und Begründung; Lebenskreis Stufe 4-5.
+- [ ] Seite Ungeschlechtliche Vermehrung: Fotos Erdbeer-Ausläufer, Brutblatt, Kartoffelknolle; Zeichnung Ableger; Vergleichstabelle; Übungen; Lebenskreis mit Abkürzung.
+- [ ] Seite Experiment zur Keimung: Komponente Keimungsplaner (Vermutung, Variable, Kontrolle, Ergebnis), keimung.yaml mit Tagesdaten, Auswertung, Anleitung für Klasse oder zu Hause, Lebenskreis Stufe 6-7 und Rückblick.
+- [ ] Kapitel-Einstieg, Selbsteinschätzung je Kapitel, Glossar (Fachwörter pro Seite erklärt), Seite Medienübersicht, Lizenzdateien (LICENSE MIT, LICENSE-CONTENT.md CC BY-SA 4.0, README-Satz, Urheber Oliver Jägle statt Claude).
+- [ ] Fremde Bilder und 3D: Blüte als GLB in assets/3d/ plus vorgerenderte Ansichten (Fable-Agent); Meldung an den Orchestrator: Blüte-Seite profitiert vom 3D-Betrachter.
+- [ ] Eigenschaftsprüfung per Skript: alle Antworten jeder Übung durchprobieren, typische Fehler paarweise unterscheidbar; alle Seiten bei 360 und 1280 px ansehen.
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
