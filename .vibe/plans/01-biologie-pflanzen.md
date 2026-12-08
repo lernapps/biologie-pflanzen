@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -92,6 +92,9 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
 
 **Lernenden-Prüfung der Musterseite (Klasse 5-6, Agent), behoben:** Einstieg erklärt Pollen nicht mehr durch die Antwort selbst; Wörter beim ersten Vorkommen erklärt (Fortpflanzung, weiblich/männlich, Knospe, Kätzchen, Pflanzenart statt „Art“, „der Länge nach“); Legende nennt „Teil des Staubblatts/Fruchtblatts“; Pollenschlauch-Bild: Pollenkorn und Pollenzelle benannt; Tabelle gekürzt (360 px); Hasel-Aufgabe ohne Foto, ohne Jahreszeit-Begründung; Lebenskreis mit Nummern und Pfeil; Station „Bestäubung und Befruchtung“.
 **Funde für den Orchestrator (Plattform, nicht von mir behoben):** (1) `matching` und `ordering` geben nur „x von y richtig“, keinen eigenen Grund je Fehler; (2) `true-false` zeigt bei falscher Antwort einen Einheitssatz; (3) `ordering` ist heute eine Auswahlliste „Platz 1-5“, kein Ziehen (ordering+); (4) Tabellen werden bei 360 px seitlich abgeschnitten, ohne Hinweis zum Wischen; (5) Lizenzabzeichen deckt unten rechts etwas ab; (6) `chromium.launch()` ohne Pfad scheitert hier (Build 1255 erwartet, 1243 installiert).
+
+
+**Gesamtprüfung (Lernende, Fachprüfer, Anspruch der Übungen), was ich behoben habe:** Siehe PR #1. Kurz: Übungen mit Anspruch (Nachtrag 4) statt trivialer Fragen; Fachfehler Klette, Löwenzahn, Hasel, „männliche Zelle“; Keimungsplaner lässt dunkle und kühle Schalen zu (nur Trockenheit ist ein Fehler); Glossar 24 Begriffe; Brückensätze und Kresse-Töpfchen; Blüte auf zwei Seiten geteilt (Textmenge); 3D-Blüte (`labelled-figure` mit `model`); Update auf tooling 0.24.1. Nicht behoben: einzelne Übungen bleiben nah am Alltagswissen; `ordering` ist noch die Auswahl „Platz n“ (`# ordering+` markiert).
 
 **Quellen (nur als Suchtreffer gesehen, nicht vollständig geöffnet, ungeprüft im Detail):** KMK-Bildungsstandards Biologie MSA 2024 (https://www.iqb.hu-berlin.de/bista/subject/2024_06_13WeBiS_.pdf), Karte lernapps.net/apps/map/biologie, Schulmaterial zur Blüte (https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/bluetenstaende-bluete-und), Keimung (https://www.spektrum.de/lexikon/biologie/keimung/35764, https://lehrerfortbildung-bw.de/u_matnatech/bio/gym/bp2004/fb3/5_kenntnis/7_keim/450_keimung_und_wachstum). `.vibe/research-biologie.md` aus lernapps/apps: kein Zugriff in dieser Session (ungeprüft). Fakten übernehme ich, keine Sätze.
 
@@ -259,7 +262,7 @@ page, which a link. -->
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
