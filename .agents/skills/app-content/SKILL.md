@@ -36,13 +36,19 @@ Wiederholungsseite.
 
 ## Content structure
 
-- Jede Seite hat die Abschnitte `einstieg` (etwas sehen oder vermuten), `erklaerung`, `uebung`, `rueckblick`
-  (Lebenskreis, was jetzt geklärt ist). Höchstens zwei Ebenen. Seiten, die ein Foto brauchen, zeigen es im `einstieg`.
-- Roter Faden (Geschichte, einfach): ein Kresse-Töpfchen auf dem Fensterbrett. Keine Figuren mit Namen.
-- Eine Seite hat 1-3 Übungen, die jede falsche Antwort mit typischem Fehler eigens begründen. Beispiele im Lesetext
-  verraten keine Lösung. Übungen sind allein verständlich (kein „oben“, kein „drück Prüfen“).
-- Versuche zum Mitmachen (Keimung mit Kresse auf Watte) stehen als Anleitung für Klasse oder Zuhause auf der Seite;
-  die Prüfung ist trotzdem eine Übung der Seite.
+- Jede Seite: Abschnitte `einstieg` (etwas sehen oder vermuten, mit einer ersten Aufgabe oder einem Foto), `erklaerung`
+  (Unterabschnitte mit eigenen ids, z. B. `bau`, `bestaeubung`, `befruchtung`), `uebung` und `rueckblick` (Lebenskreis).
+  Höchstens zwei Ebenen, höchstens 350 Wörter Text, nie mehr als vier Textblöcke hintereinander (`definition` zählt mit).
+- Kapitel `bau` (Seiten `pflanzenorgane`, `bluete-und-bestaeubung`) und `samen` (`fruechte-und-samen`,
+  `ungeschlechtliche-vermehrung`, `keimung-experiment`). Muster-Seite: `bau/bluete-und-bestaeubung`.
+- Roter Faden: ein Kresse-Töpfchen (nur im `intro` in `src/app.yaml`), keine Figuren mit Namen.
+- Eine Seite hat 4-7 Übungen, die jede falsche Antwort mit typischem Fehler eigens begründen (`info` je Option).
+  Beispiele im Lesetext verraten keine Lösung. Übungen sind allein verständlich: ein Bild oder eine Tabelle zur Übung
+  steht als `material` in der Frage, nie als Nachbarblock.
+- Selbsteinschätzung je Kapitel in `chapter.yaml` (`selfAssessment`), drei Übungen je Seite, nur solche, die allein
+  verständlich sind.
+- Versuche zum Mitmachen (Keimung mit Kresse auf Watte) stehen als Anleitung im Kasten `note` der Seite; die Prüfung ist
+  trotzdem eine Übung der Seite.
 
 ## Terminology
 
@@ -57,25 +63,39 @@ Wiederholungsseite.
 
 ## Exercise patterns
 
-- Teile und Aufgaben: `labelled-figure` + `matching` Teil ↔ Aufgabe; Daten `src/data/pflanzenteile.yaml`.
-- Ordnen: `ordering` (Pollenweg, Lebenskreis, Keimstadien); `ordering+` später (Bilder, Kreislauf, Tastatur).
-- Beurteilen: `true-false` mit Grund im Feedback; `single-choice` mit typischem Fehler je Option.
-- Vergleichen: eingebauter `table`-Block; Zeilen = Merkmale, Spalten = Arten/Fälle, erste Spalte als Kopf, Symbole nur
-  zusätzlich zu Wörtern (Form für den Steckbrief-Vergleich, festgelegt in #407).
-- Erklären aus dem Bau: Fruchtbild als `material`, Frage nach der Verbreitung.
-- Versuch planen: Komponente `Keimungsplaner`. Daten lesen: Tabelle `src/data/keimung.yaml`.
+- Teile und Aufgaben: `matching` mit `pairsFrom: material` (Zeichnung mit Nummern, `legend: false`) und `matching` mit
+  `pairs` Teil ↔ Aufgabe. Beispiel: `bau/bluete-und-bestaeubung.yaml`, ids `blueten-teile-benennen` und
+  `blueten-teile-aufgaben`.
+- Ordnen: `ordering` (`weg-des-pollens`, `bis-zur-verbreitung`, `auslaeufer-schritte`, `keimstadien`), jeweils mit dem
+  Kommentar `# ordering+` darüber. Sobald der neue Block in app-templates da ist, werden diese umgestellt.
+- Beurteilen: `true-false` und `single-choice` mit typischem Fehler je Option, `multiple-choice` für Aussagen.
+- Vergleichen: eingebauter `table`-Block, `header` + `rowHeaders: true`, Zeilen = Merkmale, Spalten = Fälle, höchstens
+  drei Spalten, kurze Zellen, kein Symbol ohne Wort (Form festgelegt in #407 für den Steckbrief-Vergleich).
+- Erklären aus dem Bau: Foto als `material`, Frage nach der Verbreitung (`klette-weg`).
+- Versuch planen: Übungskomponente `Keimungsplaner` (zwei Schalen, drei Faktoren; richtig, wenn sich die Schalen in
+  genau dem gefragten Faktor unterscheiden; drei typische Fehler mit eigener Meldung). Seed 1, 2, 3 = Wasser, Licht,
+  Temperatur. Daten lesen: Tabelle als `material` (`ergebnis-auswerten`, Werte erfunden und so gekennzeichnet).
+- Komponenten (alle in `src/components/`, je mit `.ts` und Test): `Lebenskreis` (Anzeige; Props `stufe`, `namen`,
+  `ohneNeu`, `abkuerzung`), `Windkanal` (Anzeige; Früchte aus `src/data/fruechte.yaml`, Weiten sind Modellwerte),
+  `Keimungsplaner` (Übung). In der Vorschau mit `npm run dev` laufen die Komponenten hier nicht an (Inseln werden nicht
+  hydratisiert); zum Prüfen `npx vp build` und `npx vp preview`.
 
 ## Figures
 
-- Fotos aus Wikimedia Commons (CC BY, CC BY-SA, CC0, gemeinfrei) in `src/images/`, mit Quelle, Urheber, Lizenz, Link
-  und genannter Bearbeitung auf der Seite „Medienübersicht“. Dateiseite vor Einbau öffnen, Bild ansehen,
-  mindestens 1200 px, unter etwa 300 kB, WebP oder JPEG. Alternativtext sagt, was man sehen soll.
-- Zeichnungen (Fable-Agent): Autor Oliver Jägle, CC BY-SA 4.0, ohne Text im SVG, Beschriftung über `labelled-figure`
-  mit Legende, unten rechts etwa 35 Einheiten frei für das Lizenz-Abzeichen, Kontrast mindestens 4,5:1, Farbe nie
-  allein als Unterschied.
-- Wiederkehrendes Bild: Lebenskreis (Komponente `Lebenskreis`, Prop `stufe`): Pflanze → Blüte → Bestäubung → Frucht und
-  Samen → Verbreitung → Keimung → neue Pflanze.
-- 3D nur für die Blüte: GLB in `assets/3d/`, vorgerenderte Ansichten in `src/images/`.
+- Fotos aus Wikimedia Commons (CC BY, CC BY-SA, CC0, gemeinfrei) in `src/images/`; im Block `source` die Commons-Seite und
+  `licence` kurz: „Lizenz, Urheber“ (lange Texte machen die Medienübersicht bei 360 px zu breit). Jedes Foto angesehen:
+  `honigbiene-pollen`, `haselkaetzchen`, `ahorn-fluegelfruechte`, `loewenzahn-pusteblume`, `klette-haken`,
+  `brutblatt-kalanchoe`, `kresse-keimlinge`. Mindestens 1000 px, unter etwa 300 kB.
+- Zeichnungen (Fable-Agent, CC BY-SA 4.0, Oliver Jägle) als SVG ohne Text: `blueten-laengsschnitt`, `pollenschlauch`,
+  `pflanze-organe`, `erdbeere-auslaeufer`. Palette: Kelchblatt #4F8F3A, Kronblatt #E58FB2, Staubfaden #F2D95C, Staubbeutel
+  #E8903A, Pollen #F2C400, Fruchtblatt #A9CF7A, Samenanlage #8A5A2B, Wurzel #9C6B3C, Boden #E8D9BE, Hintergrund #FFFDF5.
+  Beschriftung nur über `labelled-figure` mit Legende; Markerpositionen in Prozent stehen im YAML der Seite.
+- Wiederkehrendes Bild: `Lebenskreis` mit sieben Stationen (Pflanze, Blüte, Bestäubung und Befruchtung, Frucht und Samen,
+  Verbreitung, Keimung, Neue Pflanze); `stufe` ist die neue Station, `ohneNeu` für Seiten ohne neue Station.
+- Nicht gefunden: Kokosnuss, Springkraut, Kartoffelknolle (Foto gesehen, aber unübersichtlich), Pollen-REM (Download
+  scheiterte). Fotos der Wikimedia-Dateien prüfen: Der Titel kann täuschen (eine „Strawberry Runners“-Datei war ein
+  Konzertfoto).
+- 3D: noch keins; die Blüte-Seite würde mit dem 3D-Betrachter deutlich besser (gemeldet).
 
 ## Sources
 
@@ -92,6 +112,7 @@ Wiederholungsseite.
 2. Pro Kompetenz eine Seite mit den vier Abschnitten, `competencies: [<id>]`, Übungen nach den Mustern oben.
 3. Daten in `src/data/`, Bilder mit Nachweis in `src/images/` und `medien/`, Komponenten mit Test in `src/components/`.
 4. Die Lebenskreis-Stufe der neuen Seite eintragen; Glossar durch `definition` ergänzen.
+4a. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 5. `npx --no -- lernapps check`, Seiten bei 360 und 1280 px ansehen, Commit auf `work` bzw. `increment/<stufe>`.
 
 ## Rules learned from mistakes

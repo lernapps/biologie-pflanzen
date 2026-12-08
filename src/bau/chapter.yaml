@@ -2,3 +2,13 @@
 title: Bau der Pflanze und der Blüte
 summary: Du lernst die Organe einer Blütenpflanze kennen, zerlegst eine Blüte und verfolgst den Weg des Pollens.
 pages: [pflanzenorgane, bluete-und-bestaeubung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /bau/pflanzenorgane/#wurzel-ab
+        - /bau/pflanzenorgane/#organe-aufgaben
+        - /bau/pflanzenorgane/#nahrung-aus-dem-boden
+    - exercises:
+        - /bau/bluete-und-bestaeubung/#blueten-teile-aufgaben
+        - /bau/bluete-und-bestaeubung/#weg-des-pollens
+        - /bau/bluete-und-bestaeubung/#bestaeubung-oder-befruchtung

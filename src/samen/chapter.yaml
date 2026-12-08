@@ -2,3 +2,17 @@
 title: Vom Samen zur neuen Pflanze
 summary: Du erfährst, wie Früchte und Samen reisen, wie Pflanzen sich ohne Samen vermehren und was ein Samen zum Keimen braucht.
 pages: [fruechte-und-samen, ungeschlechtliche-vermehrung, keimung-experiment]
+selfAssessment:
+  pages:
+    - exercises:
+        - /samen/fruechte-und-samen/#frucht-und-weg
+        - /samen/fruechte-und-samen/#klette-weg
+        - /samen/fruechte-und-samen/#aussagen-frucht
+    - exercises:
+        - /samen/ungeschlechtliche-vermehrung/#ohne-samen
+        - /samen/ungeschlechtliche-vermehrung/#auslaeufer-bestaeubung
+        - /samen/ungeschlechtliche-vermehrung/#kopie-der-mutter
+    - exercises:
+        - /samen/keimung-experiment/#versuch-planen
+        - /samen/keimung-experiment/#warum-nur-einen
+        - /samen/keimung-experiment/#ergebnis-auswerten
