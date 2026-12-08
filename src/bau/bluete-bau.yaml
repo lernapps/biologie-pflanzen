@@ -51,7 +51,7 @@ blocks:
           - type: labelled-figure
             image: images/blueten-laengsschnitt.svg
             alt: "Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8)."
-            caption: Eine Blüte, der Länge nach durchgeschnitten.
+            caption: Eine Blüte. Das Bild zeigt sie der Länge nach durchgeschnitten. Im 3D-Modell blendest du mit dem Augen-Symbol Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere.
             legend: true
             labels:
               - { marker: "1", x: 32.8, y: 81.7, node: Kelchblatt, text: Kelchblatt }
