@@ -51,7 +51,7 @@ Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, wei
 
 #### Frucht und Samen
 
-Nach der Befruchtung wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
+Auf der letzten Seite war die Befruchtung der Schluss. Danach wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
 Samenanlage geworden ist. Eine Frucht ist nicht nur Obst: Auch kleine, trockene Früchte mit Flügel oder
 Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebenfalls eine Frucht.
 
@@ -61,14 +61,14 @@ Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebe
 
 #### Drei Wege der Verbreitung
 
-Fällt ein Samen direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum sind die meisten
+Fällt eine Frucht direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum sind die meisten
 Früchte so gebaut, dass sie weit reisen: mit dem Wind, mit Wasser oder mit Tieren.
 
 Drei Wege der Verbreitung:
 - Weg | Bau von Frucht oder Samen | Beispiele
 - Wind | leicht, mit Flügel oder Schirm | Ahorn, Löwenzahn
 - Wasser | schwimmt, Luft in der Hülle | Kokosnuss, Seerose
-- Tiere | Haken am Fruchtstand oder saftig | Klette, Kirsche
+- Tiere | Haken am Kopf mit den Früchten oder saftig | Klette, Kirsche
 
 - **Verbreitung**: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
 
@@ -96,7 +96,7 @@ Bild: Mehrere kugelige Köpfe der Klette. Sie sind von vielen steifen, grünen S
 
 ### Das hast du geschafft
 
-Du weißt jetzt, wie Früchte und Samen reisen. Im Lebenskreis kommen Frucht und Samen und die Verbreitung dazu.
+Du weißt jetzt, wie Früchte und Samen reisen. Im Lebenskreis kommen Frucht und Samen und die Verbreitung dazu. Es gibt aber auch einen Weg ohne Samen.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft), 3. Bestäubung und Befruchtung (geschafft), 4. Frucht und Samen (geschafft), 5. Verbreitung (jetzt neu), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
@@ -106,7 +106,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle. – Zu viele Pflanzen auf einem Fleck wachsen schlecht.
-  - ✗ Aus Früchten, die unter der Mutter liegen, wächst nie etwas. – Doch, einige keimen auch dort. Aber es bleibt eng.
+  - ✗ Aus Früchten, die unter der Mutter liegen, wächst nie etwas. – Doch, einige wachsen auch dort an. Aber es bleibt eng.
   - ✗ Die Mutterpflanze würde die jungen Pflanzen auffressen. – Pflanzen fressen nichts. Sie nehmen anderen nur Platz und Licht.
   - ✗ Die Früchte würden dort sofort verfaulen. – Sie verfaulen nicht sofort. Das Hauptproblem ist das Gedränge.
 - Lösung: Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle.
@@ -115,7 +115,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 ### Aufgabe ohne-haare
 
-- Aufgabe: Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Windkanal fliegen. Was erwartest du?
+- Aufgabe: Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Wind fliegen. Was erwartest du im Vergleich zu einer Haselnuss?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss. – Die Haare fangen den Wind wie ein Schirm. Ohne sie fällt die Frucht schnell zu Boden.
@@ -129,7 +129,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 - Aufgabe: Du findest unbekannte Früchte. Wie werden sie wahrscheinlich verbreitet? Verbinde jede Beschreibung mit einem Weg.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: sehr leicht und mit einem Haarschopf – Der Wind trägt sie; kugelig mit vielen Haken und wächst am Wegrand – Sie bleibt im Fell hängen; groß mit einer luftgefüllten Faserhülle und wächst am Strand – Sie schwimmt auf dem Wasser; saftig und süß mit einem harten Kern – Ein Tier frisst sie
+- Lösung: sehr leicht und mit einem Haarschopf – Der Wind trägt sie; kugelig mit vielen Haken und wächst am Wegrand – Sie bleibt im Fell hängen; groß mit einer luftgefüllten, schwimmfähigen Hülle und wächst am Strand – Sie schwimmt auf dem Wasser; saftig und süß mit einem harten Kern – Ein Tier frisst sie
 - Erklärung: Aus dem Bau einer Frucht kann man ihren Weg ablesen.
 - Link: [../?via=tutor#frucht-und-weg](../?via=tutor#frucht-und-weg)
 
@@ -142,7 +142,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
   - ✗ Die Pflanze ist krank, und die Köpfe sind abgefallen. – Die Köpfe sind nicht krank. Sie sollen mit Haken haften.
   - ✗ Nichts, denn die Köpfe fallen immer direkt unter der Pflanze zu Boden. – Die Haken sorgen dafür, dass sie hängen bleiben.
 - Lösung: Du trägst die Früchte weg, und die Pflanze kann an einem neuen Ort wachsen.
-- Erklärung: Haken sind eine Angepasstheit an die Verbreitung durch Tiere.
+- Erklärung: Haken sind eine Angepasstheit, ein Merkmal, das zum Weg der Verbreitung durch Tiere passt.
 - Link: [../?via=tutor#klette-weg](../?via=tutor#klette-weg)
 
 ### Aufgabe aussagen-frucht

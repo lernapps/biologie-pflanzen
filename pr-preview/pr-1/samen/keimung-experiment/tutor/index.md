@@ -51,9 +51,9 @@ Bild: Viele junge Kressepflanzen dicht an dicht, von der Seite fotografiert. Sie
 
 #### Was bei der Keimung passiert
 
-Ein Samenkorn ist trocken und ruht. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
-**Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern.
-Anfangs lebt der Keimling von den Reservestoffen im Samen.
+Auch der Samen deines Kresse-Töpfchens vom Anfang war einmal trocken und ruhte. Damit er keimt, braucht er Wasser, Wärme und Luft. Ob er Licht braucht, ist von Art zu Art verschieden. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
+**Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern, den ersten kleinen Blättern.
+Anfangs lebt der Keimling von den Reservestoffen im Samen, das sind Vorräte, die der Samen mitbringt.
 
 - **Keimling**: Die kleine junge Pflanze im Samen. Sie wächst bei der Keimung heraus.
 
@@ -96,7 +96,7 @@ wie viele Samen keimen. Wasche dir nach dem Versuch die Hände.
 
 ### Der Kreis ist geschlossen
 
-Aus dem Samen ist wieder eine Pflanze geworden. Im Lebenskreis sind jetzt alle Stationen geschafft.
+Aus dem Samen ist wieder eine Pflanze geworden, so wie dein Kresse-Töpfchen vom Anfang. Im Lebenskreis sind jetzt alle Stationen geschafft, und er beginnt wieder von vorn.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Bestäubung und Befruchtung, 4. Frucht und Samen, 5. Verbreitung, 6. Keimung und 7. Neue Pflanze. Alle sieben sind geschafft, der Kreis ist geschlossen.
 
@@ -175,6 +175,6 @@ Nr. | Aufgabe | Lösung | F1 | F2 | F3 | F4
 
 - Aufgabe: Bringe die Stadien der Keimung in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der trockene Samen quillt mit Wasser auf., 2. Die Samenschale platzt, und die Keimwurzel kommt heraus., 3. Der Keimspross wächst nach oben, die Keimblätter entfalten sich., 4. Die ersten richtigen Laubblätter wachsen.
+- Lösung: 1. Der trockene Samen quillt mit Wasser auf., 2. Die Samenschale platzt, und die Keimwurzel kommt heraus., 3. Der Keimspross wächst nach oben, die Keimblätter entfalten sich., 4. Die ersten richtigen Blätter (Laubblätter) wachsen.
 - Erklärung: Zuerst kommt das Wasser, dann bricht die Wurzel heraus, danach wächst der Spross, und zuletzt wachsen die ersten Laubblätter.
 - Link: [../?via=tutor#keimstadien](../?via=tutor#keimstadien)

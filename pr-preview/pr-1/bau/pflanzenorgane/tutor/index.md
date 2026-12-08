@@ -54,9 +54,9 @@ Bild: Eine ganze Blütenpflanze, im Boden aufgeschnitten gezeigt. Über der Erde
 
 Die Organe und ihre Aufgaben:
 - Organ | Aufgabe
-- Wurzel | hält die Pflanze im Boden fest und nimmt Wasser mit Mineralstoffen auf
+- Wurzel | hält die Pflanze fest, nimmt mit vielen feinen Wurzeln Wasser und Mineralstoffe auf
 - Sprossachse | trägt Blätter und Blüten und leitet Wasser nach oben
-- Blatt | stellt mit Licht aus Wasser und Luft Traubenzucker her
+- Blatt | stellt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze
 - Blüte | dient der Fortpflanzung
 
 - **Mineralstoffe**: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.
@@ -78,13 +78,13 @@ stellt sie im Blatt selbst her.
 
 ### Das hast du geschafft
 
-Du kennst jetzt die Organe der Pflanze. Der Lebenskreis beginnt mit der Pflanze.
+Du kennst jetzt die Organe der Pflanze. Der Lebenskreis beginnt mit der Pflanze. Als Nächstes schneidest du die Blüte auf.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung und Befruchtung (kommt noch), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
 ### Aufgabe zwei-kressepflanzen
 
-- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
+- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz (darin sind Mineralstoffe gelöst). Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen. – Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.

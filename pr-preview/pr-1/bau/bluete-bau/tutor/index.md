@@ -49,19 +49,27 @@ Die Teile einer Blüte benennen und ihre Aufgaben erklären.
 
 #### Der Bau der Blüte
 
-Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
+Auf der letzten Seite hast du die Blüte als Organ kennengelernt. Mit ihr pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
 Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
 Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum herum stehen die **Staubblätter**. Sie bilden
 den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
 **Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
-
-Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Eine Blüte, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel (Teil des Staubblatts, bildet den Pollen), 4 Staubfaden (Teil des Staubblatts), 5 Narbe (Teil des Fruchtblatts, fängt den Pollen auf), 6 Griffel (Teil des Fruchtblatts), 7 Fruchtknoten (Teil des Fruchtblatts), 8 Samenanlage (mit der Eizelle)
 
 - **Staubblatt**: Der männliche Teil der Blüte. Es besteht aus dem Staubfaden und dem Staubbeutel an seiner Spitze. Der Staubbeutel bildet den Pollen.
 
 - **Fruchtblatt**: Der weibliche Teil der Blüte. Es besteht aus Narbe, Griffel und Fruchtknoten.
 
 - **Samenanlage**: Ein kleiner Körper im Fruchtknoten. In ihm liegt die Eizelle, die weibliche Zelle. Aus der Samenanlage wird später der Samen.
+
+Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Eine Blüte, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel (Teil des Staubblatts, bildet den Pollen), 4 Staubfaden (Teil des Staubblatts), 5 Narbe (Teil des Fruchtblatts, fängt den Pollen auf), 6 Griffel (Teil des Fruchtblatts), 7 Fruchtknoten (Teil des Fruchtblatts), 8 Samenanlage (mit der Eizelle)
+
+- **Pollen**: Der gelbe Blütenstaub. Er entsteht im Staubbeutel.
+
+- **Narbe**: Die klebrige Spitze des Fruchtblatts. Sie fängt den Pollen auf.
+
+- **Bestäubung**: Der Pollen kommt auf die Narbe einer Blüte. Ein Tier oder der Wind trägt ihn dorthin.
+
+- **Eizelle**: Die weibliche Zelle in der Samenanlage.
 
 ### Übungen
 
@@ -75,7 +83,7 @@ Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die gr�
 
 ### Das hast du geschafft
 
-Du kennst jetzt die Teile der Blüte. Im Lebenskreis ist die Blüte dazugekommen.
+Du kennst jetzt die Teile der Blüte. Im Lebenskreis ist die Blüte dazugekommen. Als Nächstes folgt der Weg des Pollens.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (jetzt neu), 3. Bestäubung und Befruchtung (kommt noch), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 

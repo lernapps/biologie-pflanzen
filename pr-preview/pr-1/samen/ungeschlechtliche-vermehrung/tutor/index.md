@@ -49,8 +49,8 @@ Geschlechtliche Fortpflanzung und ungeschlechtliche Vermehrung bei Pflanzen unte
 
 #### Zwei Wege zu neuen Pflanzen
 
-Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**: männliche Zelle
-und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt ihren Eltern, ist aber nicht
+Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**, denn dabei verbinden sich zwei Zellen: männliche Zelle
+und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt der Pflanze, die den Pollen und die Eizelle geliefert hat, ist aber nicht
 ganz gleich.
 
 Es geht auch ohne Blüte: Bei der **ungeschlechtlichen Vermehrung** wächst ein Stück der Pflanze zu einer
@@ -69,8 +69,6 @@ Zwei Wege im Vergleich:
 
 Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
 
-Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett. Bildunterschrift: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
-
 Bild: Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze. Bildunterschrift: Eine Erdbeerpflanze mit Ausläufer. Beschriftungen: 1 Mutterpflanze, 2 Ausläufer, 3 Tochterpflanze, 4 Wurzeln der Tochterpflanze
 
 Wege der ungeschlechtlichen Vermehrung:
@@ -79,6 +77,12 @@ Wege der ungeschlechtlichen Vermehrung:
 - Brutblatt | Kleine Pflänzchen am Blatt fallen ab und wurzeln | Kalanchoe (Brutblatt)
 - Knolle | Ein dicker Teil im Boden treibt neue Pflanzen aus | Kartoffel
 - Steckling | Ein abgeschnittener Trieb bildet Wurzeln | Geranie, Weide
+
+Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett. Bildunterschrift: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
+
+- **Knolle**: Ein dicker Teil im Boden, in dem die Pflanze Vorräte speichert, zum Beispiel die Kartoffel. Aus den Augen wachsen neue Triebe.
+
+- **Steckling**: Ein abgeschnittener Trieb, der Wurzeln bildet und zu einer neuen Pflanze wird.
 
 - **Ausläufer**: Ein langer, dünner Trieb, der über den Boden wächst. An ihm entstehen Tochterpflanzen.
 
@@ -94,7 +98,7 @@ Wege der ungeschlechtlichen Vermehrung:
 
 ### Das hast du geschafft
 
-Du kannst jetzt zwei Wege unterscheiden. Im Lebenskreis siehst du eine Abkürzung von der Pflanze zur neuen Pflanze.
+Du kannst jetzt zwei Wege unterscheiden. Im Lebenskreis siehst du eine Abkürzung von der Pflanze zur neuen Pflanze. Als Nächstes geht es um die Keimung.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Bestäubung und Befruchtung, 4. Frucht und Samen und 5. Verbreitung sind geschafft, 6. Keimung und 7. Neue Pflanze kommen noch. Eine gestrichelte Linie führt als Abkürzung von der Pflanze direkt zur neuen Pflanze: Ein Stück der Pflanze wird ohne Blüte und Samen zur neuen Pflanze.
 

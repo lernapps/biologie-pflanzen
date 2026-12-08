@@ -53,7 +53,7 @@ Bild: Eine behaarte Biene sitzt in einer geöffneten, weiß-rosa Blüte zwischen
 
 Der **Pollen** (das gelbe Pulver) muss auf die **Narbe** (die klebrige Spitze des Fruchtblatts) einer
 Blüte derselben Pflanzenart kommen, also Kirsche auf Kirsche. Dieses Übertragen heißt **Bestäubung**.
-Die Pflanze kann nicht laufen, darum helfen Tiere oder der Wind.
+Die Pflanze kann nicht laufen, darum helfen Tiere oder der Wind. Du kennst Narbe und Pollen von der letzten Seite.
 
 Insektenblüte und Windblüte im Vergleich:
 - Merkmal | Insektenblüte | Windblüte
@@ -63,17 +63,21 @@ Insektenblüte und Windblüte im Vergleich:
 - Narbe | klein, klebrig | groß, federig
 - Beispiele | Kirsche, Raps | Hasel, Gräser
 
-Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. In ihnen sitzen die männlichen Blüten, sie streuen Pollen in den Wind.
+Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie tragen viele kleine Blüten mit Staubblättern und streuen Pollen in den Wind.
 
 #### Von der Bestäubung zur Befruchtung
 
 Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
-den Griffel bis zur Samenanlage. Im Schlauch wandert die männliche Zelle nach unten. Sie trifft die Eizelle und
+den Griffel bis zur Samenanlage. Im Pollenkorn steckt die männliche Zelle. Sie wandert im Schlauch nach unten. Sie trifft die Eizelle und
 verschmilzt mit ihr.
 
 Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn (gelb, liegt auf der Narbe), 2 Pollenschlauch im Griffel, 3 Samenanlage, 4 Eizelle (am Ende des Schlauchs trifft die männliche Zelle auf sie)
 
-- **Befruchtung**: Die männliche Zelle und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
+- **Pollenschlauch**: Ein dünner Schlauch, der aus dem Pollenkorn wächst. Er führt durch den Griffel bis zur Samenanlage.
+
+- **Windblüte**: Eine Blüte, die der Wind bestäubt. Sie ist klein und hat viel leichten Pollen.
+
+- **Befruchtung**: Die männliche Zelle aus dem Pollen und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
 
 ### Übungen
 
@@ -87,7 +91,7 @@ Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenko
 
 ### Das hast du geschafft
 
-Du kennst jetzt die Bestäubung und die Befruchtung. Im Lebenskreis ist die Station Bestäubung und Befruchtung dazugekommen.
+Du kennst jetzt die Bestäubung und die Befruchtung. Im Lebenskreis ist die Station Bestäubung und Befruchtung dazugekommen. Als Nächstes wird aus der Blüte eine Frucht.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft), 3. Bestäubung und Befruchtung (jetzt neu), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
@@ -99,7 +103,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
   - ✓ Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt. – Unter dem Netz fehlt die Hilfe der Insekten.
   - ✗ Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden. – Ohne Besucher kommt der Pollen meist nicht an die Narbe.
   - ✗ Mehr Äpfel, weil das Netz die Blüten vor Regen schützt. – Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
-  - ✗ Äpfel ohne Kerne, weil der Pollen fehlt. – Ohne Befruchtung wächst meist keine Frucht heran.
+  - ✗ Äpfel ohne Samen (Kerne), weil der Pollen fehlt. – Ohne Befruchtung wächst meist keine Frucht heran.
 - Lösung: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
 - Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
 - Link: [../?via=tutor#netz-ueber-zweig](../?via=tutor#netz-ueber-zweig)
