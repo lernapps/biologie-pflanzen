@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: biologie-pflanzen, first version
@@ -38,6 +38,8 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
 - Strang `biologie/vielfalt`; keine Sammel-Wiederholung nötig: Die fünf Bausteine haben keine Voraussetzung außerhalb des Explainers (Karte: pflanzenorgane ohne `requires`).
 - Nur Deutsch, keine Sprachausgabe (Regeln 2).
 - Lizenz: Code MIT, Inhalte CC BY-SA 4.0, Oliver Jägle (Regeln 2).
+- Kein `scope`: keine `open-task`, kein Material des Auftraggebers; optional laut structure.md.
+- Musterseite ist `bluete-und-bestaeubung` (Orchestrator, Checkpoint Plan), nicht `pflanzenorgane`; der Plan-Task "Musterseite Pflanzenorgane" wird dafür umgebaut.
 
 
 ## Notes
@@ -226,12 +228,12 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Zeichnungen in Auftrag geben (Fable-Agent, SVG, CC BY-SA 4.0): Pflanze mit Organen, Lebenskreis-Stationen; Foto der ganzen Pflanze oder Zeichnung; Dateiseiten der Fotos öffnen, Bilder ansehen, Nachweis in src/images. Zeigt: Bildbasis für Seite 1.
 - [ ] Musterseite Pflanzenorgane (Kapitel 1): Einstieg-Vermutung, labelled-figure mit Datenfile pflanzenteile.yaml, matching, true-false mit Grund, Komponente Lebenskreis (Stufe 1). Zeigt die Pflanze zum Zerlegen und den ersten Teil des Lebenskreises.

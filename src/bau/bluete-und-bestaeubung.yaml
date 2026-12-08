@@ -1,0 +1,57 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Blüte und Bestäubung
+description: "Eine Blüte zerlegen, den Weg des Pollens verfolgen und Bestäubung von Befruchtung unterscheiden."
+competencies: [bluete-und-bestaeubung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was holt die Biene?
+    blocks:
+      - type: figure
+        image: images/honigbiene-pollen.jpg
+        alt: Eine Honigbiene sitzt an langen, hellen Staubblättern einer Blüte. An ihrem Hinterbein hängt ein gelber, runder Klumpen.
+        caption: Eine Honigbiene an einer Blüte. Der gelbe Klumpen hängt an ihrem Hinterbein.
+        source: https://commons.wikimedia.org/wiki/File:Honey_bee_collecting_nectar.jpg
+        licence: CC BY-SA 4.0, Prasan Shrestha, Ausschnitt nicht verändert, nur verkleinert
+      - type: single-choice
+        id: gelber-klumpen
+        text: Was ist der gelbe Klumpen am Bein der Biene?
+        options:
+          - text: Blütenstaub, auch Pollen genannt
+            correct: true
+            info: Die Biene sammelt Pollen als Futter für ihre Brut. Dabei bleibt immer etwas Pollen an ihrem Körper hängen.
+          - text: Honig
+            correct: false
+            info: Honig macht die Biene erst im Stock aus Nektar. An der Blüte gibt es noch keinen Honig.
+          - text: Samen der Pflanze
+            correct: false
+            info: Samen entstehen erst später in der Frucht. An dieser Blüte gibt es noch keine Samen.
+          - text: Eier der Biene
+            correct: false
+            info: Die Eier legt die Bienenkönigin im Stock. Sie hängen nicht außen am Bein.
+        explanation: Pollen ist der Blütenstaub. Er entsteht in den Staubblättern, und die Biene trägt ihn von Blüte zu Blüte.
+  - type: section
+    id: erklaerung
+    title: So ist eine Blüte gebaut
+    blocks:
+      - type: text
+        text: |
+          Eine Blüte dient der Fortpflanzung der Pflanze. In der Mitte sitzt der weibliche Teil, das **Fruchtblatt**.
+          Darum stehen die männlichen Teile, die **Staubblätter**. Außen schützen die **Kronblätter** und die
+          **Kelchblätter** die Blüte.
+      - type: labelled-figure
+        image: images/blueten-laengsschnitt.svg
+        alt: "Längsschnitt durch eine Blüte. 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage."
+        caption: Eine Blüte, der Länge nach aufgeschnitten.
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 50, text: Kelchblatt }
+          - { marker: "2", x: 50, y: 50, text: Kronblatt }
+          - { marker: "3", x: 50, y: 50, text: Staubbeutel }
+          - { marker: "4", x: 50, y: 50, text: Staubfaden }
+          - { marker: "5", x: 50, y: 50, text: Narbe }
+          - { marker: "6", x: 50, y: 50, text: Griffel }
+          - { marker: "7", x: 50, y: 50, text: Fruchtknoten }
+          - { marker: "8", x: 50, y: 50, text: Samenanlage }
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
