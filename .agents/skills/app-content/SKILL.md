@@ -39,8 +39,10 @@ Wiederholungsseite.
 - Jede Seite: Abschnitte `einstieg` (etwas sehen oder vermuten, mit einer ersten Aufgabe oder einem Foto), `erklaerung`
   (Unterabschnitte mit eigenen ids, z. B. `bau`, `bestaeubung`, `befruchtung`), `uebung` und `rueckblick` (Lebenskreis).
   Höchstens zwei Ebenen, höchstens 350 Wörter Text, nie mehr als vier Textblöcke hintereinander (`definition` zählt mit).
-- Kapitel `bau` (Seiten `pflanzenorgane`, `bluete-und-bestaeubung`) und `samen` (`fruechte-und-samen`,
-  `ungeschlechtliche-vermehrung`, `keimung-experiment`). Muster-Seite: `bau/bluete-und-bestaeubung`.
+- Kapitel `bau` (Seiten `pflanzenorgane`, `bluete-bau`, `bestaeubung-befruchtung`) und `samen` (`fruechte-und-samen`,
+  `ungeschlechtliche-vermehrung`, `keimung-experiment`). Muster-Seite: `bau/bestaeubung-befruchtung`.
+- Anspruch (Nachtrag 4 der Regeln): keine triviale Übung; mindestens die Hälfte je Seite verlangt Anwenden, Erklären oder
+  Deuten (Fall, Beobachtung deuten, Vorhersage begründen), falsche Antworten sind echte Fehlvorstellungen.
 - Roter Faden: ein Kresse-Töpfchen (nur im `intro` in `src/app.yaml`), keine Figuren mit Namen.
 - Eine Seite hat 4-7 Übungen, die jede falsche Antwort mit typischem Fehler eigens begründen (`info` je Option).
   Beispiele im Lesetext verraten keine Lösung. Übungen sind allein verständlich: ein Bild oder eine Tabelle zur Übung
@@ -64,7 +66,7 @@ Wiederholungsseite.
 ## Exercise patterns
 
 - Teile und Aufgaben: `matching` mit `pairsFrom: material` (Zeichnung mit Nummern, `legend: false`) und `matching` mit
-  `pairs` Teil ↔ Aufgabe. Beispiel: `bau/bluete-und-bestaeubung.yaml`, ids `blueten-teile-benennen` und
+  `pairs` Teil ↔ Aufgabe. Beispiel: `bau/bluete-bau.yaml`, ids `blueten-teile-benennen` und
   `blueten-teile-aufgaben`.
 - Ordnen: `ordering` (`weg-des-pollens`, `bis-zur-verbreitung`, `auslaeufer-schritte`, `keimstadien`), jeweils mit dem
   Kommentar `# ordering+` darüber. Sobald der neue Block in app-templates da ist, werden diese umgestellt.

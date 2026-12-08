@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Bau der Blüte
+description: "Die Teile einer Blüte benennen und ihre Aufgaben erklären."
+competencies: [bluete-und-bestaeubung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Woraus wird die Frucht?
+    blocks:
+      - type: single-choice
+        id: frucht-woraus
+        text: Aus einer Kirschblüte wird später eine Kirsche. Aus welchem Teil der Blüte wächst die Frucht?
+        options:
+          - text: Aus dem Fruchtknoten in der Mitte der Blüte
+            correct: true
+            info: Der Fruchtknoten umschließt die Samenanlagen. Nach der Befruchtung wächst er zur Frucht heran.
+          - text: Aus den bunten Kronblättern
+            correct: false
+            info: Die Kronblätter locken Insekten an und fallen später oft ab. Sie werden nicht zur Frucht.
+          - text: Aus den Staubblättern
+            correct: false
+            info: Die Staubblätter bilden den Pollen. Danach verwelken sie.
+          - text: Aus der ganzen Blüte, alle Teile wachsen zusammen
+            correct: false
+            info: Nur ein Teil der Blüte wird zur Frucht. Die meisten anderen Teile fallen ab oder vertrocknen.
+        explanation: Die Frucht wächst aus dem Fruchtknoten. Wie er in der Blüte liegt, siehst du gleich im Schnitt.
+  - type: section
+    id: erklaerung
+    title: So ist eine Blüte gebaut
+    blocks:
+      - type: section
+        id: bau
+        title: Der Bau der Blüte
+        blocks:
+          - type: text
+            text: |
+              Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
+              Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
+              Darin liegen die Eizellen, darum heißt es der weibliche Teil. Darum stehen die **Staubblätter**. Sie bilden
+              den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
+              **Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
+          - type: labelled-figure
+            image: images/blueten-laengsschnitt.svg
+            alt: "Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8) mit je einer Eizelle."
+            caption: Eine Blüte, der Länge nach durchgeschnitten.
+            legend: true
+            labels:
+              - { marker: "1", x: 32.8, y: 81.7, text: Kelchblatt }
+              - { marker: "2", x: 18.8, y: 41.7, text: Kronblatt }
+              - { marker: "3", x: 29, y: 45.3, text: "Staubbeutel (Teil des Staubblatts, bildet den Pollen)" }
+              - { marker: "4", x: 64.6, y: 59.9, text: Staubfaden (Teil des Staubblatts) }
+              - { marker: "5", x: 50, y: 25, text: "Narbe (Teil des Fruchtblatts, fängt den Pollen auf)" }
+              - { marker: "6", x: 50, y: 41.7, text: Griffel (Teil des Fruchtblatts) }
+              - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten (Teil des Fruchtblatts) }
+              - { marker: "8", x: 47.5, y: 65, text: Samenanlage (mit der Eizelle) }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+          - type: definition
+            term: Staubblatt
+            explanation: Der männliche Teil der Blüte. Es besteht aus dem Staubfaden und dem Staubbeutel an seiner Spitze. Der Staubbeutel bildet den Pollen.
+          - type: definition
+            term: Fruchtblatt
+            explanation: Der weibliche Teil der Blüte. Es besteht aus Narbe, Griffel und Fruchtknoten.
+          - type: definition
+            term: Samenanlage
+            explanation: Ein kleiner Körper im Fruchtknoten. In ihm liegt die Eizelle, die weibliche Zelle. Aus der Samenanlage wird später der Samen.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: blueten-teile-benennen
+        text: Benenne die Teile der Blüte. Ordne jede Nummer dem richtigen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/blueten-laengsschnitt.svg
+            alt: "Längsschnitt durch eine Blüte mit acht Nummern: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage."
+            legend: false
+            labels:
+              - { marker: "1", x: 32.8, y: 81.7, text: Kelchblatt }
+              - { marker: "2", x: 18.8, y: 41.7, text: Kronblatt }
+              - { marker: "3", x: 29, y: 45.3, text: Staubbeutel }
+              - { marker: "4", x: 64.6, y: 59.9, text: Staubfaden }
+              - { marker: "5", x: 50, y: 25, text: Narbe }
+              - { marker: "6", x: 50, y: 41.7, text: Griffel }
+              - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten }
+              - { marker: "8", x: 47.5, y: 65, text: Samenanlage }
+            source: eigene Zeichnung
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Staubbeutel und Staubfaden gehören zum Staubblatt. Narbe, Griffel und Fruchtknoten gehören zum Fruchtblatt.
+      - type: matching
+        id: blueten-teile-aufgaben
+        text: Was macht dieser Teil der Blüte? Verbinde jeden Teil mit seiner Aufgabe.
+        pairs:
+          - { left: Kronblatt, right: lockt Insekten an }
+          - { left: Staubbeutel, right: bildet den Pollen }
+          - { left: Narbe, right: fängt den Pollen auf }
+          - { left: Fruchtknoten, right: umschließt die Samenanlagen }
+          - { left: Kelchblatt, right: schützt die junge Blüte }
+        explanation: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
+      # ordering+ (Pollenweg: Bilder und Ziehen, sobald der neue Block da ist)
+      - type: single-choice
+        id: pinsel-bestaeubung
+        text: Jemand bestäubt eine Kirschblüte von Hand mit einem feinen Pinsel. Wohin muss der Pollen gestrichen werden, damit die Blüte befruchtet werden kann?
+        options:
+          - text: Auf die Narbe
+            correct: true
+            info: Die Narbe ist klebrig und fängt den Pollen auf. Von dort wächst der Pollenschlauch zur Samenanlage.
+          - text: Auf den Staubbeutel
+            correct: false
+            info: Im Staubbeutel entsteht der Pollen. Dort liegt schon genug davon, er muss aber zur Narbe.
+          - text: Auf ein Kronblatt
+            correct: false
+            info: Auf dem Kronblatt bleibt der Pollen liegen, ohne dass etwas geschieht.
+          - text: In den Fruchtknoten hinein
+            correct: false
+            info: Der Fruchtknoten ist von außen geschlossen. Der Pollen kommt über die Narbe, durch den Griffel, dorthin.
+        explanation: Der Pollen gehört auf die Narbe. Alles Weitere wächst von dort aus.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kennst jetzt die Teile der Blüte. Im Lebenskreis ist die Blüte dazugekommen.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 2
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung und Befruchtung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (jetzt neu),
+          3. Bestäubung und Befruchtung (kommt noch), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch),
+          6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).

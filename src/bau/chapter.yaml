@@ -1,14 +1,18 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Bau der Pflanze und der Blüte
 summary: Du lernst die Organe einer Blütenpflanze kennen, zerlegst eine Blüte und verfolgst den Weg des Pollens.
-pages: [pflanzenorgane, bluete-und-bestaeubung]
+pages: [pflanzenorgane, bluete-bau, bestaeubung-befruchtung]
 selfAssessment:
   pages:
     - exercises:
-        - /bau/pflanzenorgane/#wurzel-ab
-        - /bau/pflanzenorgane/#organe-aufgaben
+        - /bau/pflanzenorgane/#zwei-kressepflanzen
+        - /bau/pflanzenorgane/#gaertner-feinwurzeln
         - /bau/pflanzenorgane/#nahrung-aus-dem-boden
     - exercises:
-        - /bau/bluete-und-bestaeubung/#blueten-teile-aufgaben
-        - /bau/bluete-und-bestaeubung/#weg-des-pollens
-        - /bau/bluete-und-bestaeubung/#bestaeubung-oder-befruchtung
+        - /bau/bluete-bau/#frucht-woraus
+        - /bau/bluete-bau/#blueten-teile-aufgaben
+        - /bau/bluete-bau/#pinsel-bestaeubung
+    - exercises:
+        - /bau/bestaeubung-befruchtung/#biene-folgen
+        - /bau/bestaeubung-befruchtung/#bestaeubung-oder-befruchtung
+        - /bau/bestaeubung-befruchtung/#imker-apfelgarten

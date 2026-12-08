@@ -14,19 +14,22 @@ blocks:
         source: https://commons.wikimedia.org/wiki/File:Pusteblume_01.jpg
         licence: CC BY-SA 3.0, Armin Kübelbeck
       - type: single-choice
-        id: pusteblume-pusten
-        text: Du pustest kräftig gegen eine Pusteblume. Was geschieht mit den Schirmchen?
+        id: warum-weit-weg
+        text: Ein Löwenzahn bildet sehr viele Früchte. Fast alle würden direkt unter der Mutterpflanze auf den Boden fallen, wenn der Wind sie nicht trüge. Warum wäre das für die jungen Pflanzen schlecht?
         options:
-          - text: Sie fliegen ein Stück weit weg.
+          - text: Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle.
             correct: true
-            info: Die feinen Haare fangen den Wind. Darum schweben die Schirmchen davon.
-          - text: Sie fallen sofort senkrecht zu Boden.
+            info: Viele junge Pflanzen auf einem Fleck wachsen schlecht.
+          - text: Aus Früchten, die unter der Mutter liegen, wächst nie etwas.
             correct: false
-            info: Das passiert bei schweren Früchten. Die Schirmchen sind sehr leicht und tragen viel Luft.
-          - text: Sie bleiben alle fest sitzen.
+            info: Doch, einige keimen auch dort. Aber es bleibt eng.
+          - text: Die Mutterpflanze würde die jungen Pflanzen auffressen.
             correct: false
-            info: Wenn die Frucht reif ist, löst sie sich leicht. Dann reicht ein Windstoß.
-        explanation: Jedes Schirmchen trägt eine Frucht mit einem Samen. Der Wind bringt ihn an einen neuen Ort.
+            info: Pflanzen fressen nichts. Sie nehmen anderen nur Platz und Licht.
+          - text: Die Früchte würden dort sofort verfaulen.
+            correct: false
+            info: Sie verfaulen nicht schneller. Das Problem ist das Gedränge.
+        explanation: Wer weit weg landet, hat mehr Platz und Licht. Darum haben Pflanzen Wege, ihre Früchte zu verteilen.
   - type: section
     id: erklaerung
     title: Wie Früchte und Samen reisen

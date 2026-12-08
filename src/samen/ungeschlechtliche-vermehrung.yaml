@@ -5,28 +5,25 @@ competencies: [ungeschlechtliche-vermehrung]
 blocks:
   - type: section
     id: einstieg
-    title: Pflänzchen am Blattrand
+    title: Die süßeste Erdbeere
     blocks:
-      - type: figure
-        image: images/brutblatt-kalanchoe.jpg
-        alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
-        caption: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
-        source: https://commons.wikimedia.org/wiki/File:Vivipary_in_Kalanchoe_daigremontiana.jpg
-        licence: CC BY-SA 3.0, Gmihail
       - type: single-choice
-        id: pflaenzchen-am-blatt
-        text: Am Rand dieser Blätter wachsen winzige Pflänzchen. Was stimmt?
+        id: suesse-erdbeere
+        text: Ein Gärtner hat eine Erdbeersorte mit besonders süßen Früchten. Er sät Samen aus diesen Früchten aus. Die neuen Pflanzen tragen Früchte, die mal süß und mal säuerlich schmecken. Wie bekommt er sicher wieder Pflanzen mit denselben süßen Früchten?
         options:
-          - text: Aus ihnen können neue Pflanzen wachsen, auch ohne Blüte.
+          - text: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
             correct: true
-            info: Die Pflänzchen haben schon Blättchen und können Wurzeln bilden. Fallen sie ab, wachsen sie zu neuen Pflanzen.
-          - text: Es sind Samen, die aus einer Blüte entstanden sind.
+            info: Tochterpflanzen vom Ausläufer sind wie Kopien der Mutterpflanze. Sie schmecken wie sie.
+          - text: Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter.
             correct: false
-            info: Samen sind keine Pflänzchen mit Blättern. Und an diesen Blättern gibt es keine Blüte.
-          - text: Es sind Pilze, die dem Blatt schaden.
+            info: Aus Samen wachsen Pflanzen, die den Eltern nur ähneln. Süße Früchte sind dabei Glückssache.
+          - text: Er sät die Samen in besonders gute Erde.
             correct: false
-            info: Pilze haben keine grünen Blättchen. Die Pflänzchen sind Teile der Pflanze selbst.
-        explanation: Das Brutblatt vermehrt sich mit diesen Pflänzchen. Dafür braucht es keine Blüte und keinen Pollen.
+            info: Die Erde ändert nicht, wie süß die Früchte sind. Das liegt an der Pflanze selbst.
+          - text: Er stellt die Pflanzen in die Sonne, dann werden alle süß.
+            correct: false
+            info: Sonne hilft allen Früchten beim Reifen. Sie macht aber nicht aus einer säuerlichen Sorte eine süße.
+        explanation: Wer eine Pflanze genau so haben will, wie sie ist, vermehrt sie ohne Samen, zum Beispiel mit Ausläufern.
   - type: section
     id: erklaerung
     title: Mit und ohne Samen
@@ -62,6 +59,12 @@ blocks:
         blocks:
           - type: text
             text: Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
+          - type: figure
+            image: images/brutblatt-kalanchoe.jpg
+            alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
+            caption: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
+            source: https://commons.wikimedia.org/wiki/File:Vivipary_in_Kalanchoe_daigremontiana.jpg
+            licence: CC BY-SA 3.0, Gmihail
           - type: labelled-figure
             image: images/erdbeere-auslaeufer.svg
             alt: "Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze."

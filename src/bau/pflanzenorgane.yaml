@@ -5,22 +5,25 @@ competencies: [pflanzenorgane]
 blocks:
   - type: section
     id: einstieg
-    title: Was wäre, wenn die Wurzel fehlt?
+    title: Zwei Kressepflanzen, eine welkt
     blocks:
       - type: single-choice
-        id: wurzel-ab
-        text: Du schneidest bei einer Kressepflanze die Wurzel ab und stellst die Pflanze ins Licht. Was passiert wahrscheinlich?
+        id: zwei-kressepflanzen
+        text: "Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?"
         options:
-          - text: Die Pflanze welkt nach kurzer Zeit.
+          - text: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
             correct: true
-            info: Ohne Wurzel kann die Pflanze kein Wasser mehr aufnehmen. Die Blätter verlieren Wasser und werden schlaff.
-          - text: Die Pflanze wächst ganz normal weiter.
+            info: Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.
+          - text: Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser.
             correct: false
-            info: Das gelingt nicht. Die Wurzel nimmt das Wasser auf, das die Pflanze zum Leben braucht.
-          - text: Die Pflanze bildet sofort Blüten.
+            info: Die Blätter nehmen kein Wasser aus dem Becher auf. Die Wurzeln nehmen es auf und leiten es nach oben.
+          - text: Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen.
             correct: false
-            info: Blüten bilden sich nicht schneller. Ohne Wasser sterben die Teile der Pflanze eher ab.
-        explanation: Die Wurzel gehört zu den Organen der Pflanze. Jedes Organ hat eine Aufgabe, die die Pflanze nicht entbehren kann.
+            info: Die Blätter holen nichts aus der Erde. Sie hängen über dem Boden, das Wasser kommt über Wurzel und Stängel zu ihnen.
+          - text: Keine, denn die Blätter holen sich ihr Wasser aus der Luft.
+            correct: false
+            info: Die Blätter geben eher Wasser an die Luft ab. Das Wasser, das ihnen fehlt, muss durch die Wurzel kommen.
+        explanation: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze, auch wenn der Rest gesund ist.
   - type: section
     id: erklaerung
     title: Die Organe einer Blütenpflanze
@@ -92,6 +95,23 @@ blocks:
           - { left: Blatt, right: stellt Traubenzucker her }
           - { left: Blüte, right: dient der Fortpflanzung }
         explanation: Der Bau passt zur Aufgabe. Die Wurzel verzweigt sich im Boden, das Blatt ist flach und fängt viel Licht.
+      - type: single-choice
+        id: gaertner-feinwurzeln
+        text: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln nicht abzureißen. Warum?
+        options:
+          - text: Die feinen Wurzeln nehmen das Wasser auf, ohne sie kann die Pflanze nicht genug trinken.
+            correct: true
+            info: Viele feine Wurzeln haben zusammen eine große Oberfläche. Mit ihr nimmt die Pflanze Wasser und Mineralstoffe auf.
+          - text: Die feinen Wurzeln halten die Pflanze nur fest, Wasser nimmt sie anders auf.
+            correct: false
+            info: Festhalten ist nur eine Aufgabe der Wurzel. Die feinen Wurzeln sind die Stellen, an denen das Wasser hineinkommt.
+          - text: In den feinen Wurzeln wird der Traubenzucker hergestellt.
+            correct: false
+            info: Traubenzucker entsteht im Blatt, mit Licht. In der Wurzel gibt es kein Licht.
+          - text: Aus den feinen Wurzeln wachsen die Blüten.
+            correct: false
+            info: Blüten wachsen oben an der Sprossachse, nicht an der Wurzel.
+        explanation: Die Wurzel nimmt Wasser und Mineralstoffe auf, vor allem mit ihren feinen Verzweigungen. Gehen sie kaputt, kann die Pflanze welken.
       - type: true-false
         id: nahrung-aus-dem-boden
         text: "Eine Pflanze holt ihre ganze Nahrung aus dem Boden."
