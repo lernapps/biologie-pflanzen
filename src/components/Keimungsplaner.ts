@@ -47,8 +47,8 @@ const WATER = 0;
 
 /**
  * The factors, other than the one asked about, that make the experiment worthless: dry seeds do not germinate in any
- * dish, whatever else changes. Dark and cool are no such condition: cress germinates in the dark and in the cool too,
- * only slower, so a plan with both dishes dark is a valid experiment.
+ * dish, whatever else changes. Dark and cool are no sure failure: sources differ for cress (it is named a light germinator, but
+ * it also germinates in the dark and in the cool), so a plan with both dishes dark is accepted.
  */
 export function schlechte(task: Task, answer: Answer): number[] {
   return task.gefragt !== WATER && (answer.a[WATER] === 1 || answer.b[WATER] === 1) ? [WATER] : [];

@@ -13,7 +13,7 @@ blocks:
           Wie sehen sie aus: groß oder klein, bunt oder grün, glatt oder klebrig? Du kannst sie drehen und Teile ausblenden.
       - type: labelled-figure
         image: images/bluete-3d.jpg
-        alt: "Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, offene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1)."
+        alt: "Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, hier aufgeschnittene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1)."
         caption: Eine Blüte als 3D-Modell. Klicke auf „3D-Modell laden“ und drehe sie. Mit dem Augen-Symbol blendest du Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere.
         legend: true
         labels:
@@ -38,8 +38,10 @@ blocks:
         blocks:
           - type: text
             text: |
-              Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Jedes Teil der Blüte
-              ist so gebaut, dass es dabei hilft. Bau und Aufgabe passen zusammen, und die Tabelle sagt, warum.
+              Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Aus der Blüte entstehen Samen, aus denen neue
+              Pflanzen wachsen. Dazu muss Pollen auf die Narbe kommen (Bestäubung), und eine männliche Zelle muss mit der Eizelle
+              verschmelzen (Befruchtung). Wie das geht, folgt auf der nächsten Seite. Jedes Teil der Blüte ist so gebaut,
+              dass es dabei hilft. Bau und Aufgabe passen zusammen, und die Tabelle sagt, warum.
           - type: table
             caption: Die Teile der Blüte, ihr Bau und warum er passt
             header: ["Teil", "Bau, Aufgabe und Grund"]
@@ -47,11 +49,11 @@ blocks:
             rows:
               - [
                   "Kelchblatt",
-                  "Klein, grün und fest, außen um die Knospe. Weil es fest ist wie ein Laubblatt, schützt es die junge Blüte wie eine Verpackung.",
+                  "Klein, grün und fest, außen um die Knospe. Weil es außen liegt und fest ist, schützt es die junge Blüte, wie eine Verpackung.",
                 ]
               - [
                   "Kronblatt",
-                  "Groß, bunt und oft duftend. Weil es auffällt wie ein Werbeschild, finden Insekten die Blüte von weitem. Sie kommen, und das nützt der Pflanze.",
+                  "Groß, bunt und oft duftend. Weil es auffällt wie ein Werbeschild, finden Insekten die Blüte von weitem. Sie kommen, streifen Pollen ab und tragen ihn zur nächsten Blüte.",
                 ]
               - [
                   "Staubfaden und Staubbeutel",
@@ -67,11 +69,11 @@ blocks:
                 ]
               - [
                   "Fruchtknoten",
-                  "Bauchig und ringsum geschlossen, außen am Fruchtblatt unten. Weil er geschlossen ist, schützt er die Samenanlagen, und später wird er zur Frucht.",
+                  "Bauchig und ringsum geschlossen, unten am Fruchtblatt. Im Bild ist er aufgeschnitten, damit du hineinsehen kannst. Weil er geschlossen ist, schützt er die Samenanlagen, und später wird er zur Frucht.",
                 ]
               - [
                   "Samenanlage",
-                  "Ein kleiner Körper im Fruchtknoten mit einer Eizelle. Weil sie geschützt liegt, kann aus ihr nach der Befruchtung der Samen werden.",
+                  "Ein kleiner Körper im Fruchtknoten mit einer Eizelle. Sie liegt geschützt, und weil in ihr die Eizelle liegt, kann aus ihr nach der Befruchtung der Samen werden.",
                 ]
           - type: text
             text: "Der Vergleich mit der Verpackung, dem Werbeschild und dem Klebestreifen passt nur zur Aufgabe: Die Teile sind lebendig und wachsen, Verpackung und Schild nicht."
@@ -149,21 +151,18 @@ blocks:
         explanation: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
       - type: single-choice
         id: frucht-woraus
-        text: Aus einer Kirschblüte wird später eine Kirsche. Aus welchem Teil der Blüte wächst die Frucht?
+        text: Bei einer Tomatenblüte fallen die Kronblätter ab. In der Mitte schwillt ein grünes Kügelchen an. Aus welchem Teil der Blüte wächst es, und warum liegt es geschützt?
         options:
-          - text: Aus dem Fruchtknoten in der Mitte der Blüte
+          - text: Aus dem Fruchtknoten. Er ist geschlossen und schützt die Samenanlagen, die bald zu Samen werden.
             correct: true
-            info: Der Fruchtknoten umschließt die Samenanlagen. Nach der Befruchtung wächst er zur Frucht heran.
-          - text: Aus den bunten Kronblättern
+            info: Der Fruchtknoten wächst zur Frucht, die die Samen umhüllt.
+          - text: Aus den Staubblättern. Sie sind offen und bilden den Pollen.
             correct: false
-            info: Die Kronblätter locken Insekten an und fallen später oft ab. Sie werden nicht zur Frucht.
-          - text: Aus den Staubblättern
+            info: Die Staubblätter verwelken. Pollen wird nicht zur Frucht.
+          - text: Aus den Kronblättern. Sie fallen ab, bleiben aber als Kügelchen am Zweig.
             correct: false
-            info: Die Staubblätter bilden den Pollen. Danach verwelken sie.
-          - text: Aus der ganzen Blüte, alle Teile wachsen zusammen
-            correct: false
-            info: Nur ein Teil der Blüte wird zur Frucht. Die meisten anderen Teile fallen ab oder vertrocknen.
-        explanation: Die Frucht wächst aus dem Fruchtknoten. Wie er in der Blüte liegt, siehst du gleich im Schnitt.
+            info: Abgefallene Kronblätter werden nicht zur Frucht.
+        explanation: Die Frucht wächst aus dem Fruchtknoten, der die Samenanlagen schützt.
       - type: single-choice
         id: narbe-haerchen
         text: "Eine Wiesenblume hat eine Narbe mit vielen feinen, klebrigen Härchen. Was bringt dieser Bau der Pflanze?"

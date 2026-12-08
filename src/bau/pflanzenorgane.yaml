@@ -44,7 +44,7 @@ blocks:
             ]
           - [
               "Sprossachse",
-              "Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben und Zucker nach unten. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.",
+              "Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben. Der Zucker fließt dorthin, wo er gebraucht wird, zum Beispiel zur Wurzel und zur Blüte. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.",
             ]
           - [
               "Blatt",
@@ -52,10 +52,10 @@ blocks:
             ]
           - [
               "Blüte",
-              "Sie hat bunte Blätter und in der Mitte Teile für die Fortpflanzung. Weil sie bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.",
+              "Sie hat bunte Blätter und in der Mitte Teile, aus denen Samen entstehen. Aus den Samen wachsen neue Pflanzen: Das heißt Fortpflanzung. Weil die Blüte bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.",
             ]
       - type: text
-        text: "Der Vergleich mit dem Handtuch und dem Sonnensegel passt nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Segel tut das nicht."
+        text: "Die Vergleiche passen nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Strohhalm tut das nicht. Und ein Sonnensegel hält Licht ab, das Blatt nutzt es."
       - type: definition
         term: Mineralstoffe
         explanation: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.

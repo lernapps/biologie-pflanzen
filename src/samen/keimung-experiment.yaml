@@ -47,7 +47,7 @@ blocks:
                 ]
               - [
                   "Keimling und Vorrat",
-                  "Der Keimling ist klein, daneben liegt ein Vorrat. Weil er noch keine Blätter hat, die Nahrung herstellen, lebt er vom Vorrat, bis seine Blätter da sind.",
+                  "Der Keimling ist klein, sein Vorrat liegt im Samen, bei der Bohne in den dicken Keimblättern. Weil er noch keine Blätter hat, die Nahrung herstellen, lebt er vom Vorrat, bis seine Blätter da sind.",
                 ]
               - [
                   "Keimwurzel",
@@ -58,7 +58,7 @@ blocks:
                   "Er wächst danach nach oben. Weil er zum Licht wächst, können die ersten Blätter bald Nahrung herstellen.",
                 ]
           - type: text
-            text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Samen packt für die Reise Essen ein. Er passt nicht, weil der Keimling den Vorrat selbst nutzt."
+            text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt."
       - type: section
         id: versuch
         title: Die vier Schritte eines Versuchs
@@ -128,7 +128,7 @@ blocks:
             info: Zucker stellen Blätter mit Licht her. Anfangs lebt der Keimling vom Vorrat.
           - text: Die Blätter brauchen noch keine Erde, deshalb kommen sie später.
             correct: false
-            info: Blätter brauchen kein Wasser aus der Erde, sondern Wasser, das die Wurzel aufnimmt.
+            info: Die Blätter bekommen ihr Wasser über die Wurzel. Ohne Wurzel fehlt es ihnen.
         explanation: Zuerst Halt und Wasser, dann der Spross ins Licht. Der Bau der Keimung folgt der Aufgabe.
       - type: vue-component
         id: versuch-planen
@@ -171,7 +171,7 @@ blocks:
             info: Das folgt nicht. Schale 2 war auch trocken.
           - text: Kressesamen brauchen kein Wasser.
             correct: false
-            info: Das ist falsch, denn in der trockenen Schale ist ja nichts gekeimt.
+            info: Das Wasser spielt vermutlich eine Rolle. Aber aus diesem Versuch kann man das nicht sicher folgern, weil auch das Licht anders war.
         explanation: Bei einem Versuch ist genau ein Faktor die Variable. Nur dann kann man ein Ergebnis auf ihn zurückführen.
       - type: single-choice
         id: ergebnis-auswerten

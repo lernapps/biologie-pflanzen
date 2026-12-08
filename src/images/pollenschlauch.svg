@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
   <title id="t">Der Weg des Pollenschlauchs</title>
-  <desc id="d">Vereinfachtes Schema eines aufgeschnittenen Fruchtblatts: Oben liegt ein gelbes Pollenkorn auf der kuppelförmigen, klebrigen Narbe. Aus dem Pollenkorn wächst ein dünner gelber Schlauch durch den hohlen Griffel nach unten in den Fruchtknoten. Dort liegt eine braune Samenanlage mit einer hellen, runden Eizelle; der Schlauch endet mit einem kleinen Punkt, der männlichen Zelle, an der Eizelle.</desc>
+  <desc id="d">Vereinfachtes Schema eines aufgeschnittenen Fruchtblatts: Oben liegt ein gelbes Pollenkorn auf der kuppelförmigen, klebrigen Narbe. Aus dem Pollenkorn wächst ein dünner gelber Schlauch durch den Griffel nach unten in den Fruchtknoten. Dort liegt eine braune Samenanlage mit einer hellen, runden Eizelle; der Schlauch endet mit einem kleinen Punkt, der männlichen Zelle, an der Eizelle.</desc>
   <rect x="0" y="0" width="800" height="600" rx="24" fill="#FFFDF5"/>
   <g stroke="#2B2B2B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <!-- Fruchtknoten außen -->
