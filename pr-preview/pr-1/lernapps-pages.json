@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "strand": "biologie/vielfalt",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "bau/pflanzenorgane/",
+      "title": "Pflanzenorgane",
+      "competencies": [
+        "pflanzenorgane"
+      ]
+    },
+    {
+      "path": "bau/bluete-und-bestaeubung/",
+      "title": "Blüte und Bestäubung",
+      "competencies": [
+        "bluete-und-bestaeubung"
+      ]
+    },
+    {
+      "path": "samen/fruechte-und-samen/",
+      "title": "Verbreitung von Früchten und Samen",
+      "competencies": [
+        "fruechte-und-samen"
+      ]
+    }
+  ]
+}
