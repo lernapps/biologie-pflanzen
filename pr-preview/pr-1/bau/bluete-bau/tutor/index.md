@@ -51,11 +51,11 @@ Die Teile einer Blüte benennen und ihre Aufgaben erklären.
 
 Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
 Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
-Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum stehen die **Staubblätter**. Sie bilden
+Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum herum stehen die **Staubblätter**. Sie bilden
 den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
 **Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
 
-Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8) mit je einer Eizelle. Bildunterschrift: Eine Blüte, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel (Teil des Staubblatts, bildet den Pollen), 4 Staubfaden (Teil des Staubblatts), 5 Narbe (Teil des Fruchtblatts, fängt den Pollen auf), 6 Griffel (Teil des Fruchtblatts), 7 Fruchtknoten (Teil des Fruchtblatts), 8 Samenanlage (mit der Eizelle)
+Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Eine Blüte, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel (Teil des Staubblatts, bildet den Pollen), 4 Staubfaden (Teil des Staubblatts), 5 Narbe (Teil des Fruchtblatts, fängt den Pollen auf), 6 Griffel (Teil des Fruchtblatts), 7 Fruchtknoten (Teil des Fruchtblatts), 8 Samenanlage (mit der Eizelle)
 
 - **Staubblatt**: Der männliche Teil der Blüte. Es besteht aus dem Staubfaden und dem Staubbeutel an seiner Spitze. Der Staubbeutel bildet den Pollen.
 

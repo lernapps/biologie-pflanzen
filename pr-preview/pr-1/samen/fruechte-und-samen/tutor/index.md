@@ -118,7 +118,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Aufgabe: Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Windkanal fliegen. Was erwartest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss. – Die Haare fangen den Wind wie ein Schirm. Ohne sie ist die Frucht ein schweres Korn.
+  - ✓ Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss. – Die Haare fangen den Wind wie ein Schirm. Ohne sie fällt die Frucht schnell zu Boden.
   - ✗ Sie fliegt noch weiter, weil sie jetzt leichter ist. – Ohne Haare fehlt die Fläche, die den Fall bremst.
   - ✗ Sie fliegt genauso weit, die Haare sind nur Schmuck. – Die Haare sind der Schirm, der die Frucht tragen lässt.
 - Lösung: Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss.

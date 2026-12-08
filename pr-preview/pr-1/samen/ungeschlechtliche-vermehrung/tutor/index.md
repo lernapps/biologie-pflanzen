@@ -86,7 +86,7 @@ Wege der ungeschlechtlichen Vermehrung:
 
 - Aufgabe `ohne-samen` (unten)
 
-- Aufgabe `auslaeufer-ohne-insekten` (unten)
+- Aufgabe `auslaeufer-ohne-bluete` (unten)
 
 - Aufgabe `steckling-geranie` (unten)
 
@@ -117,24 +117,24 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine Erdbeere bildet einen Ausläufer mit einer Tochterpflanze. – Der Ausläufer ist ein Stück der Mutterpflanze. Die Tochterpflanze entsteht ohne Blüte und ohne Samen.
-  - ✗ Ein Löwenzahn bildet Samen mit Schirmchen. – Der Samen entsteht nach Bestäubung und Befruchtung. Das ist geschlechtliche Fortpflanzung.
+  - ✗ Eine Sonnenblume bildet Samen im Blütenkopf. – Der Samen entsteht nach Bestäubung und Befruchtung. Das ist geschlechtliche Fortpflanzung.
   - ✓ Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab. – Die Pflänzchen wachsen am Blatt selbst und brauchen keine Befruchtung.
   - ✗ Ein Apfelbaum bildet Früchte mit Kernen. – Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
 - Lösung: Eine Erdbeere bildet einen Ausläufer mit einer Tochterpflanze.; Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab.
-- Erklärung: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Samen gehören immer zum Weg mit Blüte.
+- Erklärung: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Bei Sonnenblume und Apfel entstehen Samen nach der Befruchtung.
 - Link: [../?via=tutor#ohne-samen](../?via=tutor#ohne-samen)
 
-### Aufgabe auslaeufer-ohne-insekten
+### Aufgabe auslaeufer-ohne-bluete
 
-- Aufgabe: Eine Gärtnerin deckt Erdbeerpflanzen mit einem feinen Netz ab. Keine Insekten kommen an die Blüten. Was geschieht?
+- Aufgabe: Eine Gärtnerin schneidet von ihren Erdbeerpflanzen alle Blüten ab. Die Ausläufer lässt sie wachsen. Bilden sich Tochterpflanzen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es entstehen kaum Erdbeeren, aber die Ausläufer bilden weiter Tochterpflanzen. – Früchte brauchen Bestäubung und Befruchtung. Ausläufer wachsen ohne Blüte, also ohne Insekten.
-  - ✗ Es entstehen weder Erdbeeren noch Tochterpflanzen. – Tochterpflanzen am Ausläufer brauchen keine Insekten.
-  - ✗ Die Erdbeeren wachsen wie sonst, die Insekten sind dafür nicht nötig. – Ohne Bestäubung bleiben die Früchte meistens aus.
-- Lösung: Es entstehen kaum Erdbeeren, aber die Ausläufer bilden weiter Tochterpflanzen.
-- Erklärung: Mit Blüte entstehen Früchte, ohne Blüte entstehen Tochterpflanzen.
-- Link: [../?via=tutor#auslaeufer-ohne-insekten](../?via=tutor#auslaeufer-ohne-insekten)
+  - ✓ Ja, denn Ausläufer wachsen ohne Blüte. – Ein Ausläufer ist ein Trieb. Er braucht keine Blüte und keinen Samen.
+  - ✗ Nein, ohne Blüten hat die Pflanze keine Kraft für Tochterpflanzen. – Blüten und Ausläufer sind zwei getrennte Wege der Vermehrung.
+  - ✗ Nein, Tochterpflanzen wachsen aus Samen, und Samen brauchen Blüten. – Tochterpflanzen am Ausläufer sind Teile der Mutterpflanze, keine Samenpflanzen.
+- Lösung: Ja, denn Ausläufer wachsen ohne Blüte.
+- Erklärung: Mit Blüte entstehen Früchte, ohne Blüte Tochterpflanzen am Ausläufer.
+- Link: [../?via=tutor#auslaeufer-ohne-bluete](../?via=tutor#auslaeufer-ohne-bluete)
 
 ### Aufgabe steckling-geranie
 
@@ -152,6 +152,6 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 
 - Aufgabe: Bringe die Schritte in die richtige Reihenfolge: So entsteht eine Tochterpflanze am Ausläufer.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Mutterpflanze bildet einen langen Ausläufer., 2. Der Ausläufer wächst über den Boden., 3. An einer Stelle wachsen Wurzeln in die Erde., 4. Eine Tochterpflanze wächst heran.
-- Erklärung: Der Ausläufer wächst zuerst, dann bilden sich an einer Stelle Wurzeln, und erst danach wächst die Tochterpflanze.
+- Lösung: 1. Die Mutterpflanze treibt einen langen Ausläufer., 2. Der Ausläufer wächst über den Boden., 3. Seine Spitze berührt die Erde., 4. Dort wachsen Wurzeln, und eine Tochterpflanze wächst heran.
+- Erklärung: Der Ausläufer wächst erst und berührt dann den Boden. Dort bildet er Wurzeln und die Tochterpflanze.
 - Link: [../?via=tutor#auslaeufer-schritte](../?via=tutor#auslaeufer-schritte)

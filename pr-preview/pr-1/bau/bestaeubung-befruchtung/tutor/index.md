@@ -83,8 +83,6 @@ Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenko
 
 - Aufgabe `imker-apfelgarten` (unten)
 
-- Aufgabe `hasel-bestaeubung` (unten)
-
 - Aufgabe `gras-ohne-insekten` (unten)
 
 ### Das hast du geschafft
@@ -101,7 +99,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
   - ✓ Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt. – Unter dem Netz fehlt die Hilfe der Insekten.
   - ✗ Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden. – Ohne Besucher kommt der Pollen meist nicht an die Narbe.
   - ✗ Mehr Äpfel, weil das Netz die Blüten vor Regen schützt. – Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
-  - ✗ Äpfel ohne Kerne, weil der Pollen fehlt. – Ohne Befruchtung wächst keine Frucht heran.
+  - ✗ Äpfel ohne Kerne, weil der Pollen fehlt. – Ohne Befruchtung wächst meist keine Frucht heran.
 - Lösung: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
 - Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
 - Link: [../?via=tutor#netz-ueber-zweig](../?via=tutor#netz-ueber-zweig)
@@ -116,14 +114,14 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 ### Aufgabe pollen-ohne-samen
 
-- Aufgabe: Auf der Narbe einer Blüte liegen Pollenkörner. Nach Wochen ist trotzdem kein Samen gewachsen. Was kann geschehen sein?
+- Aufgabe: Jemand streicht Tulpenpollen auf die Narbe einer Kirschblüte. Es entsteht kein Samen. Was erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es war eine Bestäubung, aber der Pollenschlauch ist nicht bis zur Eizelle gewachsen. Es gab keine Befruchtung. – Bestäubung heißt nur, dass der Pollen auf der Narbe liegt. Befruchtung ist erst die Verschmelzung.
-  - ✗ Es gab eine Befruchtung, nur die Bestäubung hat gefehlt. – Die Bestäubung kommt zuerst. Ohne sie gibt es keinen Schlauch.
-  - ✗ Beides ist geschehen, der Samen braucht nur noch ein paar Tage. – Nach Wochen wäre schon etwas gewachsen. Die Befruchtung ist vermutlich ausgeblieben.
-- Lösung: Es war eine Bestäubung, aber der Pollenschlauch ist nicht bis zur Eizelle gewachsen. Es gab keine Befruchtung.
-- Erklärung: Bestäubung und Befruchtung sind zwei Schritte nacheinander, und der zweite kann ausbleiben.
+  - ✓ Es gab eine Bestäubung, aber der Pollenschlauch wächst nicht bis zur Eizelle. Pollen anderer Pflanzenarten befruchten nicht. – Der Pollen liegt auf der Narbe, die Bestäubung ist also geschehen. Zur Befruchtung kommt es nicht.
+  - ✗ Es gab keine Bestäubung, weil Tulpenpollen nicht auf der Narbe haften bleibt. – Auch fremder Pollen kann auf der Narbe haften. Das nennt man Bestäubung.
+  - ✗ Die Kirschblüte hatte keine Eizelle. – Die Eizelle liegt in der Samenanlage. Sie ist da, wird aber nicht befruchtet.
+- Lösung: Es gab eine Bestäubung, aber der Pollenschlauch wächst nicht bis zur Eizelle. Pollen anderer Pflanzenarten befruchten nicht.
+- Erklärung: Bestäubung ist noch keine Befruchtung. Der Pollen muss zur gleichen Art gehören.
 - Link: [../?via=tutor#pollen-ohne-samen](../?via=tutor#pollen-ohne-samen)
 
 ### Aufgabe imker-apfelgarten
@@ -138,18 +136,6 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Lösung: Die Bienen haben mehr Blüten bestäubt, und aus mehr befruchteten Blüten sind Früchte gewachsen.
 - Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung keine Frucht.
 - Link: [../?via=tutor#imker-apfelgarten](../?via=tutor#imker-apfelgarten)
-
-### Aufgabe hasel-bestaeubung
-
-- Aufgabe: Der Haselstrauch hat unauffällige Blüten ohne Nektar. Wie werden sie bestäubt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Durch den Wind – Die Kätzchen schütteln viel trockenen, leichten Pollen in die Luft. Im Frühjahr fliegen noch kaum Insekten.
-  - ✗ Durch Bienen – Bienen holen zwar Pollen von den Kätzchen. Bestäubt wird die Hasel aber vom Wind.
-  - ✗ Durch Schmetterlinge – Schmetterlinge suchen Nektar, und der fehlt der Hasel.
-- Lösung: Durch den Wind
-- Erklärung: Wer keine Insekten anlockt, braucht viel leichten Pollen. Das ist eine Windblüte.
-- Link: [../?via=tutor#hasel-bestaeubung](../?via=tutor#hasel-bestaeubung)
 
 ### Aufgabe gras-ohne-insekten
 

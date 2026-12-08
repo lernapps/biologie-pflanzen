@@ -67,7 +67,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A11: Aufgabe klette-weg der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A12: Aufgabe ohne-haare der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A13: Aufgabe ohne-samen der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A14: Aufgabe auslaeufer-ohne-insekten der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe auslaeufer-ohne-bluete der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A15: Aufgabe steckling-geranie der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A16: Aufgabe versuch-planen der Seite „Experiment zur Keimung“
 - A17: Aufgabe warum-nur-einen der Seite „Experiment zur Keimung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
