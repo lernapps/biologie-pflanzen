@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2, usable-at-360px: 1 }
+failedChecks: { checks-pass: 2, usable-at-360px: 2 }
 ---
 
 # Plan: biologie-pflanzen, first version
@@ -242,10 +242,11 @@ page, which a link. -->
 - [x] Zeichnungen in Auftrag geben (Fable-Agent, SVG, CC BY-SA 4.0): Pflanze mit Organen, Lebenskreis-Stationen; Foto der ganzen Pflanze oder Zeichnung; Dateiseiten der Fotos öffnen, Bilder ansehen, Nachweis in src/images. Zeigt: Bildbasis für Seite 1.
 - [x] Musterseite Pflanzenorgane (Kapitel 1): Einstieg-Vermutung, labelled-figure mit Datenfile pflanzenteile.yaml, matching, true-false mit Grund, Komponente Lebenskreis (Stufe 1). Zeigt die Pflanze zum Zerlegen und den ersten Teil des Lebenskreises.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Seite Blüte und Bestäubung: Zeichnung Blütenlängsschnitt und Pollenschlauch, Fotos Biene, Haselkätzchen, Pollen; Legebild (matching), Pollenweg (ordering, ordering+), Vergleichstabelle Wind und Insekt, Übung Bestäubung ≠ Befruchtung. Eventuell zwei Seiten.
+      Creator: Orchestrator: Ja, die anderen Seiten (Verbreitung, Ungeschlechtliche Vermehrung, Keimung samt Windkanal und Keimungsplaner) folgen dem Muster. Vergleichstabelle angenommen (table, header, rowHeaders, Zeilen = Merkmale, höchstens 3 Spalten, kurze Zellen, kein Symbol ohne Wort). ordering bleibt vorerst Auswahl Platz n; Pollenweg, Lebenskreis, Keimstadien im YAML mit Kommentar # ordering+ markieren. Blüte in 3D kommt mit dem Viewer. Pflanzenorgane selbst bei 360 und 1280 px ansehen, bevor weitergebaut wird.
+- [x] Seite Blüte und Bestäubung: Zeichnung Blütenlängsschnitt und Pollenschlauch, Fotos Biene, Haselkätzchen, Pollen; Legebild (matching), Pollenweg (ordering, ordering+), Vergleichstabelle Wind und Insekt, Übung Bestäubung ≠ Befruchtung. Eventuell zwei Seiten.
 - [ ] Seite Verbreitung von Früchten und Samen: Fotos Ahorn, Pusteblume, Klette, Kokosnuss, Springkraut; Komponente Windkanal mit fruechte.yaml; Zuordnung und Begründung; Lebenskreis Stufe 4-5.
 - [ ] Seite Ungeschlechtliche Vermehrung: Fotos Erdbeer-Ausläufer, Brutblatt, Kartoffelknolle; Zeichnung Ableger; Vergleichstabelle; Übungen; Lebenskreis mit Abkürzung.
 - [ ] Seite Experiment zur Keimung: Komponente Keimungsplaner (Vermutung, Variable, Kontrolle, Ergebnis), keimung.yaml mit Tagesdaten, Auswertung, Anleitung für Klasse oder zu Hause, Lebenskreis Stufe 6-7 und Rückblick.

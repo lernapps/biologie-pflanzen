@@ -12,7 +12,7 @@ blocks:
         alt: Eine Honigbiene sitzt an langen, hellen Staubblättern einer Blüte. An ihrem Hinterbein hängt ein gelber, runder Klumpen.
         caption: Eine Honigbiene an einer Blüte. Der gelbe Klumpen hängt an ihrem Hinterbein.
         source: https://commons.wikimedia.org/wiki/File:Honey_bee_collecting_nectar.jpg
-        licence: CC BY-SA 4.0, Prasan Shrestha, nur verkleinert
+        licence: CC BY-SA 4.0, Prasan Shrestha
       - type: single-choice
         id: gelber-klumpen
         text: Was kann der gelbe Klumpen am Bein der Biene sein?
@@ -94,7 +94,7 @@ blocks:
             alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
             caption: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie sind viele kleine Blüten und streuen Pollen in den Wind.
             source: https://commons.wikimedia.org/wiki/File:Ehrenbach,_hazel_catkins.jpg
-            licence: CC0 1.0, Gerda Arendt, nur verkleinert
+            licence: CC0 1.0, Gerda Arendt
       - type: section
         id: befruchtung
         title: Von der Bestäubung zur Befruchtung
@@ -154,6 +154,7 @@ blocks:
           - { left: Fruchtknoten, right: umschließt die Samenanlagen }
           - { left: Kelchblatt, right: schützt die junge Blüte }
         explanation: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
+      # ordering+ (Pollenweg: Bilder und Ziehen, sobald der neue Block da ist)
       - type: ordering
         id: weg-des-pollens
         text: "Bringe den Weg des Pollens in die richtige Reihenfolge: vom Staubbeutel bis zur Eizelle."
