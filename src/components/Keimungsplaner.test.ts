@@ -9,7 +9,12 @@ const props = {
     ["hell", "dunkel"],
     ["warm", "kühl"],
   ],
-  meldungen: ["Gleich.", "Mehrere: {geaendert}.", "Gefragt war {gefragt}, du hast {geaendert} geändert."],
+  meldungen: [
+    "Gleich.",
+    "Mehrere: {geaendert}.",
+    "Gefragt war {gefragt}, du hast {geaendert} geändert.",
+    "Schlecht in beiden: {geaendert}.",
+  ],
 };
 
 test("every factor comes up, and the solution is right while the typical mistakes are wrong", () => {
@@ -25,20 +30,23 @@ test("every factor comes up, and the solution is right while the typical mistake
   expect([...asked].sort((x, y) => x - y)).toEqual([0, 1, 2]);
 });
 
-test("another correct plan: dish A in other conditions, dish B differs in the asked factor only", () => {
+test("another correct plan: the dishes swapped, but both dishes keep the other factors good", () => {
   const task = generate(2, props);
-  expect(check(task, { a: [1, 0, 1], b: [1, 1, 1] })).toBe(true);
-  expect(check(task, { a: [1, 0, 1], b: [0, 1, 1] })).toBe(false);
+  expect(check(task, { a: [0, 1, 0], b: [0, 0, 0] })).toBe(true);
+  expect(check(task, { a: [1, 0, 0], b: [1, 1, 0] })).toBe(false);
+  expect(check(task, { a: [0, 0, 1], b: [0, 1, 1] })).toBe(false);
 });
 
 test("each typical mistake gets its own message, the right plan none", () => {
   const task = generate(2, props);
-  const [same, two, other] = mistakes(task);
+  const [same, two, other, bothBad] = mistakes(task);
   expect(reason(task, same!, props)).toBe("Gleich.");
   expect(reason(task, two!, props)).toBe("Mehrere: Licht, Temperatur.");
   expect(reason(task, other!, props)).toBe("Gefragt war Licht, du hast Wasser geändert.");
+  expect(reason(task, bothBad!, props)).toBe("Schlecht in beiden: Temperatur.");
   expect(reason(task, solution(task), props)).toBeUndefined();
-  expect(new Set([reason(task, same!, props), reason(task, two!, props), reason(task, other!, props)]).size).toBe(3);
+  const all = [same, two, other, bothBad].map((answer) => reason(task, answer!, props));
+  expect(new Set(all).size).toBe(4);
 });
 
 test("describe states the task and the solution", () => {
@@ -48,10 +56,10 @@ test("describe states the task and the solution", () => {
     solution:
       "Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: warm)",
   });
-  expect(about.mistakes).toHaveLength(3);
+  expect(about.mistakes).toHaveLength(4);
 });
 
-test("of all 64 possible plans exactly 8 are right for each factor", () => {
+test("of all 64 possible plans exactly 2 are right for each factor", () => {
   for (let gefragt = 0; gefragt < 3; gefragt++) {
     const task = generate(gefragt + 1, props);
     let right = 0;
@@ -67,6 +75,6 @@ test("of all 64 possible plans exactly 8 are right for each factor", () => {
         expect(reason(task, answer, props)).toBeTruthy();
       }
     }
-    expect(right).toBe(8);
+    expect(right).toBe(2);
   }
 });

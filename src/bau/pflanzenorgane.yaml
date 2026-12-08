@@ -16,13 +16,13 @@ blocks:
             info: Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.
           - text: Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser.
             correct: false
-            info: Die Blätter nehmen kein Wasser aus dem Becher auf. Die Wurzeln nehmen es auf und leiten es nach oben.
+            info: Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
           - text: Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen.
             correct: false
-            info: Die Blätter holen nichts aus der Erde. Sie hängen über dem Boden, das Wasser kommt über Wurzel und Stängel zu ihnen.
+            info: Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
           - text: Keine, denn die Blätter holen sich ihr Wasser aus der Luft.
             correct: false
-            info: Die Blätter geben eher Wasser an die Luft ab. Das Wasser, das ihnen fehlt, muss durch die Wurzel kommen.
+            info: Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
         explanation: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze, auch wenn der Rest gesund ist.
   - type: section
     id: erklaerung
@@ -52,11 +52,11 @@ blocks:
         rows:
           - ["Wurzel", "hält die Pflanze im Boden fest und nimmt Wasser mit Mineralstoffen auf"]
           - ["Sprossachse", "trägt Blätter und Blüten und leitet Wasser nach oben"]
-          - ["Blatt", "stellt mit Licht Traubenzucker her"]
+          - ["Blatt", "stellt mit Licht aus Wasser und Luft Traubenzucker her"]
           - ["Blüte", "dient der Fortpflanzung"]
       - type: definition
         term: Mineralstoffe
-        explanation: Stoffe im Boden, die die Pflanze in kleinen Mengen zum Wachsen braucht. Sie sind gelöst im Wasser.
+        explanation: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.
       - type: note
         title: Woher bekommt die Pflanze ihre Nahrung?
         blocks:
@@ -88,13 +88,17 @@ blocks:
         explanation: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
       - type: matching
         id: organe-aufgaben
-        text: Was macht dieses Organ? Verbinde jedes Organ mit seiner Aufgabe.
+        text: Welches Organ ist betroffen? Verbinde jede Beobachtung mit dem Organ.
         pairs:
-          - { left: Wurzel, right: nimmt Wasser auf und hält die Pflanze fest }
-          - { left: Sprossachse, right: trägt Blätter und Blüten }
-          - { left: Blatt, right: stellt Traubenzucker her }
-          - { left: Blüte, right: dient der Fortpflanzung }
-        explanation: Der Bau passt zur Aufgabe. Die Wurzel verzweigt sich im Boden, das Blatt ist flach und fängt viel Licht.
+          - left: "Nach einer Frostnacht sind alle Blätter schwarz. Die Pflanze kann kaum noch Traubenzucker herstellen."
+            right: Blatt
+          - left: "Die Pflanze lässt sich leicht aus dem Boden ziehen und welkt."
+            right: Wurzel
+          - left: "Ein Hase frisst die Spitzen mit den Blüten. Es entstehen keine Samen."
+            right: Blüte
+          - left: "Der Stängel ist geknickt. Wurzel und Blätter sind gesund, aber oben kommt kein Wasser an."
+            right: Sprossachse
+        explanation: Aus der Aufgabe eines Organs folgt, was ausfällt, wenn es fehlt oder kaputt ist.
       - type: single-choice
         id: gaertner-feinwurzeln
         text: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln nicht abzureißen. Warum?
@@ -112,11 +116,23 @@ blocks:
             correct: false
             info: Blüten wachsen oben an der Sprossachse, nicht an der Wurzel.
         explanation: Die Wurzel nimmt Wasser und Mineralstoffe auf, vor allem mit ihren feinen Verzweigungen. Gehen sie kaputt, kann die Pflanze welken.
-      - type: true-false
-        id: nahrung-aus-dem-boden
-        text: "Eine Pflanze holt ihre ganze Nahrung aus dem Boden."
-        answer: false
-        explanation: Aus dem Boden kommen Wasser und Mineralstoffe. Den Traubenzucker stellt die Pflanze im Blatt mit Licht selbst her.
+      - type: single-choice
+        id: zucker-woher
+        text: Eine Kresse wächst in einem Glas nur mit Wasser und Nährsalz, ganz ohne Erde, im Licht. Sie wird größer. Woher bekommt sie den Traubenzucker, den sie als Nahrung braucht?
+        options:
+          - text: Ihre Blätter stellen ihn mit Licht selbst her.
+            correct: true
+            info: Der Traubenzucker entsteht im Blatt. Das Nährsalz liefert Mineralstoffe, aber keinen Zucker.
+          - text: Er steckt im Nährsalz, die Wurzeln nehmen ihn auf.
+            correct: false
+            info: Nährsalz enthält Mineralstoffe, aber keinen Zucker.
+          - text: Die Wurzeln holen ihn aus dem Wasser.
+            correct: false
+            info: Die Wurzeln nehmen Wasser und Mineralstoffe auf, keinen Zucker.
+          - text: Sie braucht keinen, weil Pflanzen nichts essen.
+            correct: false
+            info: Auch Pflanzen brauchen Nahrung. Sie stellen sie selbst her.
+        explanation: Pflanzen holen ihre Nahrung nicht aus der Erde. Mit Licht stellen sie den Traubenzucker im Blatt selbst her.
   - type: section
     id: rueckblick
     title: Das hast du geschafft

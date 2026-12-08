@@ -65,14 +65,18 @@ blocks:
             rows:
               - ["Vermutung", "Was glaube ich?", "Ohne Wasser keimt Kresse nicht."]
               - ["Variable", "Was ändere ich?", "Wasser: feucht oder trocken"]
-              - ["Kontrolle", "Was bleibt gleich?", "Licht und Wärme"]
+              - [
+                  "Kontrolle",
+                  "Womit vergleiche ich? Was bleibt gleich?",
+                  "Schale mit guten Bedingungen; Licht und Wärme gleich",
+                ]
               - ["Ergebnis", "Was sehe ich nach einigen Tagen?", "Wie viele Samen keimen?"]
           - type: definition
             term: Variable
             explanation: Der eine Faktor, den du bei einem Versuch veränderst, zum Beispiel Wasser, Licht oder Temperatur.
           - type: definition
             term: Kontrolle
-            explanation: Die Schale, in der alle Bedingungen bleiben, wie sie üblich sind. Mit ihr vergleichst du das Ergebnis.
+            explanation: Die Schale mit guten, üblichen Bedingungen, mit der du vergleichst. In beiden Schalen bleibt alles gleich außer der Variablen.
           - type: note
             title: Versuch für zu Hause oder die Klasse
             blocks:
@@ -103,15 +107,17 @@ blocks:
             - Beide Schalen sind gleich eingestellt. So gibt es nichts zu vergleichen. Eine Schale muss anders sein.
             - "Du hast mehrere Faktoren verändert: {geaendert}. Dann weißt du nicht, welcher gewirkt hat. Ändere nur einen."
             - "Du hast {geaendert} verändert, gefragt war aber {gefragt}. Verändere genau den Faktor aus der Aufgabe."
+            - "Du hast nur {gefragt} verändert, das ist gut. Aber {geaendert} steht in einer Schale auf schlecht. Dann keimt nichts, egal was du änderst. Stelle alles andere auf gute Bedingungen."
         examples:
           accepted:
             - { answer: { a: [0, 0, 0], b: [1, 0, 0] }, seed: 1 }
-            - { answer: { a: [1, 1, 0], b: [1, 0, 0] }, seed: 2 }
+            - { answer: { a: [0, 1, 0], b: [0, 0, 0] }, seed: 2 }
             - { answer: { a: [0, 0, 0], b: [0, 0, 1] }, seed: 3 }
           rejected:
             - { answer: { a: [0, 0, 0], b: [0, 0, 0] }, seed: 1 }
             - { answer: { a: [0, 0, 0], b: [1, 1, 0] }, seed: 1 }
             - { answer: { a: [0, 0, 0], b: [0, 1, 0] }, seed: 1 }
+            - { answer: { a: [0, 1, 0], b: [1, 1, 0] }, seed: 1 }
       - type: single-choice
         id: warum-nur-einen
         text: Ein Kind stellt Schale 1 feucht aufs helle Fensterbrett. Schale 2 stellt es trocken in den dunklen Keller. In Schale 2 keimt nichts. Was kann das Kind daraus sicher schließen?
@@ -121,14 +127,14 @@ blocks:
             info: Es kann an der Trockenheit liegen, am fehlenden Licht oder an beidem. Darum ändert man nur einen Faktor.
           - text: Kressesamen brauchen Licht zum Keimen.
             correct: false
-            info: Das folgt nicht. Schale 2 war auch trocken, und ohne Wasser keimt kein Samen.
+            info: Das folgt aus diesem Versuch nicht. Schale 2 war auch trocken, und ohne Wasser keimt kein Samen.
           - text: Kressesamen brauchen kein Wasser.
             correct: false
             info: Das ist falsch, denn in der trockenen Schale ist ja nichts gekeimt.
         explanation: Bei einem Versuch ist genau ein Faktor die Variable. Nur dann kann man ein Ergebnis auf ihn zurückführen.
       - type: single-choice
         id: ergebnis-auswerten
-        text: In beiden Schalen waren Licht und Wärme gleich. Nur das Wasser war anders. Welchen Schluss erlauben die Werte?
+        text: "Eine Schülerin sagt: Der Versuch beweist, dass Kressesamen Licht zum Keimen brauchen. Was ist an der Aussage falsch?"
         material:
           - type: table
             caption: Beispielwerte eines Versuchs mit 20 Kressesamen je Schale (erfunden)
@@ -139,22 +145,27 @@ blocks:
               - ["Tag 2", "6 gekeimt", "0 gekeimt"]
               - ["Tag 3", "12 gekeimt", "0 gekeimt"]
               - ["Tag 5", "18 gekeimt", "0 gekeimt"]
+          - type: text
+            text: Beide Schalen standen gleich hell und gleich warm. Nur das Wasser war verschieden.
         options:
-          - text: Die Kressesamen brauchen Wasser zum Keimen.
+          - text: Das Licht war in beiden Schalen gleich, über Licht sagt der Versuch nichts.
             correct: true
-            info: Alles andere war gleich. Nur im feuchten Ansatz sind Samen gekeimt, also gehört Wasser dazu.
-          - text: Die Kressesamen brauchen Licht zum Keimen.
+            info: Nur eine Bedingung wurde geändert, das Wasser. Auf sie gilt das Ergebnis, auf das Licht nicht.
+          - text: Es sind zu wenige Samen, mit 20 Samen kann man nichts sagen.
             correct: false
-            info: Das Licht war in beiden Schalen gleich. Über Licht sagt dieser Versuch nichts.
-          - text: Die Kressesamen brauchen Dünger zum Keimen.
+            info: "Der Unterschied ist groß: 18 gegen 0."
+          - text: Nichts, denn die Samen keimten ja im Hellen.
             correct: false
-            info: Dünger kam in dem Versuch gar nicht vor. Dazu kann man nichts sagen.
-        explanation: Weil nur eine Bedingung verändert wurde, gilt das Ergebnis für sie.
+            info: Sie keimten nur in der feuchten Schale. In der trockenen war es ebenso hell, und es keimte nichts.
+          - text: Kressesamen brauchen gar kein Licht, das weiß man sicher.
+            correct: false
+            info: Das zeigt dieser Versuch nicht. Ob Licht nötig ist, würde ein Versuch zeigen, in dem nur das Licht verschieden ist.
+        explanation: Aus einem Versuch folgt nur etwas über die Variable. Für das Licht bräuchte man einen neuen Versuch.
       - type: true-false
         id: erde-noetig
         text: "Ein Samen braucht Erde, sonst kann er nicht keimen."
         answer: false
-        explanation: Zum Keimen reichen Wasser, Wärme und Luft. Der Samen hat Reservestoffe für den Start. Erde braucht die Pflanze erst später zum Weiterwachsen.
+        explanation: Bei der Kresse und vielen anderen Samen reichen Wasser, Wärme und Luft zum Keimen. Der Samen hat Reservestoffe für den Start. Erde braucht die Pflanze erst später zum Weiterwachsen.
       # ordering+ (Keimstadien: Bilder und Ziehen, sobald der neue Block da ist)
       - type: ordering
         id: keimstadien

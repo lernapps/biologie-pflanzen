@@ -8,28 +8,28 @@ blocks:
     title: Was holt die Biene?
     blocks:
       - type: figure
-        image: images/honigbiene-pollen.jpg
-        alt: Eine Honigbiene sitzt an langen, hellen Staubblättern einer Blüte. An ihrem Hinterbein hängt ein gelber, runder Klumpen.
-        caption: Eine Honigbiene an einer Blüte. Der gelbe Klumpen hängt an ihrem Hinterbein.
-        source: https://commons.wikimedia.org/wiki/File:Honey_bee_collecting_nectar.jpg
-        licence: CC BY-SA 4.0, Prasan Shrestha
+        image: images/biene-quittenbluete.jpg
+        alt: Eine behaarte Biene sitzt in einer geöffneten, weiß-rosa Blüte zwischen gelben Staubblättern. Daneben stehen Knospen.
+        caption: Eine Biene in einer Blüte, daneben noch Knospen.
+        source: https://commons.wikimedia.org/wiki/File:Honey_bee_(%C3%81pis_mell%C3%ADfera)_on_quince_(Cyd%C5%8Dnia)_flower.jpg
+        licence: CC BY-SA 3.0, Ввласенко
       - type: single-choice
-        id: biene-folgen
-        text: Die Biene fliegt von Blüte zu Blüte und sammelt dabei Pollen. Was hat das für die Pflanze zur Folge?
+        id: netz-ueber-zweig
+        text: Eine Gärtnerin stülpt ein feines Netz über einen blühenden Apfelzweig. Es kommen keine Insekten heran. Andere Zweige bleiben frei. Was erwartest du im Herbst am Zweig unter dem Netz?
         options:
-          - text: Pollen bleibt an der Biene hängen und kann auf die nächste Blüte kommen. So kann dort ein Samen entstehen.
+          - text: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
             correct: true
-            info: Beim Besuch streift die Biene Pollen ab und nimmt neuen mit. Davon profitiert die Pflanze.
-          - text: Die Biene nimmt der Pflanze den Pollen weg, sie kann dann keine Samen bilden.
+            info: Unter dem Netz fehlt die Hilfe der Insekten.
+          - text: Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden.
             correct: false
-            info: Die Biene sammelt nur einen Teil. Der Rest, der hängen bleibt, nützt der Pflanze.
-          - text: Die Biene trägt Samen von Blüte zu Blüte.
+            info: Ohne Besucher kommt der Pollen meist nicht an die Narbe.
+          - text: Mehr Äpfel, weil das Netz die Blüten vor Regen schützt.
             correct: false
-            info: Samen sind in dieser Phase noch nicht da. Der gelbe Staub ist Pollen, und aus ihm wird kein Samen.
-          - text: Die Blüte welkt gleich, nachdem die Biene sie besucht hat.
+            info: Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
+          - text: Äpfel ohne Kerne, weil der Pollen fehlt.
             correct: false
-            info: Die Blüte hat ihre Aufgabe noch nicht erfüllt. Sie muss erst bestäubt werden.
-        explanation: "Die Biene ist die Überbringerin: Sie trägt Pollen von einer Blüte zur Narbe der nächsten."
+            info: Ohne Befruchtung wächst keine Frucht heran.
+        explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
   - type: section
     id: erklaerung
     title: Vom Pollen zum Samen
@@ -56,7 +56,7 @@ blocks:
           - type: figure
             image: images/haselkaetzchen.jpg
             alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
-            caption: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie sind viele kleine Blüten und streuen Pollen in den Wind.
+            caption: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. In ihnen sitzen die männlichen Blüten, sie streuen Pollen in den Wind.
             source: https://commons.wikimedia.org/wiki/File:Ehrenbach,_hazel_catkins.jpg
             licence: CC0 1.0, Gerda Arendt
       - type: section
@@ -66,7 +66,7 @@ blocks:
           - type: text
             text: |
               Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
-              den Griffel bis zur Samenanlage. Am Ende des Schlauchs sitzt die Pollenzelle. Sie trifft die Eizelle und
+              den Griffel bis zur Samenanlage. Im Schlauch wandert die männliche Zelle nach unten. Sie trifft die Eizelle und
               verschmilzt mit ihr.
           - type: labelled-figure
             image: images/pollenschlauch.svg
@@ -77,12 +77,12 @@ blocks:
               - { marker: "1", x: 45.8, y: 8.3, text: "Pollenkorn (gelb, liegt auf der Narbe)" }
               - { marker: "2", x: 50, y: 41.7, text: Pollenschlauch im Griffel }
               - { marker: "3", x: 43.1, y: 80.8, text: Samenanlage }
-              - { marker: "4", x: 50, y: 75, text: Eizelle (am Ende des Schlauchs trifft die Pollenzelle auf sie) }
+              - { marker: "4", x: 50, y: 75, text: Eizelle (am Ende des Schlauchs trifft die männliche Zelle auf sie) }
             source: eigene Zeichnung
             licence: CC-BY-SA-4.0
           - type: definition
             term: Befruchtung
-            explanation: Die Pollenzelle und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
+            explanation: Die männliche Zelle und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
   - type: section
     id: uebung
     title: Übungen
@@ -95,25 +95,22 @@ blocks:
           - Ein Insekt oder der Wind trägt den Pollen weg.
           - Der Pollen bleibt auf der Narbe einer Blüte derselben Art hängen.
           - Der Pollenschlauch wächst durch den Griffel nach unten.
-          - Die Pollenzelle verschmilzt mit der Eizelle.
+          - Die männliche Zelle verschmilzt mit der Eizelle.
         explanation: Die Bestäubung endet auf der Narbe. Die Befruchtung kommt erst am Ende.
       - type: single-choice
-        id: bestaeubung-oder-befruchtung
-        text: Was ist Bestäubung?
+        id: pollen-ohne-samen
+        text: Auf der Narbe einer Blüte liegen Pollenkörner. Nach Wochen ist trotzdem kein Samen gewachsen. Was kann geschehen sein?
         options:
-          - text: Der Pollen kommt auf die Narbe einer Blüte.
+          - text: Es war eine Bestäubung, aber der Pollenschlauch ist nicht bis zur Eizelle gewachsen. Es gab keine Befruchtung.
             correct: true
-            info: Bei der Bestäubung wird nur der Pollen übertragen, durch ein Tier oder den Wind.
-          - text: Die Pollenzelle und die Eizelle verschmelzen.
+            info: Bestäubung heißt nur, dass der Pollen auf der Narbe liegt. Befruchtung ist erst die Verschmelzung.
+          - text: Es gab eine Befruchtung, nur die Bestäubung hat gefehlt.
             correct: false
-            info: Das ist die Befruchtung. Sie kommt erst nach der Bestäubung, im Fruchtknoten.
-          - text: Aus der Blüte wird eine Frucht.
+            info: Die Bestäubung kommt zuerst. Ohne sie gibt es keinen Schlauch.
+          - text: Beides ist geschehen, der Samen braucht nur noch ein paar Tage.
             correct: false
-            info: Das geschieht erst nach der Befruchtung. Dann wächst der Fruchtknoten zur Frucht.
-          - text: Eine Biene sammelt Nektar.
-            correct: false
-            info: Nektar ist Futter für das Insekt. Für die Pflanze zählt nur, dass dabei Pollen an der Biene hängen bleibt.
-        explanation: Bestäubung und Befruchtung sind zwei Schritte nacheinander.
+            info: Nach Wochen wäre schon etwas gewachsen. Die Befruchtung ist vermutlich ausgeblieben.
+        explanation: Bestäubung und Befruchtung sind zwei Schritte nacheinander, und der zweite kann ausbleiben.
       - type: single-choice
         id: imker-apfelgarten
         text: Ein Imker stellt im Frühjahr Bienenstöcke an einen Apfelgarten. Im Herbst hängen dort viel mehr Äpfel an den Bäumen als im Vorjahr. Wie lässt sich das erklären?
@@ -121,15 +118,15 @@ blocks:
           - text: Die Bienen haben mehr Blüten bestäubt, und aus mehr befruchteten Blüten sind Früchte gewachsen.
             correct: true
             info: Jeder Apfel wächst aus einer befruchteten Blüte.
-          - text: Die Bienen haben die Apfelbäume mit Honig gedüngt.
+          - text: Die Bienen haben mehr Nektar gebracht, und aus dem Nektar sind Äpfel geworden.
             correct: false
-            info: Bienen düngen nicht. Honig machen sie im Stock.
-          - text: Die Bienen haben die Äpfel mitgebracht und an die Äste geklebt.
+            info: Nektar ist Futter für Insekten. Er wird nicht zur Frucht.
+          - text: Die Bienen haben die Blüten größer gemacht, und größere Blüten tragen mehr Früchte.
             correct: false
-            info: Äpfel wachsen aus den Blüten. Die Bienen bringen nur Pollen.
-          - text: Die Bienen haben den Bäumen Wasser gebracht.
+            info: Bienen verändern die Blüten nicht. Sie tragen nur Pollen.
+          - text: Die Bienen haben den Pollen auf die Wurzeln gestreut, und die Wurzeln haben mehr Wasser aufgenommen.
             correct: false
-            info: Wasser nehmen Bäume mit den Wurzeln auf.
+            info: Pollen gehört auf die Narbe einer Blüte, nicht in den Boden.
         explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung keine Frucht.
       - type: single-choice
         id: hasel-bestaeubung
@@ -140,16 +137,28 @@ blocks:
             info: Die Kätzchen schütteln viel trockenen, leichten Pollen in die Luft. Im Frühjahr fliegen noch kaum Insekten.
           - text: Durch Bienen
             correct: false
-            info: Die Haselblüten haben keinen Nektar. Bienen finden dort kaum etwas.
+            info: Bienen holen zwar Pollen von den Kätzchen. Bestäubt wird die Hasel aber vom Wind.
           - text: Durch Schmetterlinge
             correct: false
             info: Schmetterlinge suchen Nektar, und der fehlt der Hasel.
         explanation: Wer keine Insekten anlockt, braucht viel leichten Pollen. Das ist eine Windblüte.
-      - type: true-false
-        id: bunt-noetig
-        text: "Eine Blüte muss bunt sein, sonst kann sie nicht bestäubt werden."
-        answer: false
-        explanation: Windblüten wie die der Gräser und der Hasel sind klein und unauffällig. Sie brauchen keine Farbe, weil der Wind den Pollen trägt.
+      - type: single-choice
+        id: gras-ohne-insekten
+        text: Auf einer Wiese gibt es kaum Insekten, trotzdem tragen die Gräser Samen. Wie ist das möglich?
+        options:
+          - text: Der Wind trägt den Pollen von Blüte zu Blüte.
+            correct: true
+            info: Gräser sind Windblüten mit viel leichtem Pollen.
+          - text: Gräser haben keine Blüten und bilden Samen aus den Blättern.
+            correct: false
+            info: Gräser haben kleine, unauffällige Blüten.
+          - text: Gräser brauchen keine Befruchtung für ihre Samen.
+            correct: false
+            info: Auch bei Gräsern entsteht ein Samen erst nach der Befruchtung.
+          - text: Der Tau trägt den Pollen von Halm zu Halm.
+            correct: false
+            info: Beim Gras sorgt der Wind für die Bestäubung.
+        explanation: Wer den Wind nutzt, braucht keine bunte Blüte.
   - type: section
     id: rueckblick
     title: Das hast du geschafft

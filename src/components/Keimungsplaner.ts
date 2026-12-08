@@ -10,7 +10,10 @@ export interface Props {
   faktoren: readonly string[];
   /** The two settings of each factor. */
   werte: readonly (readonly string[])[];
-  /** The messages: [no difference, more than one difference, another factor], with {gefragt} and {geaendert}. */
+  /**
+   * The messages: [no difference, more than one difference, another factor, a bad condition in both dishes], with
+   * {gefragt} and {geaendert} (the names of the factors changed, or of the bad conditions).
+   */
   meldungen?: readonly string[];
 }
 
@@ -39,13 +42,26 @@ export function unterschiede(answer: Answer): number[] {
   return result;
 }
 
-/** Whether the two dishes differ in exactly the factor asked about. */
-export function check(task: Task, answer: Answer): boolean {
-  const diff = unterschiede(answer);
-  return diff.length === 1 && diff[0] === task.gefragt;
+/**
+ * The factors, other than the one asked about, that stand at the bad setting (the second one, for example dry) in a
+ * dish: nothing germinates there, whatever the learner changes. Setting 0 of every factor is the good condition.
+ */
+export function schlechte(task: Task, answer: Answer): number[] {
+  const result: number[] = [];
+  for (let i = 0; i < FACTORS; i++) if (i !== task.gefragt && (answer.a[i] === 1 || answer.b[i] === 1)) result.push(i);
+  return result;
 }
 
-/** The right answer: dish A in the usual conditions, dish B with the asked factor changed. */
+/**
+ * Whether the two dishes differ in exactly the factor asked about, and every other factor stays at the good setting
+ * in both: otherwise nothing germinates and the experiment shows nothing.
+ */
+export function check(task: Task, answer: Answer): boolean {
+  const diff = unterschiede(answer);
+  return diff.length === 1 && diff[0] === task.gefragt && schlechte(task, answer).length === 0;
+}
+
+/** A right answer: dish A in the good conditions, dish B with the asked factor changed (swapped dishes are right too). */
 export function solution(task: Task): Answer {
   const b = [0, 0, 0];
   b[task.gefragt] = 1;
@@ -66,7 +82,11 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
   two[other] = 1;
   const another = [0, 0, 0];
   another[third] = 1;
-  return [wrong(task), { a: [0, 0, 0], b: two }, { a: [0, 0, 0], b: another }];
+  const dry = [0, 0, 0];
+  dry[other] = 1;
+  const bothBad = { a: [...dry], b: [...dry] };
+  bothBad.b[task.gefragt] = 1;
+  return [wrong(task), { a: [0, 0, 0], b: two }, { a: [0, 0, 0], b: another }, bothBad];
 }
 
 const join = (names: string[]): string => names.join(", ");
@@ -81,6 +101,11 @@ export function reason(task: Task, answer: Answer, props: Props, _lang?: string)
   const diff = unterschiede(answer);
   const names = diff.map((i) => props.faktoren[i] ?? "");
   const gefragt = props.faktoren[task.gefragt] ?? "";
+  if (diff.length === 1 && diff[0] === task.gefragt) {
+    const bad = schlechte(task, answer).map((i) => props.faktoren[i] ?? "");
+    const message = props.meldungen?.[3];
+    return message === undefined ? undefined : fill(message, gefragt, join(bad));
+  }
   const index = diff.length === 0 ? 0 : diff.length > 1 ? 1 : 2;
   const message = props.meldungen?.[index];
   return message === undefined ? undefined : fill(message, gefragt, join(names));
@@ -114,12 +139,14 @@ export function params(task: Task, props: Props, _lang: string): Record<string, 
 
 /** What the exercise is, for a tutor. */
 export const about = {
-  task: "Das Kind plant einen Keimungsversuch mit zwei Schalen. Die Aufgabe nennt einen Faktor: Wasser, Licht oder Temperatur. Für jede Schale wählt das Kind je Faktor eine der beiden Einstellungen und drückt „Prüfen“.",
+  task: "Das Kind plant einen Keimungsversuch mit zwei Schalen. Die Aufgabe nennt einen Faktor: Wasser, Licht oder Temperatur. Für jede Schale wählt das Kind je Faktor eine der beiden Einstellungen (die erste ist die gute: feucht, hell, warm) und drückt „Prüfen“.",
   answer: "Die Einstellungen der beiden Schalen: je Faktor eine von zwei.",
-  correct: "Richtig, wenn sich die beiden Schalen in genau dem gefragten Faktor unterscheiden und in keinem anderen.",
+  correct:
+    "Richtig, wenn sich die beiden Schalen in genau dem gefragten Faktor unterscheiden, in keinem anderen, und alle anderen Faktoren in beiden Schalen auf der guten Einstellung stehen.",
   mistakes: [
     "Beide Schalen gleich eingestellt: es gibt keine Variable und keinen Vergleich.",
     "Zwei Faktoren geändert, darunter der gefragte: man weiß nicht, welcher wirkt.",
     "Nur einen anderen als den gefragten Faktor geändert.",
+    "Den gefragten Faktor allein geändert, aber einen anderen Faktor in beiden Schalen auf schlechte Bedingungen gestellt (zum Beispiel trocken): dann keimt nichts, egal was man ändert.",
   ],
 };

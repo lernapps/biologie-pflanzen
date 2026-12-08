@@ -36,7 +36,7 @@ blocks:
             text: |
               Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
               Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
-              Darin liegen die Eizellen, darum heißt es der weibliche Teil. Darum stehen die **Staubblätter**. Sie bilden
+              Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum stehen die **Staubblätter**. Sie bilden
               den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
               **Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
           - type: labelled-figure
@@ -100,6 +100,20 @@ blocks:
           - { left: Kelchblatt, right: schützt die junge Blüte }
         explanation: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
       # ordering+ (Pollenweg: Bilder und Ziehen, sobald der neue Block da ist)
+      - type: single-choice
+        id: kaefer-kronblaetter
+        text: Ein Käfer frisst bei einer Kirschblüte alle Kronblätter ab. Staubblätter und Fruchtblatt bleiben heil. Kann sich aus dieser Blüte trotzdem eine Frucht entwickeln?
+        options:
+          - text: Ja, Pollen und Eizellen sind noch da. Es wird aber seltener bestäubt, weil Insekten kaum angelockt werden.
+            correct: true
+            info: Die Kronblätter locken Insekten an, sie gehören nicht zu den Teilen, die den Samen bilden.
+          - text: Nein, ohne Kronblätter kann sich aus dem Fruchtknoten nie eine Frucht bilden.
+            correct: false
+            info: Der Fruchtknoten wächst nach der Befruchtung zur Frucht, auch ohne Kronblätter.
+          - text: Ja, und ganz sicher, denn die Kronblätter sind für die Bestäubung überhaupt nicht wichtig.
+            correct: false
+            info: Sie sind wichtig, weil sie Insekten anlocken. Ohne sie wird die Blüte seltener bestäubt.
+        explanation: Für Samen und Frucht zählen Staubblätter und Fruchtblatt. Die Kronblätter sorgen dafür, dass Besucher kommen.
       - type: single-choice
         id: pinsel-bestaeubung
         text: Jemand bestäubt eine Kirschblüte von Hand mit einem feinen Pinsel. Wohin muss der Pollen gestrichen werden, damit die Blüte befruchtet werden kann?

@@ -9,21 +9,21 @@ blocks:
     blocks:
       - type: single-choice
         id: suesse-erdbeere
-        text: Ein Gärtner hat eine Erdbeersorte mit besonders süßen Früchten. Er sät Samen aus diesen Früchten aus. Die neuen Pflanzen tragen Früchte, die mal süß und mal säuerlich schmecken. Wie bekommt er sicher wieder Pflanzen mit denselben süßen Früchten?
+        text: Ein Gärtner sät Samen einer besonders süßen Erdbeere aus. Die neuen Pflanzen tragen mal süße, mal säuerliche Früchte. Wie bekommt er sicher wieder Pflanzen mit süßen Früchten?
         options:
           - text: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
             correct: true
-            info: Tochterpflanzen vom Ausläufer sind wie Kopien der Mutterpflanze. Sie schmecken wie sie.
+            info: Tochterpflanzen sind wie Kopien der Mutterpflanze.
           - text: Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter.
             correct: false
-            info: Aus Samen wachsen Pflanzen, die den Eltern nur ähneln. Süße Früchte sind dabei Glückssache.
+            info: Aus Samen wachsen Pflanzen, die den Eltern nur ähneln.
           - text: Er sät die Samen in besonders gute Erde.
             correct: false
-            info: Die Erde ändert nicht, wie süß die Früchte sind. Das liegt an der Pflanze selbst.
+            info: Gute Erde hilft allen Pflanzen, macht sie aber nicht zur süßen Sorte.
           - text: Er stellt die Pflanzen in die Sonne, dann werden alle süß.
             correct: false
-            info: Sonne hilft allen Früchten beim Reifen. Sie macht aber nicht aus einer säuerlichen Sorte eine süße.
-        explanation: Wer eine Pflanze genau so haben will, wie sie ist, vermehrt sie ohne Samen, zum Beispiel mit Ausläufern.
+            info: Sonne macht aus einer säuerlichen Sorte keine süße.
+        explanation: Wer eine Pflanze genau so haben will, vermehrt sie ohne Samen.
   - type: section
     id: erklaerung
     title: Mit und ohne Samen
@@ -34,7 +34,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**: Pollenzelle
+              Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**: männliche Zelle
               und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt ihren Eltern, ist aber nicht
               ganz gleich.
           - type: text
@@ -49,7 +49,7 @@ blocks:
             rows:
               - ["Nötig", "Blüte, Bestäubung, Befruchtung", "ein Stück der Pflanze"]
               - ["Neue Pflanze", "ähnlich, nicht gleich", "wie eine Kopie"]
-              - ["Vorteil", "viele verschiedene Pflanzen", "geht schnell"]
+              - ["Vorteil", "viele verschiedene Pflanzen", "gleiche Eigenschaften, geht schnell"]
           - type: definition
             term: Ungeschlechtliche Vermehrung
             explanation: Ein Teil der Pflanze wächst zu einer neuen Pflanze. Dafür braucht man keine Blüte, keine Bestäubung und keinen Samen.
@@ -83,7 +83,7 @@ blocks:
             rowHeaders: true
             rows:
               - ["Ausläufer", "Ein langer Trieb wächst über den Boden und bildet Tochterpflanzen", "Erdbeere"]
-              - ["Brutblatt", "Kleine Pflänzchen am Blatt fallen ab und wurzeln", "Brutblatt"]
+              - ["Brutblatt", "Kleine Pflänzchen am Blatt fallen ab und wurzeln", "Kalanchoe (Brutblatt)"]
               - ["Knolle", "Ein dicker Teil im Boden treibt neue Pflanzen aus", "Kartoffel"]
               - ["Steckling", "Ein abgeschnittener Trieb bildet Wurzeln", "Geranie, Weide"]
           - type: definition
@@ -110,25 +110,34 @@ blocks:
             correct: false
             info: Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
         explanation: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Samen gehören immer zum Weg mit Blüte.
-      - type: true-false
-        id: auslaeufer-bestaeubung
-        text: "Eine Tochterpflanze am Ausläufer ist erst entstanden, nachdem eine Biene die Blüte bestäubt hat."
-        answer: false
-        explanation: Tochterpflanzen am Ausläufer entstehen ohne Blüte. Bestäubung und Befruchtung sind dafür nicht nötig.
       - type: single-choice
-        id: kopie-der-mutter
-        text: Warum sieht eine Tochterpflanze am Ausläufer genauso aus wie die Mutterpflanze?
+        id: auslaeufer-ohne-insekten
+        text: Eine Gärtnerin deckt Erdbeerpflanzen mit einem feinen Netz ab. Keine Insekten kommen an die Blüten. Was geschieht?
         options:
-          - text: Sie ist ein Stück der Mutterpflanze und wie eine Kopie von ihr.
+          - text: Es entstehen kaum Erdbeeren, aber die Ausläufer bilden weiter Tochterpflanzen.
             correct: true
-            info: Weil nur ein Teil der Pflanze weiterwächst, bleiben die Eigenschaften gleich.
-          - text: Sie ist aus dem Samen derselben Pflanze gewachsen.
+            info: Früchte brauchen Bestäubung und Befruchtung. Ausläufer wachsen ohne Blüte, also ohne Insekten.
+          - text: Es entstehen weder Erdbeeren noch Tochterpflanzen.
             correct: false
-            info: Aus einem Samen wächst eine Pflanze, die den Eltern nur ähnelt. Ein Ausläufer hat damit nichts zu tun.
-          - text: Der Wind hat sie von einer anderen Pflanze gebracht.
+            info: Tochterpflanzen am Ausläufer brauchen keine Insekten.
+          - text: Die Erdbeeren wachsen wie sonst, die Insekten sind dafür nicht nötig.
             correct: false
-            info: Der Wind trägt Samen oder Früchte, aber keine ganzen Tochterpflanzen. Die Tochter hängt am Ausläufer.
-        explanation: Bei der ungeschlechtlichen Vermehrung wächst ein Teil der Pflanze weiter, darum sind die neuen Pflanzen wie Kopien.
+            info: Ohne Bestäubung bleiben die Früchte meistens aus.
+        explanation: Mit Blüte entstehen Früchte, ohne Blüte entstehen Tochterpflanzen.
+      - type: single-choice
+        id: steckling-geranie
+        text: Eine Gärtnerin schneidet von ihrer rot blühenden Geranie zwei Triebe ab und stellt sie in Wasser. Beide bilden Wurzeln und blühen später auch rot. Warum, und was wäre mit Samen?
+        options:
+          - text: Die Triebe sind Teile der Mutterpflanze und wie Kopien. Aus Samen könnten auch andere Farben entstehen.
+            correct: true
+            info: Ein Steckling wächst ohne Befruchtung weiter. Aus Samen entstehen Pflanzen, die nur ähneln.
+          - text: Rot ist die einzige Farbe, die Geranien haben können.
+            correct: false
+            info: Geranien gibt es in vielen Farben. Es liegt am Weg der Vermehrung, nicht an der Pflanzenart.
+          - text: Das Wasser färbt die neuen Blüten rot.
+            correct: false
+            info: Wasser ändert die Blütenfarbe nicht. Die Farbe kommt von der Pflanze, von der der Trieb stammt.
+        explanation: Wer eine Pflanze genau so haben will, vermehrt sie mit Stecklingen, Ausläufern oder Knollen.
       # ordering+ (Lebenskreis mit Abkürzung: Bilder und Ziehen, sobald der neue Block da ist)
       - type: ordering
         id: auslaeufer-schritte
