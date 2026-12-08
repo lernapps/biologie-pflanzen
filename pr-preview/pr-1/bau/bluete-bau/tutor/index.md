@@ -43,10 +43,16 @@ Die Teile einer Blüte benennen und ihre Aufgaben erklären.
 
 ### Eine Blüte genau ansehen
 
-Du kennst die Blüte schon als Organ der Pflanze. Sieh dir diese Blüte genau an: Welche Teile erkennst du?
+Du kennst die Blüte schon als Organ der Pflanze. Auch deine Kresse hat solche Blüten, nur winzige. Sieh dir diese Blüte genau an: Welche Teile erkennst du?
 Wie sehen sie aus: groß oder klein, bunt oder grün, glatt oder klebrig? Du kannst sie drehen und Teile ausblenden.
 
 Bild: Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, hier aufgeschnittene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1). Bildunterschrift: Eine Blüte als 3D-Modell. Klicke auf „3D-Modell laden“ und drehe sie. Mit dem Augen-Symbol blendest du Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
+
+- **Kronblatt**: Ein buntes Blatt der Blüte. Es lockt Insekten an.
+
+- **Kelchblatt**: Ein grünes Blatt außen an der Blüte. Es schützt die Knospe.
+
+- **Fruchtknoten**: Der bauchige Teil des Fruchtblatts. Er umschließt die Samenanlagen und wird später zur Frucht.
 
 ### So ist eine Blüte gebaut und wozu
 
@@ -79,7 +85,7 @@ Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die gr�
 
 - **Pollen**: Der gelbe Blütenstaub. Er entsteht im Staubbeutel.
 
-- **Narbe**: Die klebrige Spitze des Fruchtblatts. Sie fängt den Pollen auf.
+- **Narbe**: Die Spitze des Fruchtblatts. Sie fängt den Pollen auf. Bei Insektenblüten ist sie klebrig, bei Windblüten groß und federig.
 
 - **Bestäubung**: Der Pollen kommt auf die Narbe einer Blüte. Ein Tier oder der Wind trägt ihn dorthin.
 

@@ -48,6 +48,12 @@ Und wie sieht jeder Teil aus: dünn oder dick, flach oder rund, verzweigt oder g
 
 Bild: Eine ganze Blütenpflanze, im Boden aufgeschnitten gezeigt. Über der Erde trägt die grüne Sprossachse (3) oben eine rosa Blüte (1) und an den Seiten vier grüne Blätter (2). Unter der Erdlinie wächst die dicke Hauptwurzel (4) nach unten, von ihr zweigen dünnere Seitenwurzeln (5) ab. Bildunterschrift: Eine Blütenpflanze, im Boden aufgeschnitten. Beschriftungen: 1 Blüte, 2 Blatt, 3 Sprossachse, 4 Hauptwurzel, 5 Seitenwurzel
 
+- **Sprossachse**: Der Stängel der Pflanze. Er trägt Blätter und Blüten.
+
+- **Wurzelhaare**: Winzige Härchen an den feinen Wurzeln. Mit ihnen nimmt die Wurzel Wasser auf.
+
+- **Blattgrün**: Der grüne Farbstoff im Blatt. Er fängt das Licht ein.
+
 ### Wie jedes Organ gebaut ist und wozu es dient
 
 Eine **Samenpflanze** wie die Kresse hat vier Organe. Ein **Organ** ist ein Teil des Körpers mit einer
@@ -56,10 +62,12 @@ die Aufgabe so gut erfüllt.
 
 Organe, ihr Bau und warum er passt:
 - Organ | Bau, Aufgabe und Grund
-- Wurzel | Sie verzweigt sich im Boden und hat viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.
-- Sprossachse | Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben. Der Zucker fließt dorthin, wo er gebraucht wird, zum Beispiel zur Wurzel und zur Blüte. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.
+- Wurzel | Die dicke Hauptwurzel wächst nach unten, dünnere Seitenwurzeln zweigen ab, und alle tragen viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.
+- Sprossachse (der Stängel) | Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben. Der Zucker fließt dorthin, wo er gebraucht wird, zum Beispiel zur Wurzel und zur Blüte. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.
 - Blatt | Es ist flach, dünn und grün. Weil es flach ist, fängt es viel Licht auf, wie ein Sonnensegel. Weil es dünn ist, kommt Licht überall hin. Es ist grün durch das Blattgrün: Damit stellt das Blatt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze.
 - Blüte | Sie hat bunte Blätter und in der Mitte Teile, aus denen Samen entstehen. Aus den Samen wachsen neue Pflanzen: Das heißt Fortpflanzung. Weil die Blüte bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.
+
+- **Fortpflanzung**: So entstehen neue Pflanzen, zum Beispiel aus Samen.
 
 Die Vergleiche passen nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Strohhalm tut das nicht. Und ein Sonnensegel hält Licht ab, das Blatt nutzt es.
 
@@ -97,7 +105,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 
 ### Aufgabe zwei-kressepflanzen
 
-- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
+- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz (darin sind Mineralstoffe gelöst). Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen. – Die Wurzel nimmt das Wasser auf. In trockener Erde gibt es keins.

@@ -43,7 +43,7 @@ Verstehen, wie Früchte und Samen durch Wind, Wasser und Tiere verbreitet werden
 
 ### Die Pusteblume genau ansehen
 
-Sieh dir die Pusteblume an: Jedes weiße Schirmchen hängt an einer winzigen Frucht. Wo hängt es, wie sind die
+Auch die Kresse bildet Früchte, kleine Schoten mit Samen. Sieh dir die Pusteblume an: Jedes weiße Schirmchen hängt an einer winzigen Frucht. Wo hängt es, wie sind die
 Haare angeordnet, und wie groß ist so eine Frucht wohl im Vergleich zum Schirm? Gleich siehst du, wie auch andere Früchte gebaut sind.
 
 Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund. Bildunterschrift: Eine Pusteblume. Jedes weiße Schirmchen trägt eine kleine Frucht.
@@ -72,7 +72,7 @@ Frucht und Bau, Weg der Verbreitung und warum er passt:
 - Luftgefüllte, schwimmfähige Hülle (Kokosnuss, Seerose) | Wasser. Weil Luft leichter ist als Wasser, schwimmt die Frucht oder der Samen und treibt mit der Strömung.
 - Haken am Kopf (Klette) | Tiere. Weil die Haken sich im Fell verhaken, wird der Kopf mit den Früchten mitgetragen.
 - Schwere, harte Nuss (Hasel) | Tiere. Weil die Nuss schwer ist, trägt der Wind sie nicht. Eichhörnchen und Eichelhäher verstecken sie als Vorrat, und manche vergessen sie, dann können sie keimen.
-- Saftiges Fruchtfleisch mit hartem Kern (Kirsche) | Tiere. Weil sie lecker ist, wird sie gefressen. Der harte Kern übersteht die Verdauung, und der Samen kommt mit dem Kot weit entfernt wieder heraus.
+- Saftiges Fruchtfleisch mit hartem Steinkern (Kirsche) | Tiere. Weil sie lecker ist, wird sie gefressen. Der harte Steinkern schützt den Samen darin und übersteht die Verdauung. Der Samen kommt mit dem Kot weit entfernt wieder heraus.
 
 - **Verbreitung**: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
 

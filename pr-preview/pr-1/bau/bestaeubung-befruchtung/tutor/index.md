@@ -71,14 +71,18 @@ Warum die Blüten so gebaut sind:
 - Groß, bunt, duftend, mit Nektar | Weil Insekten bunte, duftende Blüten suchen und dort Nektar finden, kommen sie. Dabei bleibt Pollen an ihnen hängen. Darum sind Insektenblüten auffällig.
 - Klebriger Pollen, wenig davon, kleine klebrige Narbe | Weil der Pollen am Körper des Insekts hängen bleiben soll. Ein Insekt fliegt gezielt zur nächsten Blüte und berührt die Narbe direkt, darum reichen wenig Pollen und eine kleine Narbe.
 - Klein, grün, ohne Duft | Weil bei der Windblüte kein Insekt angelockt werden muss. Der Wind tut die Arbeit.
-- Trockener, leichter Pollen in Mengen, große federige Narbe | Weil der Wind den Pollen nur trägt, wenn er leicht ist. Viele Körner gehen verloren, darum braucht die Pflanze sehr viele. Die große federige Narbe fängt Pollen aus der Luft wie ein Netz.
+- Trockener, leichter Pollen in Mengen, große federige Narbe | Weil der Wind den Pollen nur trägt, wenn er leicht ist. Viele Körner gehen verloren, darum braucht die Pflanze sehr viele. Die große federige Narbe fängt Pollen aus der Luft, ähnlich wie ein Netz, nur dass sie ein lebendiger Teil der Blüte ist.
 
 Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie hängen, damit der Wind den Pollen leicht herausschüttelt. In ihnen sitzen viele kleine Blüten mit Staubblättern.
 
+- **Insektenblüte**: Eine Blüte, die Insekten bestäuben. Sie ist bunt und duftet.
+
+- **Kätzchen**: Hängende Gebilde mit vielen kleinen Blüten, zum Beispiel bei der Hasel.
+
 #### Von der Bestäubung zur Befruchtung
 
-Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Der Pollenschlauch ist kein fertiger Tunnel, er wächst selbst, und die Narbe ist kein Netz, sondern ein lebendiger Teil der Blüte. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
-männliche Zelle einen Weg, wie einen Tunnel. Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
+Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
+männliche Zelle einen Weg, wie einen Tunnel. Der Pollenschlauch ist aber kein fertiger Tunnel, er wächst selbst. Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
 den Griffel bis zur Samenanlage. Im Pollenkorn steckt die männliche Zelle. Sie wandert im Schlauch nach unten. Sie trifft die Eizelle und
 verschmilzt mit ihr.
 

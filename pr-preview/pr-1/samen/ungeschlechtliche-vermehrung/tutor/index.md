@@ -48,6 +48,10 @@ dünnen Trieb, der über den Boden läuft. Was wächst an ihm, und wo? Das ist n
 
 Bild: Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze. Bildunterschrift: Eine Erdbeerpflanze mit Ausläufer. Beschriftungen: 1 Mutterpflanze, 2 Ausläufer, 3 Tochterpflanze, 4 Wurzeln der Tochterpflanze
 
+- **Trieb**: Ein junger Zweig oder Stängel einer Pflanze, oft mit Blättern.
+
+- **Tochterpflanze**: Eine neue Pflanze, die an der Mutterpflanze entsteht, zum Beispiel am Ausläufer.
+
 ### Mit und ohne Samen
 
 #### Zwei Wege zu neuen Pflanzen
@@ -129,7 +133,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
   - ✓ Eine Erdbeere bildet einen Ausläufer mit einer Tochterpflanze. – Der Ausläufer ist ein Stück der Mutterpflanze. Die Tochterpflanze entsteht ohne Blüte und ohne Samen.
   - ✗ Eine Sonnenblume bildet Samen im Blütenkopf. – Der Samen entsteht nach Bestäubung und Befruchtung. Das ist geschlechtliche Fortpflanzung.
   - ✓ Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab. – Die Pflänzchen wachsen am Blatt selbst und brauchen keine Befruchtung.
-  - ✗ Ein Apfelbaum bildet Früchte mit Kernen. – Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
+  - ✗ Ein Apfelbaum bildet Früchte mit Kernen (das sind Samen). – Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
 - Lösung: Eine Erdbeere bildet einen Ausläufer mit einer Tochterpflanze.; Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab.
 - Erklärung: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Bei Sonnenblume und Apfel entstehen Samen nach der Befruchtung.
 - Link: [../?via=tutor#ohne-samen](../?via=tutor#ohne-samen)

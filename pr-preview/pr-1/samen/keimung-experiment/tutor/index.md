@@ -69,6 +69,10 @@ Der Samen, sein Bau und warum er so gebaut ist:
 
 Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt.
 
+- **Keimwurzel**: Die erste Wurzel des Keimlings. Sie bricht zuerst durch die Samenschale.
+
+- **Reservestoffe**: Der Vorrat im Samen. Von ihm lebt der Keimling, bis seine Blätter selbst Nahrung herstellen.
+
 #### Die vier Schritte eines Versuchs
 
 Wenn du wissen willst, was ein Samen zum Keimen braucht, probierst du es aus. Das nennt man einen
