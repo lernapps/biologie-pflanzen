@@ -27,13 +27,24 @@ export function punkt(nummer: number, anzahl: number): { x: number; y: number } 
   };
 }
 
-/** The stations for a stage: stations up to stage − 1 are reached, station `stufe` is new, the rest open. */
-export function stationen(stufe: number, namen: string[]): Station[] {
+/**
+ * The stations for a stage: stations up to stage − 1 are reached, station `stufe` is new, the rest open. With
+ * `ohneNeu` no station is new: the stations up to `stufe` are all reached (a page that adds no station).
+ */
+export function stationen(stufe: number, namen: string[], ohneNeu = false): Station[] {
   const anzahl = namen.length;
   const aktuell = Math.min(Math.max(Math.round(stufe), 1), anzahl);
   return namen.map((name, index) => {
     const nummer = index + 1;
-    const zustand: Zustand = nummer < aktuell ? "erreicht" : nummer === aktuell ? "neu" : "offen";
+    const zustand: Zustand = ohneNeu
+      ? nummer <= aktuell
+        ? "erreicht"
+        : "offen"
+      : nummer < aktuell
+        ? "erreicht"
+        : nummer === aktuell
+          ? "neu"
+          : "offen";
     return { nummer, name, zustand, ...punkt(nummer, anzahl) };
   });
 }
@@ -44,7 +55,8 @@ export function beschreibung(
   namen: string[],
   texte: { erreicht: string; neu: string; offen: string },
   abkuerzung: string | undefined,
+  ohneNeu = false,
 ): string {
-  const zeilen = stationen(stufe, namen).map((s) => `${s.nummer}. ${s.name}: ${texte[s.zustand]}`);
+  const zeilen = stationen(stufe, namen, ohneNeu).map((s) => `${s.nummer}. ${s.name}: ${texte[s.zustand]}`);
   return abkuerzung ? [...zeilen, abkuerzung].join("\n") : zeilen.join("\n");
 }

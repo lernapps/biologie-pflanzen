@@ -21,13 +21,15 @@ const props = defineProps<{
   neu: string;
   /** The words for a station not reached yet. */
   offen: string;
+  /** Whether no station is new: the stations up to the stage are all reached (a page that adds no station). */
+  ohneNeu?: boolean;
   /** Whether a shortcut arrow from the first station to the last one shows (reproduction without seeds). */
   abkuerzung?: boolean;
   /** The sentence that says what the shortcut is, shown only with the shortcut. */
   abkuerzungText?: string;
 }>();
 
-const liste = computed(() => stationen(props.stufe, props.namen));
+const liste = computed(() => stationen(props.stufe, props.namen, props.ohneNeu));
 // an arrowhead on the circle halfway between station 1 and 2, pointing clockwise
 const pfeil = computed(() => {
   const winkel = Math.PI / liste.value.length - Math.PI / 2;

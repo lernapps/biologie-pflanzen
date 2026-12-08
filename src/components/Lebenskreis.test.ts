@@ -36,3 +36,10 @@ test("the description names every station with its state and the shortcut senten
   expect(text.endsWith("Abkürzung: Ausläufer.")).toBe(true);
   expect(beschreibung(1, namen, texte, undefined)).not.toContain("Abkürzung");
 });
+
+test("without a new station the stations up to the stage are all reached", () => {
+  const liste = stationen(5, namen, true);
+  expect(liste.filter((s) => s.zustand === "neu")).toHaveLength(0);
+  expect(liste.filter((s) => s.zustand === "erreicht")).toHaveLength(5);
+  expect(liste.filter((s) => s.zustand === "offen")).toHaveLength(2);
+});
