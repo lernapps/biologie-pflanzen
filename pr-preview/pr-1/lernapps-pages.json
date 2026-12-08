@@ -30,6 +30,13 @@
       "competencies": [
         "ungeschlechtliche-vermehrung"
       ]
+    },
+    {
+      "path": "samen/keimung-experiment/",
+      "title": "Experiment zur Keimung",
+      "competencies": [
+        "keimung-experiment"
+      ]
     }
   ]
 }
