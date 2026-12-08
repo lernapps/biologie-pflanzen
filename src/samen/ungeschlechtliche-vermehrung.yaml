@@ -5,25 +5,24 @@ competencies: [ungeschlechtliche-vermehrung]
 blocks:
   - type: section
     id: einstieg
-    title: Die süßeste Erdbeere
+    title: Eine Erdbeerpflanze genau ansehen
     blocks:
-      - type: single-choice
-        id: suesse-erdbeere
-        text: Ein Gärtner sät Samen einer besonders süßen Erdbeere aus. Die neuen Pflanzen tragen mal süße, mal säuerliche Früchte. Wie bekommt er sicher wieder Pflanzen mit süßen Früchten?
-        options:
-          - text: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
-            correct: true
-            info: Tochterpflanzen sind wie Kopien der Mutterpflanze.
-          - text: Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter.
-            correct: false
-            info: Aus Samen wachsen Pflanzen, die den Eltern nur ähneln.
-          - text: Er sät die Samen in besonders gute Erde.
-            correct: false
-            info: Gute Erde hilft allen Pflanzen, macht sie aber nicht zur süßen Sorte.
-          - text: Er stellt die Pflanzen in die Sonne, dann werden alle süß.
-            correct: false
-            info: Sonne macht aus einer säuerlichen Sorte keine süße.
-        explanation: Wer eine Pflanze genau so haben will, vermehrt sie ohne Samen.
+      - type: text
+        text: |
+          Eine Erdbeerpflanze bildet Blüten und Früchte. Sieh dir die Zeichnung an: Es gibt aber auch einen langen,
+          dünnen Trieb, der über den Boden läuft. Was wächst an ihm, und wo? Das ist neu, und du kannst gleich erklären, wozu es dient.
+      - type: labelled-figure
+        image: images/erdbeere-auslaeufer.svg
+        alt: "Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze."
+        caption: Eine Erdbeerpflanze mit Ausläufer.
+        legend: true
+        labels:
+          - { marker: "1", x: 14.8, y: 32.7, text: Mutterpflanze }
+          - { marker: "2", x: 37.1, y: 61.3, text: Ausläufer }
+          - { marker: "3", x: 59, y: 47.7, text: Tochterpflanze }
+          - { marker: "4", x: 58.5, y: 73.3, text: Wurzeln der Tochterpflanze }
+        source: eigene Zeichnung
+        licence: CC BY-SA 4.0, Oliver Jägle
   - type: section
     id: erklaerung
     title: Mit und ohne Samen
@@ -49,6 +48,11 @@ blocks:
             rows:
               - ["Nötig", "Blüte, Bestäubung, Befruchtung", "ein Stück der Pflanze"]
               - ["Neue Pflanze", "ähnlich, nicht gleich", "wie eine Kopie"]
+              - [
+                  "Grund",
+                  "Zwei Zellen verbinden sich und mischen ihre Eigenschaften",
+                  "Nur ein Stück wächst weiter, nichts mischt sich",
+                ]
               - ["Vorteil", "viele verschiedene Pflanzen", "gleiche Eigenschaften, geht schnell"]
           - type: definition
             term: Ungeschlechtliche Vermehrung
@@ -59,27 +63,27 @@ blocks:
         blocks:
           - type: text
             text: Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
-          - type: labelled-figure
-            image: images/erdbeere-auslaeufer.svg
-            alt: "Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze."
-            caption: Eine Erdbeerpflanze mit Ausläufer.
-            legend: true
-            labels:
-              - { marker: "1", x: 14.8, y: 32.7, text: Mutterpflanze }
-              - { marker: "2", x: 37.1, y: 61.3, text: Ausläufer }
-              - { marker: "3", x: 59, y: 47.7, text: Tochterpflanze }
-              - { marker: "4", x: 58.5, y: 73.3, text: Wurzeln der Tochterpflanze }
-            source: eigene Zeichnung
-            licence: CC BY-SA 4.0, Oliver Jägle
           - type: table
-            caption: Wege der ungeschlechtlichen Vermehrung
-            header: ["Weg", "So geht es", "Beispiel"]
+            caption: Wege ohne Samen, ihr Bau und warum er passt
+            header: ["Weg", "Bau, Aufgabe und Grund"]
             rowHeaders: true
             rows:
-              - ["Ausläufer", "Ein langer Trieb wächst über den Boden und bildet Tochterpflanzen", "Erdbeere"]
-              - ["Brutblatt", "Kleine Pflänzchen am Blatt fallen ab und wurzeln", "Kalanchoe (Brutblatt)"]
-              - ["Knolle", "Ein dicker Teil im Boden treibt neue Pflanzen aus", "Kartoffel"]
-              - ["Steckling", "Ein abgeschnittener Trieb bildet Wurzeln", "Geranie, Weide"]
+              - [
+                  "Ausläufer (Erdbeere)",
+                  "Lang, dünn, wächst über den Boden. Weil er am Boden entlangläuft, erreicht er neue Stellen. Dort bildet er Wurzeln, und eine Tochterpflanze wächst. Solange die Verbindung besteht, bekommt sie Wasser und Nahrung von der Mutter.",
+                ]
+              - [
+                  "Knolle (Kartoffel)",
+                  "Ein dicker Teil im Boden, voll mit Vorrat. Weil sie Vorrat enthält, kann aus einem ihrer Augen ein neuer Trieb wachsen, auch ohne Blätter.",
+                ]
+              - [
+                  "Brutblatt (Kalanchoe)",
+                  "Winzige Pflänzchen am Blattrand mit eigenen Blättchen. Weil sie schon fertig gebaut sind, wachsen sie an, wenn sie abfallen.",
+                ]
+              - [
+                  "Steckling (Geranie, Weide)",
+                  "Ein abgeschnittener Trieb. Weil Pflanzen aus einem Stück neue Wurzeln bilden können, wächst er zu einer neuen Pflanze.",
+                ]
           - type: figure
             image: images/brutblatt-kalanchoe.jpg
             alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
@@ -99,6 +103,23 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: single-choice
+        id: suesse-erdbeere
+        text: Ein Gärtner sät Samen einer besonders süßen Erdbeere aus. Die neuen Pflanzen tragen mal süße, mal säuerliche Früchte. Wie bekommt er sicher wieder Pflanzen mit süßen Früchten?
+        options:
+          - text: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
+            correct: true
+            info: Tochterpflanzen sind wie Kopien der Mutterpflanze.
+          - text: Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter.
+            correct: false
+            info: Aus Samen wachsen Pflanzen, die den Eltern nur ähneln.
+          - text: Er sät die Samen in besonders gute Erde.
+            correct: false
+            info: Gute Erde hilft allen Pflanzen, macht sie aber nicht zur süßen Sorte.
+          - text: Er stellt die Pflanzen in die Sonne, dann werden alle süß.
+            correct: false
+            info: Sonne macht aus einer säuerlichen Sorte keine süße.
+        explanation: Wer eine Pflanze genau so haben will, vermehrt sie ohne Samen.
       - type: multiple-choice
         id: ohne-samen
         text: Welche Beispiele sind ungeschlechtliche Vermehrung?
@@ -144,6 +165,20 @@ blocks:
             correct: false
             info: Wasser ändert die Blütenfarbe nicht. Die Farbe kommt von der Pflanze, von der der Trieb stammt.
         explanation: Wer eine Pflanze genau so haben will, vermehrt sie mit Stecklingen, Ausläufern oder Knollen.
+      - type: single-choice
+        id: kartoffel-keller
+        text: Eine Kartoffelknolle liegt monatelang im dunklen Keller und treibt trotzdem lange Triebe. Wie ist das möglich?
+        options:
+          - text: Die Knolle ist ein dicker Vorrat, von dem die Triebe leben.
+            correct: true
+            info: Die Knolle ist ein Speicher. Sie versorgt die neuen Triebe, auch ohne Licht.
+          - text: Die Triebe stellen im Keller selbst Traubenzucker her.
+            correct: false
+            info: Dafür brauchen Blätter Licht. Im Dunkeln geht das nicht.
+          - text: Die Triebe holen sich Nahrung aus der Kellerluft.
+            correct: false
+            info: Aus der Luft allein können sie keine Nahrung beziehen.
+        explanation: Vom Bau auf die Aufgabe geschlossen. Wer viel Vorrat speichert, kann neue Triebe lange versorgen.
       # ordering+ (Lebenskreis mit Abkürzung: Bilder und Ziehen, sobald der neue Block da ist)
       - type: ordering
         id: auslaeufer-schritte

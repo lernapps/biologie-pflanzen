@@ -58,6 +58,8 @@
 
 ## 3. Prinzipien des Fachs (aus #417)
 
+- **Struktur und Funktion zuerst (Mensch, Nachtrag 7).** Zu jedem Teil erklärt die Seite vollständig und kindgerecht,
+  wie es gebaut ist, wozu es dient und warum es so gebaut ist, bevor eine Frage dazu kommt.
 - **Erst beobachten, dann erklären.** Jedes Kapitel beginnt, wo es geht, mit etwas, das man sehen, messen oder
   ausprobieren kann (virtuelles Mikroskop, Nährstoffnachweis, Puls messen, Keimungsversuch).
 - **Experimente planen die Lernenden mit:** Vermutung, Variable, Kontrolle, Ergebnis. Diese vier Wörter in allen
@@ -291,4 +293,41 @@ Recherche mit.
     ist der Lauf auf echten Schul-Tablets.
 - **Reihenfolge-Übung** (`ordering+`): kommt nicht in diesem Release. Bleib beim heutigen `ordering` und deinen
   Markierungen `# ordering+`.
+
+
+**6 · 2026-12-08 · BodyParts3D für 3D-Anatomie (Mensch)**
+- Für 3D-Modelle des menschlichen Körpers ist **BodyParts3D** (DBCLS, CC BY-SA 2.1 JP) die erste Quelle, alternativ
+  **Z-Anatomy** (CC BY-SA 4.0, darauf aufgebaut). Jedes Teil hat einen anatomischen Namen; du nimmst nur die Teile,
+  die du brauchst, vereinfachst sie und gibst jedem Marker einen eindeutigen `node`. Bearbeitung unter CC BY-SA 4.0,
+  Nachweis in `src/models/<name>.yaml` mit Quelle, Urheber, ursprünglicher Lizenz und Bearbeitung.
+- Nur Skelett, Gelenke und einzelne Organe (z. B. Herz und Lunge in #411, Auge in #412). Keine Geschlechtsorgane,
+  kein ganzer Körper mit Weichteilen.
+- Grenzen wie in Nachtrag 5; unter 1,5 MB je Modell anstreben. Prüf jedes Modell in vier Drehungen: Jeder Marker sitzt
+  in mindestens einer Ansicht sichtbar am richtigen Teil, auch nach dem Drehen ist das Innere erkennbar.
+- #410 wird erst mit 3D veröffentlicht (Skelett, Schulter- und Ellbogengelenk).
+- Ergänzung (aus #407): **Poster und Modell zeigen dieselbe Ansicht.** Der Betrachter setzt jeden Marker im Modell auf
+  den Punkt des Teils, der den Poster-Koordinaten am nächsten liegt. Ein anderes Poster (z. B. ein Längsschnitt)
+  lässt Marker im Modell übereinanderrutschen. Darum: Poster = Rendering der ersten Modell-Ansicht; eine Zeichnung
+  (Schnitt, Schema) steht als eigene Abbildung daneben. Legendentexte kurz (nur der Name des Teils), die Erklärung
+  steht im Text. Bei 360 px prüfen, dass der Knopf „3D-Modell laden“ keine Marker verdeckt.
+
+**7 · 2026-12-08 · Struktur und Funktion (Mensch)**
+- „Im gesamten Fach Biologie ist es immer wichtig, dass der Zusammenhang zwischen Struktur und Funktion klar wird.
+  Das heißt auch, dass dieser logisch von Anfang bis zum jeweiligen Ende kindgerecht erklärt wird, bevor Fragen dazu
+  kommen.“ Das gilt für jede Seite jedes Explainers und geht allen anderen Regeln zu Aufbau und Übungen vor.
+- **Auf jeder Seite:** Zu jedem Teil, das die Seite zeigt oder benennt (Organ, Zellteil, Blütenteil, Knochen, Gelenk,
+  Organell …), steht im Text, wie es gebaut ist und wozu es dient, und **warum** es gerade so gebaut ist („weil …,
+  darum …“). Die Kette ist vollständig: vom Bau über den Grund bis zur Aufgabe, ohne Sprung. Ein Name ohne Funktion
+  oder eine Funktion ohne Bau reicht nicht.
+- **Reihenfolge:** Erst die ganze Erklärung, dann die Übungen. Keine Übung fragt einen Zusammenhang ab, den die Seite
+  vorher nicht vollständig erklärt hat. Auch der Einstieg verrät keinen Zusammenhang, den die Seite erst später
+  erklärt, und fragt ihn nicht ab.
+- **Kindgerecht:** in der Sprache der Stufe, mit einem Bild oder Vergleich aus dem Alltag, wo es hilft (z. B.
+  Darmzotten: viel Fläche wie ein Handtuch; Gelenkknorpel: glatt wie Eis), und mit dem Hinweis, wo der Vergleich
+  nicht passt.
+- **Übungen:** Mindestens eine Übung je Seite verlangt, von einem Bau auf eine Funktion zu schließen oder umgekehrt,
+  an einem Fall, der nicht auf der Seite steht.
+- **Prüfen:** Geh jede Seite deiner App durch und schreib für dich eine Tabelle Teil | Bau | Funktion | Grund | Stelle
+  im Text | Übung dazu. Jede leere Zelle ist ein Fund. Beide Prüfer bekommen diese Frage zusätzlich zu ihrem
+  Prüftext: „Ist für jedes Teil erklärt, wie Bau und Aufgabe zusammenhängen, vollständig und vor jeder Frage dazu?“
 

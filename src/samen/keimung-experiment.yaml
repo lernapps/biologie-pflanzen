@@ -5,7 +5,7 @@ competencies: [keimung-experiment]
 blocks:
   - type: section
     id: einstieg
-    title: Was braucht ein Samen zum Keimen?
+    title: Vom Samenkorn zur jungen Kresse
     blocks:
       - type: figure
         image: images/kresse-keimlinge.jpg
@@ -13,23 +13,10 @@ blocks:
         caption: Junge Kresse, ein paar Tage nach der Aussaat.
         source: https://commons.wikimedia.org/wiki/File:Close-up_of_garden_cress_(Lepidium_Sativum),_2025-01-19.jpeg
         licence: CC0 1.0, Nylki
-      - type: multiple-choice
-        id: vermutung-keimung
-        text: Ein trockenes Kressesamenkorn soll keimen. Was braucht es vermutlich dafür?
-        options:
-          - text: Wasser
-            correct: true
-            info: Ohne Wasser quillt das Samenkorn nicht auf. Erst dann beginnt es zu keimen.
-          - text: Wärme
-            correct: true
-            info: Im Kühlschrank passiert fast nichts. Das Korn braucht eine Temperatur, die nicht zu kalt ist.
-          - text: Erde
-            correct: false
-            info: Zum Keimen reicht feuchte Watte. Erde brauchen die Pflanzen später, wenn sie weiterwachsen.
-          - text: Dünger
-            correct: false
-            info: Das Samenkorn hat Reservestoffe für den Start. Dünger ist zum Keimen nicht nötig.
-        explanation: Wasser und Wärme gehören dazu, und das Samenkorn braucht auch Luft. Ob eine Samenart Licht braucht, ist von Art zu Art verschieden.
+      - type: text
+        text: |
+          Du hast eine junge Kresse vor dir. Sie ist aus einem winzigen, trockenen Samenkorn gewachsen. Was ist das
+          Besondere an einem Samenkorn: Wie sieht es aus, wie fühlt es sich an, und was steckt wohl darin?
   - type: section
     id: erklaerung
     title: Wie man einen Versuch plant
@@ -40,7 +27,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Auch der Samen deines Kresse-Töpfchens vom Anfang war einmal trocken und ruhte. Damit er keimt, braucht er Wasser, Wärme und Luft. Ob er Licht braucht, ist von Art zu Art verschieden. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
+              Auch der Samen deines Kresse-Töpfchens vom Anfang war einmal trocken und ruhte. Damit er keimt, braucht er Wasser, Wärme und Luft. Das Wasser lässt ihn aufquellen und weckt den Keimling. Wärme braucht er, weil in der Kälte alles Leben langsamer geht. Luft braucht er zum Atmen. Ob er Licht braucht, ist von Art zu Art verschieden. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
               **Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern, den ersten kleinen Blättern.
               Anfangs lebt der Keimling von den Reservestoffen im Samen, das sind Vorräte, die der Samen mitbringt.
           - type: definition
@@ -49,6 +36,29 @@ blocks:
           - type: definition
             term: Keimung
             explanation: Der Samen quillt auf, und der Keimling wächst aus der Samenschale heraus.
+          - type: table
+            caption: Der Samen, sein Bau und warum er so gebaut ist
+            header: ["Teil", "Bau, Aufgabe und Grund"]
+            rowHeaders: true
+            rows:
+              - [
+                  "Samenschale",
+                  "Hart und dicht. Weil sie den Samen umhüllt, schützt sie den Keimling vor Austrocknen und Verletzung, bis die Zeit zum Keimen da ist.",
+                ]
+              - [
+                  "Keimling und Vorrat",
+                  "Der Keimling ist klein, daneben liegt ein Vorrat. Weil er noch keine Blätter hat, die Nahrung herstellen, lebt er vom Vorrat, bis seine Blätter da sind.",
+                ]
+              - [
+                  "Keimwurzel",
+                  "Sie bricht zuerst durch die Schale. Weil sie nach unten wächst, verankert sie den Keimling und nimmt gleich Wasser auf.",
+                ]
+              - [
+                  "Keimspross mit Keimblättern",
+                  "Er wächst danach nach oben. Weil er zum Licht wächst, können die ersten Blätter bald Nahrung herstellen.",
+                ]
+          - type: text
+            text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Samen packt für die Reise Essen ein. Er passt nicht, weil der Keimling den Vorrat selbst nutzt."
       - type: section
         id: versuch
         title: Die vier Schritte eines Versuchs
@@ -89,6 +99,37 @@ blocks:
     id: uebung
     title: Übungen
     blocks:
+      - type: multiple-choice
+        id: vermutung-keimung
+        text: Ein trockenes Kressesamenkorn soll keimen. Was braucht es vermutlich dafür?
+        options:
+          - text: Wasser
+            correct: true
+            info: Ohne Wasser quillt das Samenkorn nicht auf. Erst dann beginnt es zu keimen.
+          - text: Wärme
+            correct: true
+            info: Im Kühlschrank passiert fast nichts. Das Korn braucht eine Temperatur, die nicht zu kalt ist.
+          - text: Erde
+            correct: false
+            info: Zum Keimen reicht feuchte Watte. Erde brauchen die Pflanzen später, wenn sie weiterwachsen.
+          - text: Dünger
+            correct: false
+            info: Das Samenkorn hat Reservestoffe für den Start. Dünger ist zum Keimen nicht nötig.
+        explanation: Wasser und Wärme gehören dazu, und das Samenkorn braucht auch Luft. Ob eine Samenart Licht braucht, ist von Art zu Art verschieden.
+      - type: single-choice
+        id: keimwurzel-zuerst
+        text: Bei einer keimenden Bohne bricht zuerst die Wurzel durch die Schale, lange bevor ein Blatt zu sehen ist. Warum ist diese Reihenfolge günstig?
+        options:
+          - text: Die Wurzel verankert den Keimling und nimmt Wasser auf, das er zum Wachsen braucht.
+            correct: true
+            info: Ohne Wasser und festen Halt kann der Keimspross nicht wachsen.
+          - text: Die Wurzel stellt als Erstes Traubenzucker für den Keimling her.
+            correct: false
+            info: Zucker stellen Blätter mit Licht her. Anfangs lebt der Keimling vom Vorrat.
+          - text: Die Blätter brauchen noch keine Erde, deshalb kommen sie später.
+            correct: false
+            info: Blätter brauchen kein Wasser aus der Erde, sondern Wasser, das die Wurzel aufnimmt.
+        explanation: Zuerst Halt und Wasser, dann der Spross ins Licht. Der Bau der Keimung folgt der Aufgabe.
       - type: vue-component
         id: versuch-planen
         component: Keimungsplaner

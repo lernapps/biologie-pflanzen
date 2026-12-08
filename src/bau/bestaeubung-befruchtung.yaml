@@ -5,7 +5,7 @@ competencies: [bluete-und-bestaeubung]
 blocks:
   - type: section
     id: einstieg
-    title: Was holt die Biene?
+    title: Eine Biene in der Blüte
     blocks:
       - type: figure
         image: images/biene-quittenbluete.jpg
@@ -13,23 +13,11 @@ blocks:
         caption: Eine Biene in einer Blüte, daneben noch Knospen.
         source: https://commons.wikimedia.org/wiki/File:Honey_bee_(%C3%81pis_mell%C3%ADfera)_on_quince_(Cyd%C5%8Dnia)_flower.jpg
         licence: CC BY-SA 3.0, Ввласенко
-      - type: single-choice
-        id: netz-ueber-zweig
-        text: Eine Gärtnerin stülpt ein feines Netz über einen blühenden Apfelzweig. Es kommen keine Insekten heran. Andere Zweige bleiben frei. Was erwartest du im Herbst am Zweig unter dem Netz?
-        options:
-          - text: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
-            correct: true
-            info: Unter dem Netz fehlt die Hilfe der Insekten.
-          - text: Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden.
-            correct: false
-            info: Ohne Besucher kommt der Pollen meist nicht an die Narbe.
-          - text: Mehr Äpfel, weil das Netz die Blüten vor Regen schützt.
-            correct: false
-            info: Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
-          - text: Äpfel ohne Samen (Kerne), weil der Pollen fehlt.
-            correct: false
-            info: Ohne Befruchtung wächst meist keine Frucht heran.
-        explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
+      - type: text
+        text: |
+          Die Biene sitzt mitten in der Blüte. Sieh genau hin: Wo berührt sie die Blüte, und was ist an ihrem Körper
+          hängen geblieben? Auf der letzten Seite hast du die Teile der Blüte kennengelernt. Hier siehst du, wie sie
+          zusammenarbeiten.
   - type: section
     id: erklaerung
     title: Vom Pollen zum Samen
@@ -53,6 +41,27 @@ blocks:
               - ["Pollen", "klebrig, wenig", "trocken, viel"]
               - ["Narbe", "klein, klebrig", "groß, federig"]
               - ["Beispiele", "Kirsche, Raps", "Hasel, Gräser"]
+          - type: table
+            caption: Warum die Blüten so gebaut sind
+            header: ["Bau", "Aufgabe und Grund"]
+            rowHeaders: true
+            rows:
+              - [
+                  "Groß, bunt, duftend, mit Nektar",
+                  "Weil Insekten bunte, duftende Blüten suchen und dort Nektar finden, kommen sie. Dabei bleibt Pollen an ihnen hängen. Darum sind Insektenblüten auffällig.",
+                ]
+              - [
+                  "Klebriger Pollen, wenig davon",
+                  "Weil der Pollen am Körper des Insekts hängen bleiben soll. Ein Insekt fliegt gezielt zur nächsten Blüte, darum reicht wenig.",
+                ]
+              - [
+                  "Klein, grün, ohne Duft",
+                  "Weil bei der Windblüte kein Insekt angelockt werden muss. Der Wind tut die Arbeit.",
+                ]
+              - [
+                  "Trockener, leichter Pollen in Mengen, große federige Narbe",
+                  "Weil der Wind den Pollen nur trägt, wenn er leicht ist. Viele Körner gehen verloren, darum braucht die Pflanze sehr viele. Die große federige Narbe fängt Pollen aus der Luft wie ein Netz.",
+                ]
           - type: figure
             image: images/haselkaetzchen.jpg
             alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
@@ -65,7 +74,8 @@ blocks:
         blocks:
           - type: text
             text: |
-              Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
+              Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
+              männliche Zelle einen Weg, wie einen Tunnel. Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
               den Griffel bis zur Samenanlage. Im Pollenkorn steckt die männliche Zelle. Sie wandert im Schlauch nach unten. Sie trifft die Eizelle und
               verschmilzt mit ihr.
           - type: labelled-figure
@@ -151,6 +161,23 @@ blocks:
             correct: false
             info: Beim Gras sorgt der Wind für die Bestäubung.
         explanation: Wer den Wind nutzt, braucht keine bunte Blüte.
+      - type: single-choice
+        id: netz-ueber-zweig
+        text: Eine Gärtnerin stülpt ein feines Netz über einen blühenden Apfelzweig. Es kommen keine Insekten heran. Andere Zweige bleiben frei. Was erwartest du im Herbst am Zweig unter dem Netz?
+        options:
+          - text: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
+            correct: true
+            info: Unter dem Netz fehlt die Hilfe der Insekten.
+          - text: Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden.
+            correct: false
+            info: Ohne Besucher kommt der Pollen meist nicht an die Narbe.
+          - text: Mehr Äpfel, weil das Netz die Blüten vor Regen schützt.
+            correct: false
+            info: Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
+          - text: Äpfel ohne Samen (Kerne), weil der Pollen fehlt.
+            correct: false
+            info: Ohne Befruchtung wächst meist keine Frucht heran.
+        explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
   - type: section
     id: rueckblick
     title: Das hast du geschafft

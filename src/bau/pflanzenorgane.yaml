@@ -5,33 +5,12 @@ competencies: [pflanzenorgane]
 blocks:
   - type: section
     id: einstieg
-    title: Zwei Kressepflanzen, eine welkt
-    blocks:
-      - type: single-choice
-        id: zwei-kressepflanzen
-        text: "Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz (darin sind Mineralstoffe gelöst). Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?"
-        options:
-          - text: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
-            correct: true
-            info: Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.
-          - text: Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser.
-            correct: false
-            info: Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
-          - text: Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen.
-            correct: false
-            info: Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
-          - text: Keine, denn die Blätter holen sich ihr Wasser aus der Luft.
-            correct: false
-            info: Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
-        explanation: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze, auch wenn der Rest gesund ist.
-  - type: section
-    id: erklaerung
-    title: Die Organe einer Blütenpflanze
+    title: Eine Pflanze genau ansehen
     blocks:
       - type: text
         text: |
-          Eine **Samenpflanze** wie die Kresse hat vier Organe: die **Wurzel**, die **Sprossachse** (der Stängel),
-          die **Blätter** und die **Blüte**. Ein **Organ** ist ein Teil des Körpers mit einer bestimmten Aufgabe.
+          Du kennst eine Kressepflanze vom Fensterbrett. Sieh sie dir genau an: Was ist über der Erde, was darunter?
+          Und wie sieht jeder Teil aus: dünn oder dick, flach oder rund, verzweigt oder glatt?
       - type: labelled-figure
         image: images/pflanze-organe.svg
         alt: "Eine ganze Blütenpflanze, im Boden aufgeschnitten gezeigt. Über der Erde trägt die grüne Sprossachse (3) oben eine rosa Blüte (1) und an den Seiten vier grüne Blätter (2). Unter der Erdlinie wächst die dicke Hauptwurzel (4) nach unten, von ihr zweigen dünnere Seitenwurzeln (5) ab."
@@ -45,25 +24,44 @@ blocks:
           - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
         source: eigene Zeichnung
         licence: CC BY-SA 4.0, Oliver Jägle
+  - type: section
+    id: erklaerung
+    title: Wie jedes Organ gebaut ist und wozu es dient
+    blocks:
+      - type: text
+        text: |
+          Eine **Samenpflanze** wie die Kresse hat vier Organe. Ein **Organ** ist ein Teil des Körpers mit einer
+          bestimmten Aufgabe. Zu jedem Organ gehört ein Bau, der zu seiner Aufgabe passt: Der Bau ist der Grund, warum es
+          die Aufgabe so gut erfüllt.
       - type: table
-        caption: Die Organe und ihre Aufgaben
-        header: ["Organ", "Aufgabe"]
+        caption: Organe, ihr Bau und warum er passt
+        header: ["Organ", "Bau, Aufgabe und Grund"]
         rowHeaders: true
         rows:
-          - ["Wurzel", "hält die Pflanze fest, nimmt mit vielen feinen Wurzeln Wasser und Mineralstoffe auf"]
-          - ["Sprossachse", "trägt Blätter und Blüten und leitet Wasser nach oben"]
-          - ["Blatt", "stellt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze"]
-          - ["Blüte", "dient der Fortpflanzung"]
+          - [
+              "Wurzel",
+              "Sie verzweigt sich im Boden und hat viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.",
+            ]
+          - [
+              "Sprossachse",
+              "Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben und Zucker nach unten. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.",
+            ]
+          - [
+              "Blatt",
+              "Es ist flach, dünn und grün. Weil es flach ist, fängt es viel Licht auf, wie ein Sonnensegel. Weil es dünn ist, kommt Licht überall hin. Es ist grün durch das Blattgrün: Damit stellt das Blatt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze.",
+            ]
+          - [
+              "Blüte",
+              "Sie hat bunte Blätter und in der Mitte Teile für die Fortpflanzung. Weil sie bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.",
+            ]
+      - type: text
+        text: "Der Vergleich mit dem Handtuch und dem Sonnensegel passt nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Segel tut das nicht."
       - type: definition
         term: Mineralstoffe
         explanation: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.
-      - type: note
-        title: Woher bekommt die Pflanze ihre Nahrung?
-        blocks:
-          - type: text
-            text: |
-              Aus dem Boden kommen Wasser und Mineralstoffe. Den Traubenzucker, den die Pflanze als Nahrung braucht,
-              stellt sie im Blatt selbst her.
+      - type: definition
+        term: Traubenzucker
+        explanation: Der Zucker, den die Blätter herstellen. Er ist die Nahrung der Pflanze.
   - type: section
     id: uebung
     title: Übungen
@@ -86,6 +84,37 @@ blocks:
             licence: CC BY-SA 4.0, Oliver Jägle
         pairsFrom: material
         explanation: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
+      - type: single-choice
+        id: zwei-kressepflanzen
+        text: "Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?"
+        options:
+          - text: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
+            correct: true
+            info: Die Wurzel nimmt das Wasser auf. In trockener Erde gibt es keins.
+          - text: Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser.
+            correct: false
+            info: Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
+          - text: Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen.
+            correct: false
+            info: Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
+          - text: Keine, denn die Blätter holen sich ihr Wasser aus der Luft.
+            correct: false
+            info: Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
+        explanation: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze.
+      - type: single-choice
+        id: wueste-wurzel
+        text: Eine Pflanze in einer trockenen Gegend hat Wurzeln, die zehn Meter tief in den Boden reichen. Wozu ist dieser Bau gut?
+        options:
+          - text: Die tiefen Wurzeln erreichen Wasser, das tief im Boden liegt.
+            correct: true
+            info: Wurzeln nehmen Wasser auf. Je weiter sie reichen, desto mehr Wasser finden sie.
+          - text: Die Wurzeln tragen die Blätter hoch in die Luft.
+            correct: false
+            info: Das macht die Sprossachse, nicht die Wurzel.
+          - text: Die Wurzeln stellen im Dunkeln Traubenzucker her.
+            correct: false
+            info: Traubenzucker entsteht im Blatt, mit Licht.
+        explanation: Bau und Aufgabe gehören zusammen. Wer Wasser aufnehmen muss, hat Wurzeln, die dorthin reichen, wo es Wasser gibt.
       - type: matching
         id: organe-aufgaben
         text: Welches Organ ist betroffen? Verbinde jede Beobachtung mit dem Organ.
@@ -101,7 +130,7 @@ blocks:
         explanation: Aus der Aufgabe eines Organs folgt, was ausfällt, wenn es fehlt oder kaputt ist.
       - type: single-choice
         id: gaertner-feinwurzeln
-        text: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln nicht abzureißen. Warum?
+        text: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln mit den Wurzelhaaren nicht abzureißen. Warum?
         options:
           - text: Die feinen Wurzeln nehmen das Wasser auf, ohne sie kann die Pflanze nicht genug trinken.
             correct: true
