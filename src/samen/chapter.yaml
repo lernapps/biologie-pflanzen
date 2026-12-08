@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vom Samen zur neuen Pflanze
 summary: Du erfährst, wie Früchte und Samen reisen, wie Pflanzen sich ohne Samen vermehren und was ein Samen zum Keimen braucht.
-pages: [fruechte-und-samen, ungeschlechtliche-vermehrung]
+pages: [fruechte-und-samen, ungeschlechtliche-vermehrung, keimung-experiment]

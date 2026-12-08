@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 2, usable-at-360px: 2 }
+failedChecks: { checks-pass: 3, usable-at-360px: 2 }
 ---
 
 # Plan: biologie-pflanzen, first version
@@ -248,7 +248,7 @@ page, which a link. -->
       Creator: Orchestrator: Ja, die anderen Seiten (Verbreitung, Ungeschlechtliche Vermehrung, Keimung samt Windkanal und Keimungsplaner) folgen dem Muster. Vergleichstabelle angenommen (table, header, rowHeaders, Zeilen = Merkmale, höchstens 3 Spalten, kurze Zellen, kein Symbol ohne Wort). ordering bleibt vorerst Auswahl Platz n; Pollenweg, Lebenskreis, Keimstadien im YAML mit Kommentar # ordering+ markieren. Blüte in 3D kommt mit dem Viewer. Pflanzenorgane selbst bei 360 und 1280 px ansehen, bevor weitergebaut wird.
 - [x] Seite Blüte und Bestäubung: Zeichnung Blütenlängsschnitt und Pollenschlauch, Fotos Biene, Haselkätzchen, Pollen; Legebild (matching), Pollenweg (ordering, ordering+), Vergleichstabelle Wind und Insekt, Übung Bestäubung ≠ Befruchtung. Eventuell zwei Seiten.
 - [x] Seite Verbreitung von Früchten und Samen: Fotos Ahorn, Pusteblume, Klette, Kokosnuss, Springkraut; Komponente Windkanal mit fruechte.yaml; Zuordnung und Begründung; Lebenskreis Stufe 4-5.
-- [ ] Seite Ungeschlechtliche Vermehrung: Fotos Erdbeer-Ausläufer, Brutblatt, Kartoffelknolle; Zeichnung Ableger; Vergleichstabelle; Übungen; Lebenskreis mit Abkürzung.
+- [x] Seite Ungeschlechtliche Vermehrung: Fotos Erdbeer-Ausläufer, Brutblatt, Kartoffelknolle; Zeichnung Ableger; Vergleichstabelle; Übungen; Lebenskreis mit Abkürzung.
 - [ ] Seite Experiment zur Keimung: Komponente Keimungsplaner (Vermutung, Variable, Kontrolle, Ergebnis), keimung.yaml mit Tagesdaten, Auswertung, Anleitung für Klasse oder zu Hause, Lebenskreis Stufe 6-7 und Rückblick.
 - [ ] Kapitel-Einstieg, Selbsteinschätzung je Kapitel, Glossar (Fachwörter pro Seite erklärt), Seite Medienübersicht, Lizenzdateien (LICENSE MIT, LICENSE-CONTENT.md CC BY-SA 4.0, README-Satz, Urheber Oliver Jägle statt Claude).
 - [ ] Fremde Bilder und 3D: Blüte als GLB in assets/3d/ plus vorgerenderte Ansichten (Fable-Agent); Meldung an den Orchestrator: Blüte-Seite profitiert vom 3D-Betrachter.
