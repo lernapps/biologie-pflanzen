@@ -75,21 +75,21 @@ Die Teile der Blüte, ihr Bau und warum er passt:
 
 Der Vergleich mit der Verpackung, dem Werbeschild und dem Klebestreifen passt nur zur Aufgabe: Die Teile sind lebendig und wachsen, Verpackung und Schild nicht.
 
+- **Staubfaden**: Der dünne Stiel im Staubblatt. Er trägt den Staubbeutel.
+
+- **Staubbeutel**: Das Säckchen oben am Staubfaden. Es bildet den Pollen und öffnet sich, wenn er reif ist.
+
 - **Staubblatt**: Der männliche Teil der Blüte. Es besteht aus dem Staubfaden und dem Staubbeutel an seiner Spitze. Der Staubbeutel bildet den Pollen.
+
+Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Dieselbe Blüte als Zeichnung, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
 
 - **Fruchtblatt**: Der weibliche Teil der Blüte. Es besteht aus Narbe, Griffel und Fruchtknoten.
 
 - **Samenanlage**: Ein kleiner Körper im Fruchtknoten. In ihm liegt die Eizelle, die weibliche Zelle. Aus der Samenanlage wird später der Samen.
 
-Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die grünen Kelchblätter (1), darüber die großen rosa Kronblätter (2). Dazwischen stehen Staubblätter mit orangefarbenem Staubbeutel voller Pollen (3) auf einem dünnen gelben Staubfaden (4). In der Mitte steht das Fruchtblatt: oben die Narbe (5), darunter der dünne Griffel (6) und unten der bauchige Fruchtknoten (7). Darin liegen aufgeschnitten zwei braune Samenanlagen (8). Bildunterschrift: Dieselbe Blüte als Zeichnung, der Länge nach durchgeschnitten. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
-
-- **Pollen**: Der gelbe Blütenstaub. Er entsteht im Staubbeutel.
+- **Griffel**: Der lange, dünne Stiel zwischen Narbe und Fruchtknoten.
 
 - **Narbe**: Die Spitze des Fruchtblatts. Sie fängt den Pollen auf. Bei Insektenblüten ist sie klebrig, bei Windblüten groß und federig.
-
-- **Bestäubung**: Der Pollen kommt auf die Narbe einer Blüte. Ein Tier oder der Wind trägt ihn dorthin.
-
-- **Eizelle**: Die weibliche Zelle in der Samenanlage.
 
 ### Übungen
 

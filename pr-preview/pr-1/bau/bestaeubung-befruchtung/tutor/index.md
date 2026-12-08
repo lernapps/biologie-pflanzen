@@ -45,6 +45,10 @@ Den Weg des Pollens verfolgen und Bestäubung von Befruchtung unterscheiden.
 
 Bild: Eine behaarte Biene sitzt in einer geöffneten, weiß-rosa Blüte zwischen gelben Staubblättern. Daneben stehen Knospen. Bildunterschrift: Eine Biene in einer Blüte, daneben noch Knospen.
 
+- **Pollen**: Der gelbe Blütenstaub. Er entsteht im Staubbeutel und enthält die männlichen Zellen.
+
+- **Bestäubung**: Der Pollen kommt auf die Narbe einer Blüte. Ein Tier oder der Wind trägt ihn dorthin.
+
 Die Biene sitzt mitten in der Blüte. Sieh genau hin: Wo berührt sie die Blüte, und was ist an ihrem Körper
 hängen geblieben? Auf der letzten Seite hast du die Teile der Blüte kennengelernt. Hier siehst du, wie sie
 zusammenarbeiten.
@@ -79,6 +83,8 @@ Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzche
 
 - **Kätzchen**: Hängende Gebilde mit vielen kleinen Blüten, zum Beispiel bei der Hasel.
 
+- **Nektar**: Ein süßer Saft in der Blüte. Insekten trinken ihn.
+
 #### Von der Bestäubung zur Befruchtung
 
 Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
@@ -93,6 +99,8 @@ Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenko
 - **Windblüte**: Eine Blüte, die der Wind bestäubt. Sie ist klein und hat viel leichten Pollen.
 
 - **Befruchtung**: Die männliche Zelle aus dem Pollen und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
+
+- **Eizelle**: Die weibliche Zelle in der Samenanlage.
 
 ### Übungen
 

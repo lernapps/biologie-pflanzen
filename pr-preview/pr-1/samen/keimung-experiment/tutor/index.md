@@ -67,6 +67,8 @@ Der Samen, sein Bau und warum er so gebaut ist:
 - Keimwurzel | Sie bricht zuerst durch die Schale. Weil sie nach unten wächst, verankert sie den Keimling und nimmt gleich Wasser auf.
 - Keimspross mit Keimblättern | Er wächst danach nach oben. Weil er zum Licht wächst, können die ersten Blätter bald Nahrung herstellen.
 
+Bild: Ein aufgeklappter Bohnensamen im Schnitt. Außen liegt die dunkelorange Samenschale (1). Den größten Teil füllen zwei dicke hellorange Keimblätter (2). Zwischen ihnen liegt der kleine Keimling: ein grüner Keimspross (3) und eine blaue Keimwurzel (4). Bildunterschrift: Ein Bohnensamen, aufgeklappt (Ausschnitt, ohne Beschriftung). Der Keimling sitzt zwischen den dicken Keimblättern. Beschriftungen: 1 Samenschale, 2 Keimblatt, 3 Keimspross, 4 Keimwurzel
+
 Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt.
 
 - **Keimwurzel**: Die erste Wurzel des Keimlings. Sie bricht zuerst durch die Samenschale.
