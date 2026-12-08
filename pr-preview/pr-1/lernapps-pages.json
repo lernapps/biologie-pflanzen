@@ -23,6 +23,13 @@
       "competencies": [
         "fruechte-und-samen"
       ]
+    },
+    {
+      "path": "samen/ungeschlechtliche-vermehrung/",
+      "title": "Ungeschlechtliche Vermehrung",
+      "competencies": [
+        "ungeschlechtliche-vermehrung"
+      ]
     }
   ]
 }
