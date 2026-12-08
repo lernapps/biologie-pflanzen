@@ -56,10 +56,10 @@ Die Organe und ihre Aufgaben:
 - Organ | Aufgabe
 - Wurzel | hält die Pflanze im Boden fest und nimmt Wasser mit Mineralstoffen auf
 - Sprossachse | trägt Blätter und Blüten und leitet Wasser nach oben
-- Blatt | stellt mit Licht Traubenzucker her
+- Blatt | stellt mit Licht aus Wasser und Luft Traubenzucker her
 - Blüte | dient der Fortpflanzung
 
-- **Mineralstoffe**: Stoffe im Boden, die die Pflanze in kleinen Mengen zum Wachsen braucht. Sie sind gelöst im Wasser.
+- **Mineralstoffe**: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.
 
 **Merke: Woher bekommt die Pflanze ihre Nahrung?**
 
@@ -74,7 +74,7 @@ stellt sie im Blatt selbst her.
 
 - Aufgabe `gaertner-feinwurzeln` (unten)
 
-- Aufgabe `nahrung-aus-dem-boden` (unten)
+- Aufgabe `zucker-woher` (unten)
 
 ### Das hast du geschafft
 
@@ -88,9 +88,9 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen. – Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.
-  - ✗ Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser. – Die Blätter nehmen kein Wasser aus dem Becher auf. Die Wurzeln nehmen es auf und leiten es nach oben.
-  - ✗ Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen. – Die Blätter holen nichts aus der Erde. Sie hängen über dem Boden, das Wasser kommt über Wurzel und Stängel zu ihnen.
-  - ✗ Keine, denn die Blätter holen sich ihr Wasser aus der Luft. – Die Blätter geben eher Wasser an die Luft ab. Das Wasser, das ihnen fehlt, muss durch die Wurzel kommen.
+  - ✗ Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser. – Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
+  - ✗ Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen. – Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
+  - ✗ Keine, denn die Blätter holen sich ihr Wasser aus der Luft. – Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
 - Lösung: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
 - Erklärung: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze, auch wenn der Rest gesund ist.
 - Link: [../?via=tutor#zwei-kressepflanzen](../?via=tutor#zwei-kressepflanzen)
@@ -105,10 +105,10 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 
 ### Aufgabe organe-aufgaben
 
-- Aufgabe: Was macht dieses Organ? Verbinde jedes Organ mit seiner Aufgabe.
+- Aufgabe: Welches Organ ist betroffen? Verbinde jede Beobachtung mit dem Organ.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wurzel – nimmt Wasser auf und hält die Pflanze fest; Sprossachse – trägt Blätter und Blüten; Blatt – stellt Traubenzucker her; Blüte – dient der Fortpflanzung
-- Erklärung: Der Bau passt zur Aufgabe. Die Wurzel verzweigt sich im Boden, das Blatt ist flach und fängt viel Licht.
+- Lösung: Nach einer Frostnacht sind alle Blätter schwarz. Die Pflanze kann kaum noch Traubenzucker herstellen. – Blatt; Die Pflanze lässt sich leicht aus dem Boden ziehen und welkt. – Wurzel; Ein Hase frisst die Spitzen mit den Blüten. Es entstehen keine Samen. – Blüte; Der Stängel ist geknickt. Wurzel und Blätter sind gesund, aber oben kommt kein Wasser an. – Sprossachse
+- Erklärung: Aus der Aufgabe eines Organs folgt, was ausfällt, wenn es fehlt oder kaputt ist.
 - Link: [../?via=tutor#organe-aufgaben](../?via=tutor#organe-aufgaben)
 
 ### Aufgabe gaertner-feinwurzeln
@@ -124,10 +124,15 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 - Erklärung: Die Wurzel nimmt Wasser und Mineralstoffe auf, vor allem mit ihren feinen Verzweigungen. Gehen sie kaputt, kann die Pflanze welken.
 - Link: [../?via=tutor#gaertner-feinwurzeln](../?via=tutor#gaertner-feinwurzeln)
 
-### Aufgabe nahrung-aus-dem-boden
+### Aufgabe zucker-woher
 
-- Aufgabe: Eine Pflanze holt ihre ganze Nahrung aus dem Boden.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Aus dem Boden kommen Wasser und Mineralstoffe. Den Traubenzucker stellt die Pflanze im Blatt mit Licht selbst her.
-- Link: [../?via=tutor#nahrung-aus-dem-boden](../?via=tutor#nahrung-aus-dem-boden)
+- Aufgabe: Eine Kresse wächst in einem Glas nur mit Wasser und Nährsalz, ganz ohne Erde, im Licht. Sie wird größer. Woher bekommt sie den Traubenzucker, den sie als Nahrung braucht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ihre Blätter stellen ihn mit Licht selbst her. – Der Traubenzucker entsteht im Blatt. Das Nährsalz liefert Mineralstoffe, aber keinen Zucker.
+  - ✗ Er steckt im Nährsalz, die Wurzeln nehmen ihn auf. – Nährsalz enthält Mineralstoffe, aber keinen Zucker.
+  - ✗ Die Wurzeln holen ihn aus dem Wasser. – Die Wurzeln nehmen Wasser und Mineralstoffe auf, keinen Zucker.
+  - ✗ Sie braucht keinen, weil Pflanzen nichts essen. – Auch Pflanzen brauchen Nahrung. Sie stellen sie selbst her.
+- Lösung: Ihre Blätter stellen ihn mit Licht selbst her.
+- Erklärung: Pflanzen holen ihre Nahrung nicht aus der Erde. Mit Licht stellen sie den Traubenzucker im Blatt selbst her.
+- Link: [../?via=tutor#zucker-woher](../?via=tutor#zucker-woher)

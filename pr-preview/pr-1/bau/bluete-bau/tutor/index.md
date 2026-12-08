@@ -51,7 +51,7 @@ Die Teile einer Blüte benennen und ihre Aufgaben erklären.
 
 Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Wir schneiden eine
 Blüte der Länge nach durch, wie eine Frucht, die man halbiert. In der Mitte sitzt das **Fruchtblatt**.
-Darin liegen die Eizellen, darum heißt es der weibliche Teil. Darum stehen die **Staubblätter**. Sie bilden
+Darin liegen die Samenanlagen mit den Eizellen, darum heißt es der weibliche Teil. Darum stehen die **Staubblätter**. Sie bilden
 den Pollen, das ist der männliche Teil. Die bunten **Kronblätter** locken Insekten an. Die grünen
 **Kelchblätter** schützen die junge Blüte, solange sie noch eine Knospe ist.
 
@@ -68,6 +68,8 @@ Bild: Längsschnitt durch eine Blüte von der Seite. Außen unten sitzen die gr�
 - Aufgabe `blueten-teile-benennen` (unten)
 
 - Aufgabe `blueten-teile-aufgaben` (unten)
+
+- Aufgabe `kaefer-kronblaetter` (unten)
 
 - Aufgabe `pinsel-bestaeubung` (unten)
 
@@ -105,6 +107,18 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Lösung: Kronblatt – lockt Insekten an; Staubbeutel – bildet den Pollen; Narbe – fängt den Pollen auf; Fruchtknoten – umschließt die Samenanlagen; Kelchblatt – schützt die junge Blüte
 - Erklärung: Jeder Teil hat eine Aufgabe für die Fortpflanzung.
 - Link: [../?via=tutor#blueten-teile-aufgaben](../?via=tutor#blueten-teile-aufgaben)
+
+### Aufgabe kaefer-kronblaetter
+
+- Aufgabe: Ein Käfer frisst bei einer Kirschblüte alle Kronblätter ab. Staubblätter und Fruchtblatt bleiben heil. Kann sich aus dieser Blüte trotzdem eine Frucht entwickeln?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ja, Pollen und Eizellen sind noch da. Es wird aber seltener bestäubt, weil Insekten kaum angelockt werden. – Die Kronblätter locken Insekten an, sie gehören nicht zu den Teilen, die den Samen bilden.
+  - ✗ Nein, ohne Kronblätter kann sich aus dem Fruchtknoten nie eine Frucht bilden. – Der Fruchtknoten wächst nach der Befruchtung zur Frucht, auch ohne Kronblätter.
+  - ✗ Ja, und ganz sicher, denn die Kronblätter sind für die Bestäubung überhaupt nicht wichtig. – Sie sind wichtig, weil sie Insekten anlocken. Ohne sie wird die Blüte seltener bestäubt.
+- Lösung: Ja, Pollen und Eizellen sind noch da. Es wird aber seltener bestäubt, weil Insekten kaum angelockt werden.
+- Erklärung: Für Samen und Frucht zählen Staubblätter und Fruchtblatt. Die Kronblätter sorgen dafür, dass Besucher kommen.
+- Link: [../?via=tutor#kaefer-kronblaetter](../?via=tutor#kaefer-kronblaetter)
 
 ### Aufgabe pinsel-bestaeubung
 

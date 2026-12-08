@@ -43,7 +43,7 @@ Verstehen, wie Früchte und Samen durch Wind, Wasser und Tiere verbreitet werden
 
 ### Was passiert mit der Pusteblume?
 
-Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund. Bildunterschrift: Eine Pusteblume. Jedes weiße Schirmchen ist eine kleine Frucht.
+Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund. Bildunterschrift: Eine Pusteblume. Jedes weiße Schirmchen trägt eine kleine Frucht.
 
 - Aufgabe `warum-weit-weg` (unten)
 
@@ -52,8 +52,8 @@ Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, wei
 #### Frucht und Samen
 
 Nach der Befruchtung wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
-Samenanlage geworden ist. Eine Frucht ist nicht nur Obst: Auch die Flügel des Ahorns, die Schirmchen
-des Löwenzahns und die Haselnuss sind Früchte.
+Samenanlage geworden ist. Eine Frucht ist nicht nur Obst: Auch kleine, trockene Früchte mit Flügel oder
+Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebenfalls eine Frucht.
 
 - **Frucht**: Sie entsteht aus dem Fruchtknoten der Blüte und umgibt die Samen.
 
@@ -65,10 +65,10 @@ Fällt ein Samen direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum
 Früchte so gebaut, dass sie weit reisen: mit dem Wind, mit Wasser oder mit Tieren.
 
 Drei Wege der Verbreitung:
-- Weg | Bau der Frucht | Beispiele
+- Weg | Bau von Frucht oder Samen | Beispiele
 - Wind | leicht, mit Flügel oder Schirm | Ahorn, Löwenzahn
 - Wasser | schwimmt, Luft in der Hülle | Kokosnuss, Seerose
-- Tiere | Haken oder saftig | Klette, Kirsche
+- Tiere | Haken am Fruchtstand oder saftig | Klette, Kirsche
 
 - **Verbreitung**: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
 
@@ -76,14 +76,15 @@ Bild: Ein Zweig mit vielen hellgrünen Früchten des Ahorns. Jede Frucht hat ein
 
 Interaktiv: Der Windkanal vergleicht vier Früchte im Modell. Flugweite bei mäßigem Wind: Löwenzahn 50 m, Ahorn 30 m, Haselnuss 2 m, Kirsche 1 m. Leichte Früchte mit Flügel oder Schirm fliegen weit, schwere Früchte fallen fast senkrecht herunter.
 
-Tiere tragen Früchte auf zwei Arten. Klettfrüchte haben Haken und bleiben im Fell hängen. Saftige
-Früchte werden gefressen, und die Samen kommen mit dem Kot weit entfernt wieder heraus.
+Tiere tragen Früchte auf zwei Arten. Der Kopf der Klette hat Haken und bleibt im Fell hängen, die kleinen
+Früchte stecken darin. Saftige Früchte werden gefressen, und die Samen kommen mit dem Kot weit entfernt
+wieder heraus. Manche Pflanzen, zum Beispiel das Springkraut, schleudern ihre Samen auch selbst weg.
 
-Bild: Mehrere kugelige Blütenköpfe der Klette. Sie sind von vielen steifen, grünen Spitzen mit Haken umgeben. Einige tragen oben violette Blüten. Bildunterschrift: Köpfe der Klette. Die Spitzen haben kleine Haken.
+Bild: Mehrere kugelige Köpfe der Klette. Sie sind von vielen steifen, grünen Spitzen mit Haken umgeben. Einige tragen oben violette Blüten. Bildunterschrift: Köpfe der Klette. Die Spitzen haben kleine Haken. Die Früchte entstehen im Inneren.
 
 ### Übungen
 
-- Aufgabe `windkanal-weitester` (unten)
+- Aufgabe `ohne-haare` (unten)
 
 - Aufgabe `frucht-und-weg` (unten)
 
@@ -104,45 +105,44 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Aufgabe: Ein Löwenzahn bildet sehr viele Früchte. Fast alle würden direkt unter der Mutterpflanze auf den Boden fallen, wenn der Wind sie nicht trüge. Warum wäre das für die jungen Pflanzen schlecht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle. – Viele junge Pflanzen auf einem Fleck wachsen schlecht.
+  - ✓ Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle. – Zu viele Pflanzen auf einem Fleck wachsen schlecht.
   - ✗ Aus Früchten, die unter der Mutter liegen, wächst nie etwas. – Doch, einige keimen auch dort. Aber es bleibt eng.
   - ✗ Die Mutterpflanze würde die jungen Pflanzen auffressen. – Pflanzen fressen nichts. Sie nehmen anderen nur Platz und Licht.
-  - ✗ Die Früchte würden dort sofort verfaulen. – Sie verfaulen nicht schneller. Das Problem ist das Gedränge.
+  - ✗ Die Früchte würden dort sofort verfaulen. – Sie verfaulen nicht sofort. Das Hauptproblem ist das Gedränge.
 - Lösung: Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle.
 - Erklärung: Wer weit weg landet, hat mehr Platz und Licht. Darum haben Pflanzen Wege, ihre Früchte zu verteilen.
 - Link: [../?via=tutor#warum-weit-weg](../?via=tutor#warum-weit-weg)
 
-### Aufgabe windkanal-weitester
+### Aufgabe ohne-haare
 
-- Aufgabe: Im Windkanal fliegen vier Früchte. Welche kommt im Modell am weitesten?
+- Aufgabe: Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Windkanal fliegen. Was erwartest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Löwenzahn – Seine Schirmchen sind sehr leicht und fangen viel Wind.
-  - ✗ Der Ahorn – Der Flügel bremst den Fall, aber die Frucht ist schwerer als ein Schirmchen. Sie kommt weit, aber nicht am weitesten.
-  - ✗ Die Haselnuss – Die Haselnuss ist schwer und rund. Der Wind trägt sie kaum.
-  - ✗ Die Kirsche – Die Kirsche ist schwer und saftig. Tiere tragen sie weiter als der Wind.
-- Lösung: Der Löwenzahn
-- Erklärung: Je leichter eine Frucht und je größer ihre Fläche, desto weiter trägt sie der Wind.
-- Link: [../?via=tutor#windkanal-weitester](../?via=tutor#windkanal-weitester)
+  - ✓ Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss. – Die Haare fangen den Wind wie ein Schirm. Ohne sie ist die Frucht ein schweres Korn.
+  - ✗ Sie fliegt noch weiter, weil sie jetzt leichter ist. – Ohne Haare fehlt die Fläche, die den Fall bremst.
+  - ✗ Sie fliegt genauso weit, die Haare sind nur Schmuck. – Die Haare sind der Schirm, der die Frucht tragen lässt.
+- Lösung: Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss.
+- Erklärung: Viel Fläche bei wenig Gewicht trägt der Wind weit.
+- Link: [../?via=tutor#ohne-haare](../?via=tutor#ohne-haare)
 
 ### Aufgabe frucht-und-weg
 
-- Aufgabe: Wie wird die Frucht verbreitet? Verbinde jede Frucht mit ihrem Weg.
+- Aufgabe: Du findest unbekannte Früchte. Wie werden sie wahrscheinlich verbreitet? Verbinde jede Beschreibung mit einem Weg.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ahorn mit Flügel – Der Wind trägt sie; Klette – Sie bleibt im Fell hängen; Kokosnuss – Sie schwimmt auf dem Wasser; Kirsche – Ein Vogel frisst sie und trägt den Kern fort
-- Erklärung: Der Bau passt zum Weg. Flügel tragen Wind, Haken halten im Fell, schwimmende Hüllen tragen auf dem Wasser, saftiges Fleisch lockt Tiere an.
+- Lösung: sehr leicht und mit einem Haarschopf – Der Wind trägt sie; kugelig mit vielen Haken und wächst am Wegrand – Sie bleibt im Fell hängen; groß mit einer luftgefüllten Faserhülle und wächst am Strand – Sie schwimmt auf dem Wasser; saftig und süß mit einem harten Kern – Ein Tier frisst sie
+- Erklärung: Aus dem Bau einer Frucht kann man ihren Weg ablesen.
 - Link: [../?via=tutor#frucht-und-weg](../?via=tutor#frucht-und-weg)
 
 ### Aufgabe klette-weg
 
-- Aufgabe: Wie wird die Klette verbreitet?
+- Aufgabe: Nach einem Spaziergang durch Gebüsch hängen viele kleine Köpfe mit Haken an deinen Socken. Was bedeutet das für die Pflanze?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Durch Tiere, an deren Fell sie hängen bleibt – Die Haken halten sich im Fell fest. Das Tier trägt die Früchte weit weg und streift sie später ab.
-  - ✗ Durch den Wind – Die Klette ist zu schwer und hat keinen Flügel oder Schirm. Der Wind trägt sie nicht.
-  - ✗ Durch Wasser – Die Klette hat keine Hülle, die schwimmt. Sie wächst an Wegen und auf Wiesen.
-- Lösung: Durch Tiere, an deren Fell sie hängen bleibt
-- Erklärung: Die Haken sind eine Angepasstheit an die Verbreitung durch Tiere.
+  - ✓ Du trägst die Früchte weg, und die Pflanze kann an einem neuen Ort wachsen. – Die Haken halten sich fest, so reist die Pflanze mit.
+  - ✗ Die Pflanze ist krank, und die Köpfe sind abgefallen. – Die Köpfe sind nicht krank. Sie sollen mit Haken haften.
+  - ✗ Nichts, denn die Köpfe fallen immer direkt unter der Pflanze zu Boden. – Die Haken sorgen dafür, dass sie hängen bleiben.
+- Lösung: Du trägst die Früchte weg, und die Pflanze kann an einem neuen Ort wachsen.
+- Erklärung: Haken sind eine Angepasstheit an die Verbreitung durch Tiere.
 - Link: [../?via=tutor#klette-weg](../?via=tutor#klette-weg)
 
 ### Aufgabe aussagen-frucht
@@ -151,7 +151,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Eine Frucht umgibt einen oder mehrere Samen. – So ist die Frucht für den Samen wie eine Verpackung.
-  - ✗ Nur süße, essbare Teile sind Früchte. – Auch der Ahornflügel, das Schirmchen des Löwenzahns und die Haselnuss sind Früchte.
+  - ✗ Nur süße, essbare Teile sind Früchte. – Auch Früchte mit Flügel oder Schirm, zum Beispiel beim Ahorn und Löwenzahn, und die Haselnuss gehören dazu.
   - ✓ Die Frucht entsteht aus der Blüte. – Aus dem Fruchtknoten der Blüte wächst die Frucht.
   - ✗ Die Samen sind schon da, bevor die Blüte aufgeht. – Samen entstehen erst nach der Befruchtung, aus der Samenanlage.
 - Lösung: Eine Frucht umgibt einen oder mehrere Samen.; Die Frucht entsteht aus der Blüte.
@@ -162,6 +162,6 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 - Aufgabe: Bringe die Schritte in die richtige Reihenfolge: von der Bestäubung bis zur Verbreitung.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Pollen kommt auf die Narbe., 2. Die Pollenzelle und die Eizelle verschmelzen., 3. Aus dem Fruchtknoten wird die Frucht., 4. Wind, Wasser oder Tiere tragen die Frucht weg.
+- Lösung: 1. Der Pollen kommt auf die Narbe., 2. Die männliche Zelle und die Eizelle verschmelzen., 3. Aus dem Fruchtknoten wird die Frucht., 4. Wind, Wasser oder Tiere tragen die Frucht weg.
 - Erklärung: Erst kommt die Bestäubung, dann die Befruchtung. Danach reift die Frucht, und zuletzt reist sie.
 - Link: [../?via=tutor#bis-zur-verbreitung](../?via=tutor#bis-zur-verbreitung)

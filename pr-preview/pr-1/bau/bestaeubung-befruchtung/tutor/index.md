@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=biene-folgen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=netz-ueber-zweig`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/bestaeubung-befruchtung/?via=tutor#biene-folgen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/bestaeubung-befruchtung/?via=tutor#netz-ueber-zweig`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,9 +43,9 @@ Den Weg des Pollens verfolgen und Bestäubung von Befruchtung unterscheiden.
 
 ### Was holt die Biene?
 
-Bild: Eine Honigbiene sitzt an langen, hellen Staubblättern einer Blüte. An ihrem Hinterbein hängt ein gelber, runder Klumpen. Bildunterschrift: Eine Honigbiene an einer Blüte. Der gelbe Klumpen hängt an ihrem Hinterbein.
+Bild: Eine behaarte Biene sitzt in einer geöffneten, weiß-rosa Blüte zwischen gelben Staubblättern. Daneben stehen Knospen. Bildunterschrift: Eine Biene in einer Blüte, daneben noch Knospen.
 
-- Aufgabe `biene-folgen` (unten)
+- Aufgabe `netz-ueber-zweig` (unten)
 
 ### Vom Pollen zum Samen
 
@@ -63,29 +63,29 @@ Insektenblüte und Windblüte im Vergleich:
 - Narbe | klein, klebrig | groß, federig
 - Beispiele | Kirsche, Raps | Hasel, Gräser
 
-Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie sind viele kleine Blüten und streuen Pollen in den Wind.
+Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. In ihnen sitzen die männlichen Blüten, sie streuen Pollen in den Wind.
 
 #### Von der Bestäubung zur Befruchtung
 
 Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
-den Griffel bis zur Samenanlage. Am Ende des Schlauchs sitzt die Pollenzelle. Sie trifft die Eizelle und
+den Griffel bis zur Samenanlage. Im Schlauch wandert die männliche Zelle nach unten. Sie trifft die Eizelle und
 verschmilzt mit ihr.
 
-Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn (gelb, liegt auf der Narbe), 2 Pollenschlauch im Griffel, 3 Samenanlage, 4 Eizelle (am Ende des Schlauchs trifft die Pollenzelle auf sie)
+Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn (gelb, liegt auf der Narbe), 2 Pollenschlauch im Griffel, 3 Samenanlage, 4 Eizelle (am Ende des Schlauchs trifft die männliche Zelle auf sie)
 
-- **Befruchtung**: Die Pollenzelle und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
+- **Befruchtung**: Die männliche Zelle und die Eizelle verschmelzen zu einer neuen Zelle. Sie ist der Anfang der neuen Pflanze im Samen.
 
 ### Übungen
 
 - Aufgabe `weg-des-pollens` (unten)
 
-- Aufgabe `bestaeubung-oder-befruchtung` (unten)
+- Aufgabe `pollen-ohne-samen` (unten)
 
 - Aufgabe `imker-apfelgarten` (unten)
 
 - Aufgabe `hasel-bestaeubung` (unten)
 
-- Aufgabe `bunt-noetig` (unten)
+- Aufgabe `gras-ohne-insekten` (unten)
 
 ### Das hast du geschafft
 
@@ -93,39 +93,38 @@ Du kennst jetzt die Bestäubung und die Befruchtung. Im Lebenskreis ist die Stat
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft), 3. Bestäubung und Befruchtung (jetzt neu), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
-### Aufgabe biene-folgen
+### Aufgabe netz-ueber-zweig
 
-- Aufgabe: Die Biene fliegt von Blüte zu Blüte und sammelt dabei Pollen. Was hat das für die Pflanze zur Folge?
+- Aufgabe: Eine Gärtnerin stülpt ein feines Netz über einen blühenden Apfelzweig. Es kommen keine Insekten heran. Andere Zweige bleiben frei. Was erwartest du im Herbst am Zweig unter dem Netz?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Pollen bleibt an der Biene hängen und kann auf die nächste Blüte kommen. So kann dort ein Samen entstehen. – Beim Besuch streift die Biene Pollen ab und nimmt neuen mit. Davon profitiert die Pflanze.
-  - ✗ Die Biene nimmt der Pflanze den Pollen weg, sie kann dann keine Samen bilden. – Die Biene sammelt nur einen Teil. Der Rest, der hängen bleibt, nützt der Pflanze.
-  - ✗ Die Biene trägt Samen von Blüte zu Blüte. – Samen sind in dieser Phase noch nicht da. Der gelbe Staub ist Pollen, und aus ihm wird kein Samen.
-  - ✗ Die Blüte welkt gleich, nachdem die Biene sie besucht hat. – Die Blüte hat ihre Aufgabe noch nicht erfüllt. Sie muss erst bestäubt werden.
-- Lösung: Pollen bleibt an der Biene hängen und kann auf die nächste Blüte kommen. So kann dort ein Samen entstehen.
-- Erklärung: Die Biene ist die Überbringerin: Sie trägt Pollen von einer Blüte zur Narbe der nächsten.
-- Link: [../?via=tutor#biene-folgen](../?via=tutor#biene-folgen)
+  - ✓ Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt. – Unter dem Netz fehlt die Hilfe der Insekten.
+  - ✗ Genauso viele Äpfel wie an den anderen Zweigen, die Blüten brauchen niemanden. – Ohne Besucher kommt der Pollen meist nicht an die Narbe.
+  - ✗ Mehr Äpfel, weil das Netz die Blüten vor Regen schützt. – Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
+  - ✗ Äpfel ohne Kerne, weil der Pollen fehlt. – Ohne Befruchtung wächst keine Frucht heran.
+- Lösung: Kaum oder keine Äpfel, denn die Blüten wurden nicht bestäubt.
+- Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
+- Link: [../?via=tutor#netz-ueber-zweig](../?via=tutor#netz-ueber-zweig)
 
 ### Aufgabe weg-des-pollens
 
 - Aufgabe: Bringe den Weg des Pollens in die richtige Reihenfolge: vom Staubbeutel bis zur Eizelle.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Pollen entsteht im Staubbeutel., 2. Ein Insekt oder der Wind trägt den Pollen weg., 3. Der Pollen bleibt auf der Narbe einer Blüte derselben Art hängen., 4. Der Pollenschlauch wächst durch den Griffel nach unten., 5. Die Pollenzelle verschmilzt mit der Eizelle.
+- Lösung: 1. Der Pollen entsteht im Staubbeutel., 2. Ein Insekt oder der Wind trägt den Pollen weg., 3. Der Pollen bleibt auf der Narbe einer Blüte derselben Art hängen., 4. Der Pollenschlauch wächst durch den Griffel nach unten., 5. Die männliche Zelle verschmilzt mit der Eizelle.
 - Erklärung: Die Bestäubung endet auf der Narbe. Die Befruchtung kommt erst am Ende.
 - Link: [../?via=tutor#weg-des-pollens](../?via=tutor#weg-des-pollens)
 
-### Aufgabe bestaeubung-oder-befruchtung
+### Aufgabe pollen-ohne-samen
 
-- Aufgabe: Was ist Bestäubung?
+- Aufgabe: Auf der Narbe einer Blüte liegen Pollenkörner. Nach Wochen ist trotzdem kein Samen gewachsen. Was kann geschehen sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Pollen kommt auf die Narbe einer Blüte. – Bei der Bestäubung wird nur der Pollen übertragen, durch ein Tier oder den Wind.
-  - ✗ Die Pollenzelle und die Eizelle verschmelzen. – Das ist die Befruchtung. Sie kommt erst nach der Bestäubung, im Fruchtknoten.
-  - ✗ Aus der Blüte wird eine Frucht. – Das geschieht erst nach der Befruchtung. Dann wächst der Fruchtknoten zur Frucht.
-  - ✗ Eine Biene sammelt Nektar. – Nektar ist Futter für das Insekt. Für die Pflanze zählt nur, dass dabei Pollen an der Biene hängen bleibt.
-- Lösung: Der Pollen kommt auf die Narbe einer Blüte.
-- Erklärung: Bestäubung und Befruchtung sind zwei Schritte nacheinander.
-- Link: [../?via=tutor#bestaeubung-oder-befruchtung](../?via=tutor#bestaeubung-oder-befruchtung)
+  - ✓ Es war eine Bestäubung, aber der Pollenschlauch ist nicht bis zur Eizelle gewachsen. Es gab keine Befruchtung. – Bestäubung heißt nur, dass der Pollen auf der Narbe liegt. Befruchtung ist erst die Verschmelzung.
+  - ✗ Es gab eine Befruchtung, nur die Bestäubung hat gefehlt. – Die Bestäubung kommt zuerst. Ohne sie gibt es keinen Schlauch.
+  - ✗ Beides ist geschehen, der Samen braucht nur noch ein paar Tage. – Nach Wochen wäre schon etwas gewachsen. Die Befruchtung ist vermutlich ausgeblieben.
+- Lösung: Es war eine Bestäubung, aber der Pollenschlauch ist nicht bis zur Eizelle gewachsen. Es gab keine Befruchtung.
+- Erklärung: Bestäubung und Befruchtung sind zwei Schritte nacheinander, und der zweite kann ausbleiben.
+- Link: [../?via=tutor#pollen-ohne-samen](../?via=tutor#pollen-ohne-samen)
 
 ### Aufgabe imker-apfelgarten
 
@@ -133,9 +132,9 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Bienen haben mehr Blüten bestäubt, und aus mehr befruchteten Blüten sind Früchte gewachsen. – Jeder Apfel wächst aus einer befruchteten Blüte.
-  - ✗ Die Bienen haben die Apfelbäume mit Honig gedüngt. – Bienen düngen nicht. Honig machen sie im Stock.
-  - ✗ Die Bienen haben die Äpfel mitgebracht und an die Äste geklebt. – Äpfel wachsen aus den Blüten. Die Bienen bringen nur Pollen.
-  - ✗ Die Bienen haben den Bäumen Wasser gebracht. – Wasser nehmen Bäume mit den Wurzeln auf.
+  - ✗ Die Bienen haben mehr Nektar gebracht, und aus dem Nektar sind Äpfel geworden. – Nektar ist Futter für Insekten. Er wird nicht zur Frucht.
+  - ✗ Die Bienen haben die Blüten größer gemacht, und größere Blüten tragen mehr Früchte. – Bienen verändern die Blüten nicht. Sie tragen nur Pollen.
+  - ✗ Die Bienen haben den Pollen auf die Wurzeln gestreut, und die Wurzeln haben mehr Wasser aufgenommen. – Pollen gehört auf die Narbe einer Blüte, nicht in den Boden.
 - Lösung: Die Bienen haben mehr Blüten bestäubt, und aus mehr befruchteten Blüten sind Früchte gewachsen.
 - Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung keine Frucht.
 - Link: [../?via=tutor#imker-apfelgarten](../?via=tutor#imker-apfelgarten)
@@ -146,16 +145,21 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Durch den Wind – Die Kätzchen schütteln viel trockenen, leichten Pollen in die Luft. Im Frühjahr fliegen noch kaum Insekten.
-  - ✗ Durch Bienen – Die Haselblüten haben keinen Nektar. Bienen finden dort kaum etwas.
+  - ✗ Durch Bienen – Bienen holen zwar Pollen von den Kätzchen. Bestäubt wird die Hasel aber vom Wind.
   - ✗ Durch Schmetterlinge – Schmetterlinge suchen Nektar, und der fehlt der Hasel.
 - Lösung: Durch den Wind
 - Erklärung: Wer keine Insekten anlockt, braucht viel leichten Pollen. Das ist eine Windblüte.
 - Link: [../?via=tutor#hasel-bestaeubung](../?via=tutor#hasel-bestaeubung)
 
-### Aufgabe bunt-noetig
+### Aufgabe gras-ohne-insekten
 
-- Aufgabe: Eine Blüte muss bunt sein, sonst kann sie nicht bestäubt werden.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Windblüten wie die der Gräser und der Hasel sind klein und unauffällig. Sie brauchen keine Farbe, weil der Wind den Pollen trägt.
-- Link: [../?via=tutor#bunt-noetig](../?via=tutor#bunt-noetig)
+- Aufgabe: Auf einer Wiese gibt es kaum Insekten, trotzdem tragen die Gräser Samen. Wie ist das möglich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Wind trägt den Pollen von Blüte zu Blüte. – Gräser sind Windblüten mit viel leichtem Pollen.
+  - ✗ Gräser haben keine Blüten und bilden Samen aus den Blättern. – Gräser haben kleine, unauffällige Blüten.
+  - ✗ Gräser brauchen keine Befruchtung für ihre Samen. – Auch bei Gräsern entsteht ein Samen erst nach der Befruchtung.
+  - ✗ Der Tau trägt den Pollen von Halm zu Halm. – Beim Gras sorgt der Wind für die Bestäubung.
+- Lösung: Der Wind trägt den Pollen von Blüte zu Blüte.
+- Erklärung: Wer den Wind nutzt, braucht keine bunte Blüte.
+- Link: [../?via=tutor#gras-ohne-insekten](../?via=tutor#gras-ohne-insekten)

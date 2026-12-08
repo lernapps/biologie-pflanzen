@@ -69,12 +69,12 @@ Die vier Schritte eines Versuchs:
 - Schritt | Frage | Beispiel
 - Vermutung | Was glaube ich? | Ohne Wasser keimt Kresse nicht.
 - Variable | Was ändere ich? | Wasser: feucht oder trocken
-- Kontrolle | Was bleibt gleich? | Licht und Wärme
+- Kontrolle | Womit vergleiche ich? Was bleibt gleich? | Schale mit guten Bedingungen; Licht und Wärme gleich
 - Ergebnis | Was sehe ich nach einigen Tagen? | Wie viele Samen keimen?
 
 - **Variable**: Der eine Faktor, den du bei einem Versuch veränderst, zum Beispiel Wasser, Licht oder Temperatur.
 
-- **Kontrolle**: Die Schale, in der alle Bedingungen bleiben, wie sie üblich sind. Mit ihr vergleichst du das Ergebnis.
+- **Kontrolle**: Die Schale mit guten, üblichen Bedingungen, mit der du vergleichst. In beiden Schalen bleibt alles gleich außer der Variablen.
 
 **Merke: Versuch für zu Hause oder die Klasse**
 
@@ -115,22 +115,23 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 
 ### Aufgabe versuch-planen
 
-- Was zu tun ist: Das Kind plant einen Keimungsversuch mit zwei Schalen. Die Aufgabe nennt einen Faktor: Wasser, Licht oder Temperatur. Für jede Schale wählt das Kind je Faktor eine der beiden Einstellungen und drückt „Prüfen“.
+- Was zu tun ist: Das Kind plant einen Keimungsversuch mit zwei Schalen. Die Aufgabe nennt einen Faktor: Wasser, Licht oder Temperatur. Für jede Schale wählt das Kind je Faktor eine der beiden Einstellungen (die erste ist die gute: feucht, hell, warm) und drückt „Prüfen“.
 - Aufgabe: „{Aufgabe}“
 - Antwortformat: Die Einstellungen der beiden Schalen: je Faktor eine von zwei.
-- Was als richtig zählt: Richtig, wenn sich die beiden Schalen in genau dem gefragten Faktor unterscheiden und in keinem anderen.
+- Was als richtig zählt: Richtig, wenn sich die beiden Schalen in genau dem gefragten Faktor unterscheiden, in keinem anderen, und alle anderen Faktoren in beiden Schalen auf der guten Einstellung stehen.
 - Typische Fehler (die Meldung der App passt zu einem davon):
   - F1: Beide Schalen gleich eingestellt: es gibt keine Variable und keinen Vergleich.
   - F2: Zwei Faktoren geändert, darunter der gefragte: man weiß nicht, welcher wirkt.
   - F3: Nur einen anderen als den gefragten Faktor geändert.
+  - F4: Den gefragten Faktor allein geändert, aber einen anderen Faktor in beiden Schalen auf schlechte Bedingungen gestellt (zum Beispiel trocken): dann keimt nichts, egal was man ändert.
 - Link zu Nummer n: `../?versuch-planen=n&via=tutor#versuch-planen`
 - Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
 
 ```
-Nr. | Aufgabe | Lösung | F1 | F2 | F3
-1 | Du willst herausfinden, ob Kressesamen Wasser zum Keimen brauchen. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor. | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: dunkel, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: kühl)
-2 | Du willst herausfinden, ob Kressesamen Licht zum Keimen brauchen. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor. | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: warm)
-3 | Du willst herausfinden, ob die Temperatur für das Keimen von Kressesamen wichtig ist. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor. | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: warm)
+Nr. | Aufgabe | Lösung | F1 | F2 | F3 | F4
+1 | Du willst herausfinden, ob Kressesamen Wasser zum Keimen brauchen. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor. | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: dunkel, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: dunkel, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: dunkel, Temperatur: warm)
+2 | Du willst herausfinden, ob Kressesamen Licht zum Keimen brauchen. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor. | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: kühl); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: kühl)
+3 | Du willst herausfinden, ob die Temperatur für das Keimen von Kressesamen wichtig ist. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor. | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: hell, Temperatur: warm) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: kühl) | Schale 1 (Wasser: feucht, Licht: hell, Temperatur: warm); Schale 2 (Wasser: feucht, Licht: dunkel, Temperatur: warm) | Schale 1 (Wasser: trocken, Licht: hell, Temperatur: warm); Schale 2 (Wasser: trocken, Licht: hell, Temperatur: kühl)
 ```
 
 ### Aufgabe warum-nur-einen
@@ -139,7 +140,7 @@ Nr. | Aufgabe | Lösung | F1 | F2 | F3
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nichts Sicheres, denn Wasser und Licht waren zugleich anders. – Es kann an der Trockenheit liegen, am fehlenden Licht oder an beidem. Darum ändert man nur einen Faktor.
-  - ✗ Kressesamen brauchen Licht zum Keimen. – Das folgt nicht. Schale 2 war auch trocken, und ohne Wasser keimt kein Samen.
+  - ✗ Kressesamen brauchen Licht zum Keimen. – Das folgt aus diesem Versuch nicht. Schale 2 war auch trocken, und ohne Wasser keimt kein Samen.
   - ✗ Kressesamen brauchen kein Wasser. – Das ist falsch, denn in der trockenen Schale ist ja nichts gekeimt.
 - Lösung: Nichts Sicheres, denn Wasser und Licht waren zugleich anders.
 - Erklärung: Bei einem Versuch ist genau ein Faktor die Variable. Nur dann kann man ein Ergebnis auf ihn zurückführen.
@@ -147,14 +148,15 @@ Nr. | Aufgabe | Lösung | F1 | F2 | F3
 
 ### Aufgabe ergebnis-auswerten
 
-- Aufgabe: In beiden Schalen waren Licht und Wärme gleich. Nur das Wasser war anders. Welchen Schluss erlauben die Werte?
+- Aufgabe: Eine Schülerin sagt: Der Versuch beweist, dass Kressesamen Licht zum Keimen brauchen. Was ist an der Aussage falsch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Kressesamen brauchen Wasser zum Keimen. – Alles andere war gleich. Nur im feuchten Ansatz sind Samen gekeimt, also gehört Wasser dazu.
-  - ✗ Die Kressesamen brauchen Licht zum Keimen. – Das Licht war in beiden Schalen gleich. Über Licht sagt dieser Versuch nichts.
-  - ✗ Die Kressesamen brauchen Dünger zum Keimen. – Dünger kam in dem Versuch gar nicht vor. Dazu kann man nichts sagen.
-- Lösung: Die Kressesamen brauchen Wasser zum Keimen.
-- Erklärung: Weil nur eine Bedingung verändert wurde, gilt das Ergebnis für sie.
+  - ✓ Das Licht war in beiden Schalen gleich, über Licht sagt der Versuch nichts. – Nur eine Bedingung wurde geändert, das Wasser. Auf sie gilt das Ergebnis, auf das Licht nicht.
+  - ✗ Es sind zu wenige Samen, mit 20 Samen kann man nichts sagen. – Der Unterschied ist groß: 18 gegen 0.
+  - ✗ Nichts, denn die Samen keimten ja im Hellen. – Sie keimten nur in der feuchten Schale. In der trockenen war es ebenso hell, und es keimte nichts.
+  - ✗ Kressesamen brauchen gar kein Licht, das weiß man sicher. – Das zeigt dieser Versuch nicht. Ob Licht nötig ist, würde ein Versuch zeigen, in dem nur das Licht verschieden ist.
+- Lösung: Das Licht war in beiden Schalen gleich, über Licht sagt der Versuch nichts.
+- Erklärung: Aus einem Versuch folgt nur etwas über die Variable. Für das Licht bräuchte man einen neuen Versuch.
 - Link: [../?via=tutor#ergebnis-auswerten](../?via=tutor#ergebnis-auswerten)
 
 ### Aufgabe erde-noetig
@@ -162,7 +164,7 @@ Nr. | Aufgabe | Lösung | F1 | F2 | F3
 - Aufgabe: Ein Samen braucht Erde, sonst kann er nicht keimen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Zum Keimen reichen Wasser, Wärme und Luft. Der Samen hat Reservestoffe für den Start. Erde braucht die Pflanze erst später zum Weiterwachsen.
+- Erklärung: Bei der Kresse und vielen anderen Samen reichen Wasser, Wärme und Luft zum Keimen. Der Samen hat Reservestoffe für den Start. Erde braucht die Pflanze erst später zum Weiterwachsen.
 - Link: [../?via=tutor#erde-noetig](../?via=tutor#erde-noetig)
 
 ### Aufgabe keimstadien

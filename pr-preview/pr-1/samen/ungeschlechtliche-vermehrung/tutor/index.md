@@ -49,7 +49,7 @@ Geschlechtliche Fortpflanzung und ungeschlechtliche Vermehrung bei Pflanzen unte
 
 #### Zwei Wege zu neuen Pflanzen
 
-Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**: Pollenzelle
+Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**: männliche Zelle
 und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt ihren Eltern, ist aber nicht
 ganz gleich.
 
@@ -61,7 +61,7 @@ Zwei Wege im Vergleich:
 - Merkmal | Mit Samen | Ohne Samen
 - Nötig | Blüte, Bestäubung, Befruchtung | ein Stück der Pflanze
 - Neue Pflanze | ähnlich, nicht gleich | wie eine Kopie
-- Vorteil | viele verschiedene Pflanzen | geht schnell
+- Vorteil | viele verschiedene Pflanzen | gleiche Eigenschaften, geht schnell
 
 - **Ungeschlechtliche Vermehrung**: Ein Teil der Pflanze wächst zu einer neuen Pflanze. Dafür braucht man keine Blüte, keine Bestäubung und keinen Samen.
 
@@ -76,7 +76,7 @@ Bild: Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die gro�
 Wege der ungeschlechtlichen Vermehrung:
 - Weg | So geht es | Beispiel
 - Ausläufer | Ein langer Trieb wächst über den Boden und bildet Tochterpflanzen | Erdbeere
-- Brutblatt | Kleine Pflänzchen am Blatt fallen ab und wurzeln | Brutblatt
+- Brutblatt | Kleine Pflänzchen am Blatt fallen ab und wurzeln | Kalanchoe (Brutblatt)
 - Knolle | Ein dicker Teil im Boden treibt neue Pflanzen aus | Kartoffel
 - Steckling | Ein abgeschnittener Trieb bildet Wurzeln | Geranie, Weide
 
@@ -86,9 +86,9 @@ Wege der ungeschlechtlichen Vermehrung:
 
 - Aufgabe `ohne-samen` (unten)
 
-- Aufgabe `auslaeufer-bestaeubung` (unten)
+- Aufgabe `auslaeufer-ohne-insekten` (unten)
 
-- Aufgabe `kopie-der-mutter` (unten)
+- Aufgabe `steckling-geranie` (unten)
 
 - Aufgabe `auslaeufer-schritte` (unten)
 
@@ -100,15 +100,15 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 
 ### Aufgabe suesse-erdbeere
 
-- Aufgabe: Ein Gärtner hat eine Erdbeersorte mit besonders süßen Früchten. Er sät Samen aus diesen Früchten aus. Die neuen Pflanzen tragen Früchte, die mal süß und mal säuerlich schmecken. Wie bekommt er sicher wieder Pflanzen mit denselben süßen Früchten?
+- Aufgabe: Ein Gärtner sät Samen einer besonders süßen Erdbeere aus. Die neuen Pflanzen tragen mal süße, mal säuerliche Früchte. Wie bekommt er sicher wieder Pflanzen mit süßen Früchten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein. – Tochterpflanzen vom Ausläufer sind wie Kopien der Mutterpflanze. Sie schmecken wie sie.
-  - ✗ Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter. – Aus Samen wachsen Pflanzen, die den Eltern nur ähneln. Süße Früchte sind dabei Glückssache.
-  - ✗ Er sät die Samen in besonders gute Erde. – Die Erde ändert nicht, wie süß die Früchte sind. Das liegt an der Pflanze selbst.
-  - ✗ Er stellt die Pflanzen in die Sonne, dann werden alle süß. – Sonne hilft allen Früchten beim Reifen. Sie macht aber nicht aus einer säuerlichen Sorte eine süße.
+  - ✓ Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein. – Tochterpflanzen sind wie Kopien der Mutterpflanze.
+  - ✗ Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter. – Aus Samen wachsen Pflanzen, die den Eltern nur ähneln.
+  - ✗ Er sät die Samen in besonders gute Erde. – Gute Erde hilft allen Pflanzen, macht sie aber nicht zur süßen Sorte.
+  - ✗ Er stellt die Pflanzen in die Sonne, dann werden alle süß. – Sonne macht aus einer säuerlichen Sorte keine süße.
 - Lösung: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
-- Erklärung: Wer eine Pflanze genau so haben will, wie sie ist, vermehrt sie ohne Samen, zum Beispiel mit Ausläufern.
+- Erklärung: Wer eine Pflanze genau so haben will, vermehrt sie ohne Samen.
 - Link: [../?via=tutor#suesse-erdbeere](../?via=tutor#suesse-erdbeere)
 
 ### Aufgabe ohne-samen
@@ -124,25 +124,29 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 - Erklärung: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Samen gehören immer zum Weg mit Blüte.
 - Link: [../?via=tutor#ohne-samen](../?via=tutor#ohne-samen)
 
-### Aufgabe auslaeufer-bestaeubung
+### Aufgabe auslaeufer-ohne-insekten
 
-- Aufgabe: Eine Tochterpflanze am Ausläufer ist erst entstanden, nachdem eine Biene die Blüte bestäubt hat.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Tochterpflanzen am Ausläufer entstehen ohne Blüte. Bestäubung und Befruchtung sind dafür nicht nötig.
-- Link: [../?via=tutor#auslaeufer-bestaeubung](../?via=tutor#auslaeufer-bestaeubung)
-
-### Aufgabe kopie-der-mutter
-
-- Aufgabe: Warum sieht eine Tochterpflanze am Ausläufer genauso aus wie die Mutterpflanze?
+- Aufgabe: Eine Gärtnerin deckt Erdbeerpflanzen mit einem feinen Netz ab. Keine Insekten kommen an die Blüten. Was geschieht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie ist ein Stück der Mutterpflanze und wie eine Kopie von ihr. – Weil nur ein Teil der Pflanze weiterwächst, bleiben die Eigenschaften gleich.
-  - ✗ Sie ist aus dem Samen derselben Pflanze gewachsen. – Aus einem Samen wächst eine Pflanze, die den Eltern nur ähnelt. Ein Ausläufer hat damit nichts zu tun.
-  - ✗ Der Wind hat sie von einer anderen Pflanze gebracht. – Der Wind trägt Samen oder Früchte, aber keine ganzen Tochterpflanzen. Die Tochter hängt am Ausläufer.
-- Lösung: Sie ist ein Stück der Mutterpflanze und wie eine Kopie von ihr.
-- Erklärung: Bei der ungeschlechtlichen Vermehrung wächst ein Teil der Pflanze weiter, darum sind die neuen Pflanzen wie Kopien.
-- Link: [../?via=tutor#kopie-der-mutter](../?via=tutor#kopie-der-mutter)
+  - ✓ Es entstehen kaum Erdbeeren, aber die Ausläufer bilden weiter Tochterpflanzen. – Früchte brauchen Bestäubung und Befruchtung. Ausläufer wachsen ohne Blüte, also ohne Insekten.
+  - ✗ Es entstehen weder Erdbeeren noch Tochterpflanzen. – Tochterpflanzen am Ausläufer brauchen keine Insekten.
+  - ✗ Die Erdbeeren wachsen wie sonst, die Insekten sind dafür nicht nötig. – Ohne Bestäubung bleiben die Früchte meistens aus.
+- Lösung: Es entstehen kaum Erdbeeren, aber die Ausläufer bilden weiter Tochterpflanzen.
+- Erklärung: Mit Blüte entstehen Früchte, ohne Blüte entstehen Tochterpflanzen.
+- Link: [../?via=tutor#auslaeufer-ohne-insekten](../?via=tutor#auslaeufer-ohne-insekten)
+
+### Aufgabe steckling-geranie
+
+- Aufgabe: Eine Gärtnerin schneidet von ihrer rot blühenden Geranie zwei Triebe ab und stellt sie in Wasser. Beide bilden Wurzeln und blühen später auch rot. Warum, und was wäre mit Samen?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Triebe sind Teile der Mutterpflanze und wie Kopien. Aus Samen könnten auch andere Farben entstehen. – Ein Steckling wächst ohne Befruchtung weiter. Aus Samen entstehen Pflanzen, die nur ähneln.
+  - ✗ Rot ist die einzige Farbe, die Geranien haben können. – Geranien gibt es in vielen Farben. Es liegt am Weg der Vermehrung, nicht an der Pflanzenart.
+  - ✗ Das Wasser färbt die neuen Blüten rot. – Wasser ändert die Blütenfarbe nicht. Die Farbe kommt von der Pflanze, von der der Trieb stammt.
+- Lösung: Die Triebe sind Teile der Mutterpflanze und wie Kopien. Aus Samen könnten auch andere Farben entstehen.
+- Erklärung: Wer eine Pflanze genau so haben will, vermehrt sie mit Stecklingen, Ausläufern oder Knollen.
+- Link: [../?via=tutor#steckling-geranie](../?via=tutor#steckling-geranie)
 
 ### Aufgabe auslaeufer-schritte
 
