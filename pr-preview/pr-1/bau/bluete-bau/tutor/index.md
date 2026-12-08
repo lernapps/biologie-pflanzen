@@ -46,24 +46,26 @@ Die Teile einer Blüte benennen und ihre Aufgaben erklären.
 Du kennst die Blüte schon als Organ der Pflanze. Sieh dir diese Blüte genau an: Welche Teile erkennst du?
 Wie sehen sie aus: groß oder klein, bunt oder grün, glatt oder klebrig? Du kannst sie drehen und Teile ausblenden.
 
-Bild: Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, offene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1). Bildunterschrift: Eine Blüte als 3D-Modell. Klicke auf „3D-Modell laden“ und drehe sie. Mit dem Augen-Symbol blendest du Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
+Bild: Eine Blüte von schräg oben, als 3D-Modell. In der Mitte steht das Fruchtblatt: oben die Narbe (5) auf dem dünnen Griffel (6) und darunter der bauchige, hier aufgeschnittene Fruchtknoten (7) mit zwei braunen Samenanlagen (8). Um das Fruchtblatt stehen dünne gelbe Staubfäden (4) mit orangefarbenen Staubbeuteln (3). Unten breiten sich die rosa Kronblätter (2) aus, darunter sitzen die grünen Kelchblätter (1). Bildunterschrift: Eine Blüte als 3D-Modell. Klicke auf „3D-Modell laden“ und drehe sie. Mit dem Augen-Symbol blendest du Teile aus, zum Beispiel die Kronblätter, und siehst ins Innere. Beschriftungen: 1 Kelchblatt, 2 Kronblatt, 3 Staubbeutel, 4 Staubfaden, 5 Narbe, 6 Griffel, 7 Fruchtknoten, 8 Samenanlage
 
 ### So ist eine Blüte gebaut und wozu
 
 #### Jedes Teil hat einen Bau und eine Aufgabe
 
-Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Es entstehen neue Pflanzen. Jedes Teil der Blüte
-ist so gebaut, dass es dabei hilft. Bau und Aufgabe passen zusammen, und die Tabelle sagt, warum.
+Mit der Blüte pflanzt sich die Pflanze fort, das heißt: Aus der Blüte entstehen Samen, aus denen neue
+Pflanzen wachsen. Dazu muss Pollen auf die Narbe kommen (Bestäubung), und eine männliche Zelle muss mit der Eizelle
+verschmelzen (Befruchtung). Wie das geht, folgt auf der nächsten Seite. Jedes Teil der Blüte ist so gebaut,
+dass es dabei hilft. Bau und Aufgabe passen zusammen, und die Tabelle sagt, warum.
 
 Die Teile der Blüte, ihr Bau und warum er passt:
 - Teil | Bau, Aufgabe und Grund
-- Kelchblatt | Klein, grün und fest, außen um die Knospe. Weil es fest ist wie ein Laubblatt, schützt es die junge Blüte wie eine Verpackung.
-- Kronblatt | Groß, bunt und oft duftend. Weil es auffällt wie ein Werbeschild, finden Insekten die Blüte von weitem. Sie kommen, und das nützt der Pflanze.
+- Kelchblatt | Klein, grün und fest, außen um die Knospe. Weil es außen liegt und fest ist, schützt es die junge Blüte, wie eine Verpackung.
+- Kronblatt | Groß, bunt und oft duftend. Weil es auffällt wie ein Werbeschild, finden Insekten die Blüte von weitem. Sie kommen, streifen Pollen ab und tragen ihn zur nächsten Blüte.
 - Staubfaden und Staubbeutel | Der dünne Faden trägt den Beutel hoch hinaus, der Beutel öffnet sich außen. Weil er offen und gut erreichbar ist, bleibt Pollen leicht an einem Insekt hängen.
 - Narbe | Die klebrige Spitze oben auf dem Griffel. Weil sie klebrig ist, bleibt Pollen daran hängen, wie an einem Klebestreifen.
 - Griffel | Ein langer, dünner Stiel. Weil er lang ist, sitzt die Narbe oben, wo Insekten und Wind sie erreichen. In ihm führt später der Weg zur Samenanlage nach unten.
-- Fruchtknoten | Bauchig und ringsum geschlossen, außen am Fruchtblatt unten. Weil er geschlossen ist, schützt er die Samenanlagen, und später wird er zur Frucht.
-- Samenanlage | Ein kleiner Körper im Fruchtknoten mit einer Eizelle. Weil sie geschützt liegt, kann aus ihr nach der Befruchtung der Samen werden.
+- Fruchtknoten | Bauchig und ringsum geschlossen, unten am Fruchtblatt. Im Bild ist er aufgeschnitten, damit du hineinsehen kannst. Weil er geschlossen ist, schützt er die Samenanlagen, und später wird er zur Frucht.
+- Samenanlage | Ein kleiner Körper im Fruchtknoten mit einer Eizelle. Sie liegt geschützt, und weil in ihr die Eizelle liegt, kann aus ihr nach der Befruchtung der Samen werden.
 
 Der Vergleich mit der Verpackung, dem Werbeschild und dem Klebestreifen passt nur zur Aufgabe: Die Teile sind lebendig und wachsen, Verpackung und Schild nicht.
 
@@ -121,15 +123,14 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 ### Aufgabe frucht-woraus
 
-- Aufgabe: Aus einer Kirschblüte wird später eine Kirsche. Aus welchem Teil der Blüte wächst die Frucht?
+- Aufgabe: Bei einer Tomatenblüte fallen die Kronblätter ab. In der Mitte schwillt ein grünes Kügelchen an. Aus welchem Teil der Blüte wächst es, und warum liegt es geschützt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus dem Fruchtknoten in der Mitte der Blüte – Der Fruchtknoten umschließt die Samenanlagen. Nach der Befruchtung wächst er zur Frucht heran.
-  - ✗ Aus den bunten Kronblättern – Die Kronblätter locken Insekten an und fallen später oft ab. Sie werden nicht zur Frucht.
-  - ✗ Aus den Staubblättern – Die Staubblätter bilden den Pollen. Danach verwelken sie.
-  - ✗ Aus der ganzen Blüte, alle Teile wachsen zusammen – Nur ein Teil der Blüte wird zur Frucht. Die meisten anderen Teile fallen ab oder vertrocknen.
-- Lösung: Aus dem Fruchtknoten in der Mitte der Blüte
-- Erklärung: Die Frucht wächst aus dem Fruchtknoten. Wie er in der Blüte liegt, siehst du gleich im Schnitt.
+  - ✓ Aus dem Fruchtknoten. Er ist geschlossen und schützt die Samenanlagen, die bald zu Samen werden. – Der Fruchtknoten wächst zur Frucht, die die Samen umhüllt.
+  - ✗ Aus den Staubblättern. Sie sind offen und bilden den Pollen. – Die Staubblätter verwelken. Pollen wird nicht zur Frucht.
+  - ✗ Aus den Kronblättern. Sie fallen ab, bleiben aber als Kügelchen am Zweig. – Abgefallene Kronblätter werden nicht zur Frucht.
+- Lösung: Aus dem Fruchtknoten. Er ist geschlossen und schützt die Samenanlagen, die bald zu Samen werden.
+- Erklärung: Die Frucht wächst aus dem Fruchtknoten, der die Samenanlagen schützt.
 - Link: [../?via=tutor#frucht-woraus](../?via=tutor#frucht-woraus)
 
 ### Aufgabe narbe-haerchen

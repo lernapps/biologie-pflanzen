@@ -54,7 +54,8 @@ zusammenarbeiten.
 #### Bestäubung durch Insekt oder Wind
 
 Der **Pollen** (das gelbe Pulver) muss auf die **Narbe** (die klebrige Spitze des Fruchtblatts) einer
-Blüte derselben Pflanzenart kommen, also Kirsche auf Kirsche. Dieses Übertragen heißt **Bestäubung**.
+Blüte kommen. Dieses Übertragen heißt **Bestäubung**. Damit daraus ein Samen wird, muss der Pollen zur gleichen
+Pflanzenart gehören, also Kirsche auf Kirsche.
 Die Pflanze kann nicht laufen, darum helfen Tiere oder der Wind. Du kennst Narbe und Pollen von der letzten Seite.
 
 Insektenblüte und Windblüte im Vergleich:
@@ -68,20 +69,20 @@ Insektenblüte und Windblüte im Vergleich:
 Warum die Blüten so gebaut sind:
 - Bau | Aufgabe und Grund
 - Groß, bunt, duftend, mit Nektar | Weil Insekten bunte, duftende Blüten suchen und dort Nektar finden, kommen sie. Dabei bleibt Pollen an ihnen hängen. Darum sind Insektenblüten auffällig.
-- Klebriger Pollen, wenig davon | Weil der Pollen am Körper des Insekts hängen bleiben soll. Ein Insekt fliegt gezielt zur nächsten Blüte, darum reicht wenig.
+- Klebriger Pollen, wenig davon, kleine klebrige Narbe | Weil der Pollen am Körper des Insekts hängen bleiben soll. Ein Insekt fliegt gezielt zur nächsten Blüte und berührt die Narbe direkt, darum reichen wenig Pollen und eine kleine Narbe.
 - Klein, grün, ohne Duft | Weil bei der Windblüte kein Insekt angelockt werden muss. Der Wind tut die Arbeit.
 - Trockener, leichter Pollen in Mengen, große federige Narbe | Weil der Wind den Pollen nur trägt, wenn er leicht ist. Viele Körner gehen verloren, darum braucht die Pflanze sehr viele. Die große federige Narbe fängt Pollen aus der Luft wie ein Netz.
 
-Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie tragen viele kleine Blüten mit Staubblättern und streuen Pollen in den Wind.
+Bild: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel. Bildunterschrift: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie hängen, damit der Wind den Pollen leicht herausschüttelt. In ihnen sitzen viele kleine Blüten mit Staubblättern.
 
 #### Von der Bestäubung zur Befruchtung
 
-Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
+Ein Pollenkorn ist winzig und leicht, weil es getragen werden muss, und es enthält die männliche Zelle. Der Pollenschlauch ist kein fertiger Tunnel, er wächst selbst, und die Narbe ist kein Netz, sondern ein lebendiger Teil der Blüte. Die Samenanlage liegt tief im geschlossenen Fruchtknoten. Weil der Pollen dort nicht einfach hineinfällt, braucht die
 männliche Zelle einen Weg, wie einen Tunnel. Bestäubung ist noch keine Befruchtung. Erst wächst aus dem Pollenkorn ein dünner **Pollenschlauch** durch
 den Griffel bis zur Samenanlage. Im Pollenkorn steckt die männliche Zelle. Sie wandert im Schlauch nach unten. Sie trifft die Eizelle und
 verschmilzt mit ihr.
 
-Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den hohlen Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn, 2 Pollenschlauch, 3 Samenanlage, 4 Eizelle
+Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenkorn auf der klebrigen Narbe (1). Aus ihm wächst der Pollenschlauch als dünne gelbe Röhre durch den Griffel (2) nach unten. Im Fruchtknoten erreicht der Schlauch die braune Samenanlage (3) und endet an der hellen, runden Eizelle (4). Bildunterschrift: Der Weg des Pollens, stark vereinfacht. Beschriftungen: 1 Pollenkorn, 2 Pollenschlauch, 3 Samenanlage, 4 Eizelle
 
 - **Pollenschlauch**: Ein dünner Schlauch, der aus dem Pollenkorn wächst. Er führt durch den Griffel bis zur Samenanlage.
 
@@ -97,7 +98,7 @@ Bild: Schema eines aufgeschnittenen Fruchtblatts. Oben liegt ein gelbes Pollenko
 
 - Aufgabe `imker-apfelgarten` (unten)
 
-- Aufgabe `gras-ohne-insekten` (unten)
+- Aufgabe `unbekannte-bluete` (unten)
 
 - Aufgabe `netz-ueber-zweig` (unten)
 
@@ -111,7 +112,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 - Aufgabe: Bringe den Weg des Pollens in die richtige Reihenfolge: vom Staubbeutel bis zur Eizelle.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Pollen entsteht im Staubbeutel., 2. Ein Insekt oder der Wind trägt den Pollen weg., 3. Der Pollen bleibt auf der Narbe einer Blüte derselben Art hängen., 4. Der Pollenschlauch wächst durch den Griffel nach unten., 5. Die männliche Zelle verschmilzt mit der Eizelle.
+- Lösung: 1. Der Pollen entsteht im Staubbeutel., 2. Ein Insekt oder der Wind trägt den Pollen weg., 3. Der Pollen bleibt auf der Narbe einer Blüte hängen., 4. Der Pollenschlauch wächst durch den Griffel nach unten., 5. Die männliche Zelle verschmilzt mit der Eizelle.
 - Erklärung: Die Bestäubung endet auf der Narbe. Die Befruchtung kommt erst am Ende.
 - Link: [../?via=tutor#weg-des-pollens](../?via=tutor#weg-des-pollens)
 
@@ -129,29 +130,29 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Bl�
 
 ### Aufgabe imker-apfelgarten
 
-- Aufgabe: Ein Imker stellt im Frühjahr Bienenstöcke an einen Apfelgarten. Im Herbst hängen dort viel mehr Äpfel an den Bäumen als im Vorjahr. Wie lässt sich das erklären?
+- Aufgabe: Im Frühjahr regnet es fast jeden Tag, und kaum eine Biene fliegt. Der Apfelgarten blüht voll, aber im Herbst hängen nur wenige Äpfel an den Bäumen. Wie lässt sich das erklären?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bienen haben mehr Blüten bestäubt, und aus mehr befruchteten Blüten sind Früchte gewachsen. – Jeder Apfel wächst aus einer befruchteten Blüte.
-  - ✗ Die Bienen haben mehr Nektar gebracht, und aus dem Nektar sind Äpfel geworden. – Nektar ist Futter für Insekten. Er wird nicht zur Frucht.
-  - ✗ Die Bienen haben die Blüten größer gemacht, und größere Blüten tragen mehr Früchte. – Bienen verändern die Blüten nicht. Sie tragen nur Pollen.
-  - ✗ Die Bienen haben den Pollen auf die Wurzeln gestreut, und die Wurzeln haben mehr Wasser aufgenommen. – Pollen gehört auf die Narbe einer Blüte, nicht in den Boden.
-- Lösung: Die Bienen haben mehr Blüten bestäubt, und aus mehr befruchteten Blüten sind Früchte gewachsen.
+  - ✓ Es wurden wenige Blüten bestäubt, und aus Blüten ohne Befruchtung wachsen keine Äpfel. – Jeder Apfel wächst aus einer befruchteten Blüte.
+  - ✗ Der Regen hat den Pollen in die Wurzeln gespült, und die Wurzeln haben ihn verbraucht. – Pollen gehört auf die Narbe einer Blüte, nicht in den Boden.
+  - ✗ Die Bäume haben weniger Blüten gebildet, weil die Bienen fehlten. – Wie viele Blüten ein Baum bildet, hängt nicht davon ab, ob Bienen fliegen.
+  - ✗ Die Blüten waren zu bunt, und der Regen hat die Farbe abgewaschen. – Die Farbe der Kronblätter ändert sich durch Regen nicht und entscheidet nicht über Früchte.
+- Lösung: Es wurden wenige Blüten bestäubt, und aus Blüten ohne Befruchtung wachsen keine Äpfel.
 - Erklärung: Ohne Bestäubung keine Befruchtung, ohne Befruchtung keine Frucht.
 - Link: [../?via=tutor#imker-apfelgarten](../?via=tutor#imker-apfelgarten)
 
-### Aufgabe gras-ohne-insekten
+### Aufgabe unbekannte-bluete
 
-- Aufgabe: Auf einer Wiese gibt es kaum Insekten, trotzdem tragen die Gräser Samen. Wie ist das möglich?
+- Aufgabe: Eine Blüte ist klein, grün und ohne Duft. Ihre Staubbeutel hängen locker heraus, die Narben sind groß und federig, und sie blüht im März, bevor die Bäume Blätter haben. Wie wird sie wahrscheinlich bestäubt? Begründe mit dem Bau.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Wind trägt den Pollen von Blüte zu Blüte. – Gräser sind Windblüten mit viel leichtem Pollen.
-  - ✗ Gräser haben keine Blüten und bilden Samen aus den Blättern. – Gräser haben kleine, unauffällige Blüten.
-  - ✗ Gräser brauchen keine Befruchtung für ihre Samen. – Auch bei Gräsern entsteht ein Samen erst nach der Befruchtung.
-  - ✗ Der Tau trägt den Pollen von Halm zu Halm. – Beim Gras sorgt der Wind für die Bestäubung.
-- Lösung: Der Wind trägt den Pollen von Blüte zu Blüte.
-- Erklärung: Wer den Wind nutzt, braucht keine bunte Blüte.
-- Link: [../?via=tutor#gras-ohne-insekten](../?via=tutor#gras-ohne-insekten)
+  - ✓ Durch den Wind, denn ohne Farbe und Duft lockt sie keine Insekten an, und die großen Narben fangen Pollen aus der Luft. – Klein, grün, ohne Duft, hängende Staubbeutel und große federige Narben sind Merkmale der Windblüte.
+  - ✗ Durch Bienen, denn grüne Blüten sehen Bienen am besten. – Bienen suchen bunte, duftende Blüten mit Nektar. Grün ohne Duft lockt sie kaum an.
+  - ✗ Durch Schmetterlinge, denn die fliegen im März schon überall. – Im März fliegen kaum Schmetterlinge. Außerdem fehlt der Blüte der Nektar.
+  - ✗ Ohne Hilfe, denn die Blüte braucht keine Bestäubung. – Eine Blüte muss bestäubt werden, damit Samen entstehen können.
+- Lösung: Durch den Wind, denn ohne Farbe und Duft lockt sie keine Insekten an, und die großen Narben fangen Pollen aus der Luft.
+- Erklärung: Vom Bau lässt sich auf die Bestäubungsart schließen. Merkmale der Windblüte gehören zusammen.
+- Link: [../?via=tutor#unbekannte-bluete](../?via=tutor#unbekannte-bluete)
 
 ### Aufgabe netz-ueber-zweig
 

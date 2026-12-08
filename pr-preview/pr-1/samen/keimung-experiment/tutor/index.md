@@ -63,11 +63,11 @@ Anfangs lebt der Keimling von den Reservestoffen im Samen, das sind Vorräte, di
 Der Samen, sein Bau und warum er so gebaut ist:
 - Teil | Bau, Aufgabe und Grund
 - Samenschale | Hart und dicht. Weil sie den Samen umhüllt, schützt sie den Keimling vor Austrocknen und Verletzung, bis die Zeit zum Keimen da ist.
-- Keimling und Vorrat | Der Keimling ist klein, daneben liegt ein Vorrat. Weil er noch keine Blätter hat, die Nahrung herstellen, lebt er vom Vorrat, bis seine Blätter da sind.
+- Keimling und Vorrat | Der Keimling ist klein, sein Vorrat liegt im Samen, bei der Bohne in den dicken Keimblättern. Weil er noch keine Blätter hat, die Nahrung herstellen, lebt er vom Vorrat, bis seine Blätter da sind.
 - Keimwurzel | Sie bricht zuerst durch die Schale. Weil sie nach unten wächst, verankert sie den Keimling und nimmt gleich Wasser auf.
 - Keimspross mit Keimblättern | Er wächst danach nach oben. Weil er zum Licht wächst, können die ersten Blätter bald Nahrung herstellen.
 
-Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Samen packt für die Reise Essen ein. Er passt nicht, weil der Keimling den Vorrat selbst nutzt.
+Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt.
 
 #### Die vier Schritte eines Versuchs
 
@@ -134,7 +134,7 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Best
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Wurzel verankert den Keimling und nimmt Wasser auf, das er zum Wachsen braucht. – Ohne Wasser und festen Halt kann der Keimspross nicht wachsen.
   - ✗ Die Wurzel stellt als Erstes Traubenzucker für den Keimling her. – Zucker stellen Blätter mit Licht her. Anfangs lebt der Keimling vom Vorrat.
-  - ✗ Die Blätter brauchen noch keine Erde, deshalb kommen sie später. – Blätter brauchen kein Wasser aus der Erde, sondern Wasser, das die Wurzel aufnimmt.
+  - ✗ Die Blätter brauchen noch keine Erde, deshalb kommen sie später. – Die Blätter bekommen ihr Wasser über die Wurzel. Ohne Wurzel fehlt es ihnen.
 - Lösung: Die Wurzel verankert den Keimling und nimmt Wasser auf, das er zum Wachsen braucht.
 - Erklärung: Zuerst Halt und Wasser, dann der Spross ins Licht. Der Bau der Keimung folgt der Aufgabe.
 - Link: [../?via=tutor#keimwurzel-zuerst](../?via=tutor#keimwurzel-zuerst)
@@ -167,7 +167,7 @@ Nr. | Aufgabe | Lösung | F1 | F2 | F3 | F4
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nichts Sicheres, denn Wasser und Licht waren zugleich anders. – Es kann an der Trockenheit oder am Licht liegen. Darum ändert man nur einen Faktor.
   - ✗ Kressesamen brauchen Licht zum Keimen. – Das folgt nicht. Schale 2 war auch trocken.
-  - ✗ Kressesamen brauchen kein Wasser. – Das ist falsch, denn in der trockenen Schale ist ja nichts gekeimt.
+  - ✗ Kressesamen brauchen kein Wasser. – Das Wasser spielt vermutlich eine Rolle. Aber aus diesem Versuch kann man das nicht sicher folgern, weil auch das Licht anders war.
 - Lösung: Nichts Sicheres, denn Wasser und Licht waren zugleich anders.
 - Erklärung: Bei einem Versuch ist genau ein Faktor die Variable. Nur dann kann man ein Ergebnis auf ihn zurückführen.
 - Link: [../?via=tutor#warum-nur-einen](../?via=tutor#warum-nur-einen)
