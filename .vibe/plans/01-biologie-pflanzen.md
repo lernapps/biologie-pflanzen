@@ -39,6 +39,7 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
 - Nur Deutsch, keine Sprachausgabe (Regeln 2).
 - Lizenz: Code MIT, Inhalte CC BY-SA 4.0, Oliver Jägle (Regeln 2).
 - Kein `scope`: keine `open-task`, kein Material des Auftraggebers; optional laut structure.md.
+- Zeichnungen (Nachtrag 3): Vorlage geprüft: `Mature flower diagram.svg` (Commons, gemeinfrei, LadyofHats): gute Zeichnung, aber die englische Beschriftung ist Teil des Bildes, sie zeigt für Klasse 5-6 zu viele Teile (Perianth, Konnektiv, Mikrosporangium, Nektarium) in einem Bild, und die Teile sind in Vergrößerungen ausgelagert. Meine eigene Zeichnung `blueten-laengsschnitt.svg` zeigt nur die acht Begriffe der Seite und trägt Marker an den Teilen. Für `pollenschlauch.svg`, `pflanze-organe.svg` und `erdbeere-auslaeufer.svg` habe ich nur kurz nach Vorlagen gesucht (Commons-Suche lieferte Buchscans und Fotos), keine passende gefunden; ungeprüft bleibt eine gründlichere Suche in BHL und Servier. Das 3D-Modell der Blüte entsteht neu (Fable), weil ich kein freies Modell mit benannten Teilen gefunden habe (Suche ohne Anmeldung auf NIH 3D, Smithsonian, Sketchfab nicht möglich; ungeprüft).
 - Musterseite ist `bluete-und-bestaeubung` (Orchestrator, Checkpoint Plan), nicht `pflanzenorgane`; der Plan-Task "Musterseite Pflanzenorgane" wird dafür umgebaut.
 
 
