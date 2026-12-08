@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -169,8 +169,9 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja zum Plan. Kresse-Töpfchen als roter Faden gut. Musterseite = bluete-und-bestaeubung (Foto, Schema, labelled-figure, Lebenskreis-Station, Vergleich Wind/Insekt); 3D später, nicht in der Musterseite. Steckbrief-Vergleichstabelle: eingebauter table-Block, Zeilen = Merkmale, Spalten = Arten/Fälle, erste Spalte Kopf, Symbole nur zusätzlich zu Wörtern; Form mit der Musterseite melden. Fotos Springkraut, Brutblatt, Erdbeer-Ausläufer: mit eigenem User-Agent und Pausen weitersuchen.
 
 ### Content method
 
