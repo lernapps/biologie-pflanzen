@@ -100,7 +100,7 @@ blocks:
           - text: Eine Erdbeere bildet einen Ausläufer mit einer Tochterpflanze.
             correct: true
             info: Der Ausläufer ist ein Stück der Mutterpflanze. Die Tochterpflanze entsteht ohne Blüte und ohne Samen.
-          - text: Ein Löwenzahn bildet Samen mit Schirmchen.
+          - text: Eine Sonnenblume bildet Samen im Blütenkopf.
             correct: false
             info: Der Samen entsteht nach Bestäubung und Befruchtung. Das ist geschlechtliche Fortpflanzung.
           - text: Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab.
@@ -109,21 +109,21 @@ blocks:
           - text: Ein Apfelbaum bildet Früchte mit Kernen.
             correct: false
             info: Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
-        explanation: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Samen gehören immer zum Weg mit Blüte.
+        explanation: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Bei Sonnenblume und Apfel entstehen Samen nach der Befruchtung.
       - type: single-choice
-        id: auslaeufer-ohne-insekten
-        text: Eine Gärtnerin deckt Erdbeerpflanzen mit einem feinen Netz ab. Keine Insekten kommen an die Blüten. Was geschieht?
+        id: auslaeufer-ohne-bluete
+        text: Eine Gärtnerin schneidet von ihren Erdbeerpflanzen alle Blüten ab. Die Ausläufer lässt sie wachsen. Bilden sich Tochterpflanzen?
         options:
-          - text: Es entstehen kaum Erdbeeren, aber die Ausläufer bilden weiter Tochterpflanzen.
+          - text: Ja, denn Ausläufer wachsen ohne Blüte.
             correct: true
-            info: Früchte brauchen Bestäubung und Befruchtung. Ausläufer wachsen ohne Blüte, also ohne Insekten.
-          - text: Es entstehen weder Erdbeeren noch Tochterpflanzen.
+            info: Ein Ausläufer ist ein Trieb. Er braucht keine Blüte und keinen Samen.
+          - text: Nein, ohne Blüten hat die Pflanze keine Kraft für Tochterpflanzen.
             correct: false
-            info: Tochterpflanzen am Ausläufer brauchen keine Insekten.
-          - text: Die Erdbeeren wachsen wie sonst, die Insekten sind dafür nicht nötig.
+            info: Blüten und Ausläufer sind zwei getrennte Wege der Vermehrung.
+          - text: Nein, Tochterpflanzen wachsen aus Samen, und Samen brauchen Blüten.
             correct: false
-            info: Ohne Bestäubung bleiben die Früchte meistens aus.
-        explanation: Mit Blüte entstehen Früchte, ohne Blüte entstehen Tochterpflanzen.
+            info: Tochterpflanzen am Ausläufer sind Teile der Mutterpflanze, keine Samenpflanzen.
+        explanation: Mit Blüte entstehen Früchte, ohne Blüte Tochterpflanzen am Ausläufer.
       - type: single-choice
         id: steckling-geranie
         text: Eine Gärtnerin schneidet von ihrer rot blühenden Geranie zwei Triebe ab und stellt sie in Wasser. Beide bilden Wurzeln und blühen später auch rot. Warum, und was wäre mit Samen?
@@ -143,11 +143,11 @@ blocks:
         id: auslaeufer-schritte
         text: "Bringe die Schritte in die richtige Reihenfolge: So entsteht eine Tochterpflanze am Ausläufer."
         items:
-          - Die Mutterpflanze bildet einen langen Ausläufer.
+          - Die Mutterpflanze treibt einen langen Ausläufer.
           - Der Ausläufer wächst über den Boden.
-          - An einer Stelle wachsen Wurzeln in die Erde.
-          - Eine Tochterpflanze wächst heran.
-        explanation: Der Ausläufer wächst zuerst, dann bilden sich an einer Stelle Wurzeln, und erst danach wächst die Tochterpflanze.
+          - Seine Spitze berührt die Erde.
+          - Dort wachsen Wurzeln, und eine Tochterpflanze wächst heran.
+        explanation: Der Ausläufer wächst erst und berührt dann den Boden. Dort bildet er Wurzeln und die Tochterpflanze.
   - type: section
     id: rueckblick
     title: Das hast du geschafft

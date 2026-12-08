@@ -110,7 +110,7 @@ blocks:
         options:
           - text: Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss.
             correct: true
-            info: Die Haare fangen den Wind wie ein Schirm. Ohne sie ist die Frucht ein schweres Korn.
+            info: Die Haare fangen den Wind wie ein Schirm. Ohne sie fällt die Frucht schnell zu Boden.
           - text: Sie fliegt noch weiter, weil sie jetzt leichter ist.
             correct: false
             info: Ohne Haare fehlt die Fläche, die den Fall bremst.

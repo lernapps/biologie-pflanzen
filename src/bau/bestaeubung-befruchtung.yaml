@@ -28,7 +28,7 @@ blocks:
             info: Äpfel entstehen nur aus bestäubten und befruchteten Blüten.
           - text: Äpfel ohne Kerne, weil der Pollen fehlt.
             correct: false
-            info: Ohne Befruchtung wächst keine Frucht heran.
+            info: Ohne Befruchtung wächst meist keine Frucht heran.
         explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung meist keine Frucht.
   - type: section
     id: erklaerung
@@ -99,18 +99,18 @@ blocks:
         explanation: Die Bestäubung endet auf der Narbe. Die Befruchtung kommt erst am Ende.
       - type: single-choice
         id: pollen-ohne-samen
-        text: Auf der Narbe einer Blüte liegen Pollenkörner. Nach Wochen ist trotzdem kein Samen gewachsen. Was kann geschehen sein?
+        text: Jemand streicht Tulpenpollen auf die Narbe einer Kirschblüte. Es entsteht kein Samen. Was erklärt das am besten?
         options:
-          - text: Es war eine Bestäubung, aber der Pollenschlauch ist nicht bis zur Eizelle gewachsen. Es gab keine Befruchtung.
+          - text: Es gab eine Bestäubung, aber der Pollenschlauch wächst nicht bis zur Eizelle. Pollen anderer Pflanzenarten befruchten nicht.
             correct: true
-            info: Bestäubung heißt nur, dass der Pollen auf der Narbe liegt. Befruchtung ist erst die Verschmelzung.
-          - text: Es gab eine Befruchtung, nur die Bestäubung hat gefehlt.
+            info: Der Pollen liegt auf der Narbe, die Bestäubung ist also geschehen. Zur Befruchtung kommt es nicht.
+          - text: Es gab keine Bestäubung, weil Tulpenpollen nicht auf der Narbe haften bleibt.
             correct: false
-            info: Die Bestäubung kommt zuerst. Ohne sie gibt es keinen Schlauch.
-          - text: Beides ist geschehen, der Samen braucht nur noch ein paar Tage.
+            info: Auch fremder Pollen kann auf der Narbe haften. Das nennt man Bestäubung.
+          - text: Die Kirschblüte hatte keine Eizelle.
             correct: false
-            info: Nach Wochen wäre schon etwas gewachsen. Die Befruchtung ist vermutlich ausgeblieben.
-        explanation: Bestäubung und Befruchtung sind zwei Schritte nacheinander, und der zweite kann ausbleiben.
+            info: Die Eizelle liegt in der Samenanlage. Sie ist da, wird aber nicht befruchtet.
+        explanation: Bestäubung ist noch keine Befruchtung. Der Pollen muss zur gleichen Art gehören.
       - type: single-choice
         id: imker-apfelgarten
         text: Ein Imker stellt im Frühjahr Bienenstöcke an einen Apfelgarten. Im Herbst hängen dort viel mehr Äpfel an den Bäumen als im Vorjahr. Wie lässt sich das erklären?
@@ -128,20 +128,6 @@ blocks:
             correct: false
             info: Pollen gehört auf die Narbe einer Blüte, nicht in den Boden.
         explanation: Ohne Bestäubung keine Befruchtung, ohne Befruchtung keine Frucht.
-      - type: single-choice
-        id: hasel-bestaeubung
-        text: Der Haselstrauch hat unauffällige Blüten ohne Nektar. Wie werden sie bestäubt?
-        options:
-          - text: Durch den Wind
-            correct: true
-            info: Die Kätzchen schütteln viel trockenen, leichten Pollen in die Luft. Im Frühjahr fliegen noch kaum Insekten.
-          - text: Durch Bienen
-            correct: false
-            info: Bienen holen zwar Pollen von den Kätzchen. Bestäubt wird die Hasel aber vom Wind.
-          - text: Durch Schmetterlinge
-            correct: false
-            info: Schmetterlinge suchen Nektar, und der fehlt der Hasel.
-        explanation: Wer keine Insekten anlockt, braucht viel leichten Pollen. Das ist eine Windblüte.
       - type: single-choice
         id: gras-ohne-insekten
         text: Auf einer Wiese gibt es kaum Insekten, trotzdem tragen die Gräser Samen. Wie ist das möglich?

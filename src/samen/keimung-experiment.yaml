@@ -40,7 +40,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein Samenkorn ist trocken und ruht. Bei **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
+              Ein Samenkorn ist trocken und ruht. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
               **Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern.
               Anfangs lebt der Keimling von den Reservestoffen im Samen.
           - type: definition
@@ -107,7 +107,7 @@ blocks:
             - Beide Schalen sind gleich eingestellt. So gibt es nichts zu vergleichen. Eine Schale muss anders sein.
             - "Du hast mehrere Faktoren verändert: {geaendert}. Dann weißt du nicht, welcher gewirkt hat. Ändere nur einen."
             - "Du hast {geaendert} verändert, gefragt war aber {gefragt}. Verändere genau den Faktor aus der Aufgabe."
-            - "Du hast nur {gefragt} verändert, das ist gut. Aber {geaendert} steht in einer Schale auf schlecht. Dann keimt nichts, egal was du änderst. Stelle alles andere auf gute Bedingungen."
+            - "Du hast nur {gefragt} verändert, das ist gut. Aber in einer Schale ist es trocken ({geaendert}). Ohne Wasser keimt nichts. Stelle beide Schalen feucht."
         examples:
           accepted:
             - { answer: { a: [0, 0, 0], b: [1, 0, 0] }, seed: 1 }
@@ -117,17 +117,17 @@ blocks:
             - { answer: { a: [0, 0, 0], b: [0, 0, 0] }, seed: 1 }
             - { answer: { a: [0, 0, 0], b: [1, 1, 0] }, seed: 1 }
             - { answer: { a: [0, 0, 0], b: [0, 1, 0] }, seed: 1 }
-            - { answer: { a: [0, 1, 0], b: [1, 1, 0] }, seed: 1 }
+            - { answer: { a: [1, 0, 0], b: [1, 1, 0] }, seed: 2 }
       - type: single-choice
         id: warum-nur-einen
         text: Ein Kind stellt Schale 1 feucht aufs helle Fensterbrett. Schale 2 stellt es trocken in den dunklen Keller. In Schale 2 keimt nichts. Was kann das Kind daraus sicher schließen?
         options:
           - text: Nichts Sicheres, denn Wasser und Licht waren zugleich anders.
             correct: true
-            info: Es kann an der Trockenheit liegen, am fehlenden Licht oder an beidem. Darum ändert man nur einen Faktor.
+            info: Es kann an der Trockenheit oder am Licht liegen. Darum ändert man nur einen Faktor.
           - text: Kressesamen brauchen Licht zum Keimen.
             correct: false
-            info: Das folgt aus diesem Versuch nicht. Schale 2 war auch trocken, und ohne Wasser keimt kein Samen.
+            info: Das folgt nicht. Schale 2 war auch trocken.
           - text: Kressesamen brauchen kein Wasser.
             correct: false
             info: Das ist falsch, denn in der trockenen Schale ist ja nichts gekeimt.
@@ -150,22 +150,40 @@ blocks:
         options:
           - text: Das Licht war in beiden Schalen gleich, über Licht sagt der Versuch nichts.
             correct: true
-            info: Nur eine Bedingung wurde geändert, das Wasser. Auf sie gilt das Ergebnis, auf das Licht nicht.
+            info: Nur das Wasser wurde geändert. Nur für das Wasser gilt das Ergebnis.
           - text: Es sind zu wenige Samen, mit 20 Samen kann man nichts sagen.
             correct: false
             info: "Der Unterschied ist groß: 18 gegen 0."
           - text: Nichts, denn die Samen keimten ja im Hellen.
             correct: false
-            info: Sie keimten nur in der feuchten Schale. In der trockenen war es ebenso hell, und es keimte nichts.
+            info: Es keimte nur in der feuchten Schale, obwohl es in beiden gleich hell war.
           - text: Kressesamen brauchen gar kein Licht, das weiß man sicher.
             correct: false
-            info: Das zeigt dieser Versuch nicht. Ob Licht nötig ist, würde ein Versuch zeigen, in dem nur das Licht verschieden ist.
-        explanation: Aus einem Versuch folgt nur etwas über die Variable. Für das Licht bräuchte man einen neuen Versuch.
-      - type: true-false
+            info: Das zeigt dieser Versuch nicht. Dafür bräuchte man einen Versuch nur mit Licht.
+        explanation: Aus einem Versuch folgt nur etwas über die Variable.
+      - type: single-choice
         id: erde-noetig
-        text: "Ein Samen braucht Erde, sonst kann er nicht keimen."
-        answer: false
-        explanation: Bei der Kresse und vielen anderen Samen reichen Wasser, Wärme und Luft zum Keimen. Der Samen hat Reservestoffe für den Start. Erde braucht die Pflanze erst später zum Weiterwachsen.
+        text: Ein Kind keimt je 20 Kressesamen in drei Schalen. Alles ist gleich, nur das Material ist verschieden. Was zeigt der Versuch über Erde?
+        material:
+          - type: table
+            caption: Beispielwerte nach fünf Tagen (erfunden)
+            header: ["Material", "Gekeimte Samen von 20"]
+            rowHeaders: true
+            rows:
+              - ["Feuchte Watte", "18"]
+              - ["Feuchte Blumenerde", "18"]
+              - ["Feuchter Sand", "17"]
+        options:
+          - text: Kressesamen brauchen zum Keimen keine Erde, in Watte keimen fast so viele.
+            correct: true
+            info: In allen drei Schalen keimen fast gleich viele Samen.
+          - text: Erde ist besser, denn dort sind am meisten Samen gekeimt.
+            correct: false
+            info: 18 von 20 in Erde und in Watte ist praktisch dasselbe.
+          - text: Sand ist schlecht, weil dort weniger Samen keimten.
+            correct: false
+            info: 17 statt 18 ist kein deutlicher Unterschied.
+        explanation: Samen brauchen zum Keimen Wasser, Wärme und Luft, nicht unbedingt Erde.
       # ordering+ (Keimstadien: Bilder und Ziehen, sobald der neue Block da ist)
       - type: ordering
         id: keimstadien

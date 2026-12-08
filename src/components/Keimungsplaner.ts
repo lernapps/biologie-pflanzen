@@ -42,26 +42,28 @@ export function unterschiede(answer: Answer): number[] {
   return result;
 }
 
+/** The factor whose second setting (dry) stops every germination: water, the first factor. */
+const WATER = 0;
+
 /**
- * The factors, other than the one asked about, that stand at the bad setting (the second one, for example dry) in a
- * dish: nothing germinates there, whatever the learner changes. Setting 0 of every factor is the good condition.
+ * The factors, other than the one asked about, that make the experiment worthless: dry seeds do not germinate in any
+ * dish, whatever else changes. Dark and cool are no such condition: cress germinates in the dark and in the cool too,
+ * only slower, so a plan with both dishes dark is a valid experiment.
  */
 export function schlechte(task: Task, answer: Answer): number[] {
-  const result: number[] = [];
-  for (let i = 0; i < FACTORS; i++) if (i !== task.gefragt && (answer.a[i] === 1 || answer.b[i] === 1)) result.push(i);
-  return result;
+  return task.gefragt !== WATER && (answer.a[WATER] === 1 || answer.b[WATER] === 1) ? [WATER] : [];
 }
 
 /**
- * Whether the two dishes differ in exactly the factor asked about, and every other factor stays at the good setting
- * in both: otherwise nothing germinates and the experiment shows nothing.
+ * Whether the two dishes differ in exactly the factor asked about and the seeds are not dry in both dishes (unless the
+ * question is about water): otherwise nothing germinates and the experiment shows nothing.
  */
 export function check(task: Task, answer: Answer): boolean {
   const diff = unterschiede(answer);
   return diff.length === 1 && diff[0] === task.gefragt && schlechte(task, answer).length === 0;
 }
 
-/** A right answer: dish A in the good conditions, dish B with the asked factor changed (swapped dishes are right too). */
+/** A right answer: dish A in the usual conditions, dish B with the asked factor changed (swapped dishes are right too). */
 export function solution(task: Task): Answer {
   const b = [0, 0, 0];
   b[task.gefragt] = 1;
@@ -82,11 +84,10 @@ export function mistakes(task: Task, _props?: Props): (Answer | undefined)[] {
   two[other] = 1;
   const another = [0, 0, 0];
   another[third] = 1;
-  const dry = [0, 0, 0];
-  dry[other] = 1;
-  const bothBad = { a: [...dry], b: [...dry] };
-  bothBad.b[task.gefragt] = 1;
-  return [wrong(task), { a: [0, 0, 0], b: two }, { a: [0, 0, 0], b: another }, bothBad];
+  // both dishes dry, only the asked factor changed: possible only when the question is not about water
+  const dry = task.gefragt === WATER ? undefined : { a: [1, 0, 0], b: [1, 0, 0] };
+  if (dry) dry.b[task.gefragt] = 1;
+  return [wrong(task), { a: [0, 0, 0], b: two }, { a: [0, 0, 0], b: another }, dry];
 }
 
 const join = (names: string[]): string => names.join(", ");
@@ -139,14 +140,14 @@ export function params(task: Task, props: Props, _lang: string): Record<string, 
 
 /** What the exercise is, for a tutor. */
 export const about = {
-  task: "Das Kind plant einen Keimungsversuch mit zwei Schalen. Die Aufgabe nennt einen Faktor: Wasser, Licht oder Temperatur. Für jede Schale wählt das Kind je Faktor eine der beiden Einstellungen (die erste ist die gute: feucht, hell, warm) und drückt „Prüfen“.",
+  task: "Das Kind plant einen Keimungsversuch mit zwei Schalen. Die Aufgabe nennt einen Faktor: Wasser, Licht oder Temperatur. Für jede Schale wählt das Kind je Faktor eine der beiden Einstellungen (feucht, hell und warm sind die jeweils erste) und drückt „Prüfen“.",
   answer: "Die Einstellungen der beiden Schalen: je Faktor eine von zwei.",
   correct:
-    "Richtig, wenn sich die beiden Schalen in genau dem gefragten Faktor unterscheiden, in keinem anderen, und alle anderen Faktoren in beiden Schalen auf der guten Einstellung stehen.",
+    "Richtig, wenn sich die beiden Schalen in genau dem gefragten Faktor unterscheiden, in keinem anderen, und (außer bei der Frage nach dem Wasser) nicht beide Schalen trocken sind.",
   mistakes: [
     "Beide Schalen gleich eingestellt: es gibt keine Variable und keinen Vergleich.",
     "Zwei Faktoren geändert, darunter der gefragte: man weiß nicht, welcher wirkt.",
     "Nur einen anderen als den gefragten Faktor geändert.",
-    "Den gefragten Faktor allein geändert, aber einen anderen Faktor in beiden Schalen auf schlechte Bedingungen gestellt (zum Beispiel trocken): dann keimt nichts, egal was man ändert.",
+    "Den gefragten Faktor allein geändert, aber beide Schalen trocken gelassen: dann keimt nichts, egal was man ändert (nur bei Licht und Temperatur möglich).",
   ],
 };
