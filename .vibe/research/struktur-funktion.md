@@ -75,3 +75,14 @@ Lücken: Der Einstieg fragte vorher `suesse-erdbeere` ab; die Frage steht jetzt 
 | Wasser, Wärme, Luft | – | Voraussetzung der Keimung | Wasser weckt und lässt aufquellen, Kälte macht alles langsam, Luft zum Atmen | Text „Was bei der Keimung passiert“ | `vermutung-keimung`, Planer, `warum-nur-einen`, `ergebnis-auswerten` |
 
 Lücken: Der Einstieg fragte vorher `vermutung-keimung` ab; die Frage steht jetzt in den Übungen. Offen: Zur Samenschale gibt es keine eigene Übung.
+
+## Nach der Fachprüfung (Runde 3) zusätzlich geschlossen
+
+- Keimung: Vorrat liegt im Samen (bei der Bohne in den Keimblättern), nicht „daneben“; Vergleich mit dem Proviantpaket hat jetzt eine richtige Grenze.
+- Pflanzenorgane: „Fortpflanzung“ und „Samen“ bei der Blüte erklärt; der Zucker fließt dorthin, wo er gebraucht wird; Sonnensegel-Vergleich mit Grenze.
+- Blüte: Befruchtung und Bestäubung schon im ersten Absatz genannt; Fruchtknoten im Bild aufgeschnitten, im Text geschlossen, so gesagt; Kelchblatt- und Samenanlagen-Grund ergänzt.
+- Bestäubung: Definition nicht mehr auf dieselbe Art verengt; Pollenkorn, Narbe der Insektenblüte, hängende Kätzchen, Grenzen von Tunnel und Netz ergänzt; neuer Fall `unbekannte-bluete`.
+- Früchte: Haselnuss in der Tabelle; Frucht schützt die Samen wie eine Verpackung.
+- Ungeschlechtlich: Gründe für dünnen Ausläufer, Augen der Knolle, Steckling ohne Zirkelschluss.
+
+Bewusst offen (Prüferfunde, nicht behoben): Quellen für Windkanal-Weiten, Kokosnuss und Seerose, Klette, Hasel, Kartoffel; Einzelwahl-Übungen bleiben teils mit der längsten Antwort richtig; ein Giersch-Fall und eine Daten-Übung zur Fruchtverbreitung fehlen; Keimungsplaner verlangt keine Vorhersage.
