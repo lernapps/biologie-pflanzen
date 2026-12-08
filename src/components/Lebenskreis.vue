@@ -28,6 +28,18 @@ const props = defineProps<{
 }>();
 
 const liste = computed(() => stationen(props.stufe, props.namen));
+// an arrowhead on the circle halfway between station 1 and 2, pointing clockwise
+const pfeil = computed(() => {
+  const winkel = Math.PI / liste.value.length - Math.PI / 2;
+  const x = MITTE + RADIUS * Math.cos(winkel);
+  const y = MITTE + RADIUS * Math.sin(winkel);
+  const tx = -Math.sin(winkel);
+  const ty = Math.cos(winkel);
+  const nx = Math.cos(winkel);
+  const ny = Math.sin(winkel);
+  const punkt = (a: number, b: number) => `${(x + a * tx + b * nx).toFixed(2)} ${(y + a * ty + b * ny).toFixed(2)}`;
+  return `M ${punkt(-6, 5)} L ${punkt(4, 0)} L ${punkt(-6, -5)} Z`;
+});
 // the shortcut: a curve from the first to the last station, bent through the middle
 const sehne = computed(() => {
   const erste = liste.value[0];
@@ -47,7 +59,10 @@ const sehne = computed(() => {
         <circle :cx="s.x" :cy="s.y" :r="s.zustand === 'neu' ? 14 : 11" />
         <path v-if="s.zustand === 'erreicht'" :d="`M ${s.x - 5} ${s.y} l 3.5 4 l 7 -8`" class="lebenskreis-haken" />
         <circle v-if="s.zustand === 'neu'" :cx="s.x" :cy="s.y" r="5" class="lebenskreis-punkt" />
+        <text :x="s.x" :y="s.y - 17" class="lebenskreis-nummer" text-anchor="middle">{{ s.nummer }}</text>
       </g>
+      <!-- the direction: an arrowhead on the ring, clockwise, between the first and the second station -->
+      <path :d="pfeil" class="lebenskreis-pfeil" />
     </svg>
     <ol class="lebenskreis-liste">
       <li v-for="s in liste" :key="s.nummer" :class="`lebenskreis-${s.zustand}`">
@@ -117,6 +132,17 @@ const sehne = computed(() => {
   fill: var(--page-surface);
   stroke: var(--page-muted);
   stroke-dasharray: 2 2;
+}
+
+.lebenskreis-pfeil {
+  fill: var(--page-text);
+}
+
+.lebenskreis-nummer {
+  fill: var(--page-text);
+  font-size: 10px;
+  font-weight: 700;
+  stroke: none;
 }
 
 .lebenskreis-haken {

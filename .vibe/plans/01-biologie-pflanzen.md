@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 1
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 1, usable-at-360px: 1 }
+failedChecks: { checks-pass: 2, usable-at-360px: 1 }
 ---
 
 # Plan: biologie-pflanzen, first version
@@ -87,6 +87,10 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
 
 
 **Nachtrag 2 der Regeln (Klexikon):** Klexikon/MiniKlexikon (CC BY-SA 4.0) als Quelle für Fakten, Sprachniveau und Bilder; eigene Sätze schreiben, übernommene Sätze mit Artikel, Link, Lizenz nachweisen; Bildlizenz je Dateiseite (Commons). Gelesen (Anfang, nicht vollständig): https://klexikon.zum.de/wiki/Blüte, /Samen, /Frucht, /Pflanze (Artikel Bestäubung, Keimung, Ausläufer gibt es dort nicht: 404). Bildhinweise aus dem Klexikon, Lizenz noch auf der Dateiseite zu prüfen (Commons antwortete beim Prüfen nicht): Datei:Bluete-Schema.svg (Blütenschema, passt für das Legebild), Datei:Grains of pollen on a pumpkin flower stamen (37554663041).jpg, Datei:Acer pseudoplatanus5 ies.jpg (Ahorn), Datei:Capsicum0.jpg (aufgeschnittene Paprika mit Samen), Datei:Weizenkorn.png (Samenbau), Datei:Prunus avium subsp. duracina Blüten 20150423 03.JPG (Kirschblüte).
+
+
+**Lernenden-Prüfung der Musterseite (Klasse 5-6, Agent), behoben:** Einstieg erklärt Pollen nicht mehr durch die Antwort selbst; Wörter beim ersten Vorkommen erklärt (Fortpflanzung, weiblich/männlich, Knospe, Kätzchen, Pflanzenart statt „Art“, „der Länge nach“); Legende nennt „Teil des Staubblatts/Fruchtblatts“; Pollenschlauch-Bild: Pollenkorn und Pollenzelle benannt; Tabelle gekürzt (360 px); Hasel-Aufgabe ohne Foto, ohne Jahreszeit-Begründung; Lebenskreis mit Nummern und Pfeil; Station „Bestäubung und Befruchtung“.
+**Funde für den Orchestrator (Plattform, nicht von mir behoben):** (1) `matching` und `ordering` geben nur „x von y richtig“, keinen eigenen Grund je Fehler; (2) `true-false` zeigt bei falscher Antwort einen Einheitssatz; (3) `ordering` ist heute eine Auswahlliste „Platz 1-5“, kein Ziehen (ordering+); (4) Tabellen werden bei 360 px seitlich abgeschnitten, ohne Hinweis zum Wischen; (5) Lizenzabzeichen deckt unten rechts etwas ab; (6) `chromium.launch()` ohne Pfad scheitert hier (Build 1255 erwartet, 1243 installiert).
 
 **Quellen (nur als Suchtreffer gesehen, nicht vollständig geöffnet, ungeprüft im Detail):** KMK-Bildungsstandards Biologie MSA 2024 (https://www.iqb.hu-berlin.de/bista/subject/2024_06_13WeBiS_.pdf), Karte lernapps.net/apps/map/biologie, Schulmaterial zur Blüte (https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/bluetenstaende-bluete-und), Keimung (https://www.spektrum.de/lexikon/biologie/keimung/35764, https://lehrerfortbildung-bw.de/u_matnatech/bio/gym/bp2004/fb3/5_kenntnis/7_keim/450_keimung_und_wachstum). `.vibe/research-biologie.md` aus lernapps/apps: kein Zugriff in dieser Session (ungeprüft). Fakten übernehme ich, keine Sätze.
 

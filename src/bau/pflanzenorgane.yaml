@@ -51,6 +51,9 @@ blocks:
           - ["Sprossachse", "trägt Blätter und Blüten und leitet Wasser nach oben"]
           - ["Blatt", "stellt mit Licht Traubenzucker her"]
           - ["Blüte", "dient der Fortpflanzung"]
+      - type: definition
+        term: Mineralstoffe
+        explanation: Stoffe im Boden, die die Pflanze in kleinen Mengen zum Wachsen braucht. Sie sind gelöst im Wasser.
       - type: note
         title: Woher bekommt die Pflanze ihre Nahrung?
         blocks:
@@ -107,7 +110,7 @@ blocks:
           namen:
             - Pflanze
             - Blüte
-            - Bestäubung
+            - Bestäubung und Befruchtung
             - Frucht und Samen
             - Verbreitung
             - Keimung
@@ -117,5 +120,5 @@ blocks:
           neu: jetzt neu
           offen: kommt noch
         nojs: |
-          Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung (kommt noch),
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung und Befruchtung (kommt noch),
           4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
