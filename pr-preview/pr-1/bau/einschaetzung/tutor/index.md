@@ -42,7 +42,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Pflanzenorgane“ · Aufgaben A1, A2, A3
-- „Blüte und Bestäubung“ · Aufgaben A4, A5, A6
+- „Der Bau der Blüte“ · Aufgaben A4, A5, A6
+- „Bestäubung und Befruchtung“ · Aufgaben A7, A8, A9
 
 ### Kapitel „Vom Samen zur neuen Pflanze“
 
@@ -53,9 +54,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe wurzel-ab der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe organe-aufgaben der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe zwei-kressepflanzen der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe gaertner-feinwurzeln der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe nahrung-aus-dem-boden der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe blueten-teile-aufgaben der Seite „Blüte und Bestäubung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe weg-des-pollens der Seite „Blüte und Bestäubung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe bestaeubung-oder-befruchtung der Seite „Blüte und Bestäubung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe frucht-woraus der Seite „Der Bau der Blüte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe blueten-teile-aufgaben der Seite „Der Bau der Blüte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe pinsel-bestaeubung der Seite „Der Bau der Blüte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe biene-folgen der Seite „Bestäubung und Befruchtung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe bestaeubung-oder-befruchtung der Seite „Bestäubung und Befruchtung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe imker-apfelgarten der Seite „Bestäubung und Befruchtung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

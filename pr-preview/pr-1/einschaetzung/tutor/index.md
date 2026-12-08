@@ -42,29 +42,33 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Pflanzenorgane“ · Aufgaben A1, A2, A3
-- „Blüte und Bestäubung“ · Aufgaben A4, A5, A6
+- „Der Bau der Blüte“ · Aufgaben A4, A5, A6
+- „Bestäubung und Befruchtung“ · Aufgaben A7, A8, A9
 
 ### Kapitel „Vom Samen zur neuen Pflanze“
 
 - Selbsteinschätzung des Kapitels
-- „Verbreitung von Früchten und Samen“ · Aufgaben A7, A8, A9
-- „Ungeschlechtliche Vermehrung“ · Aufgaben A10, A11, A12
-- „Experiment zur Keimung“ · Aufgaben A13, A14, A15
+- „Verbreitung von Früchten und Samen“ · Aufgaben A10, A11, A12
+- „Ungeschlechtliche Vermehrung“ · Aufgaben A13, A14, A15
+- „Experiment zur Keimung“ · Aufgaben A16, A17, A18
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe wurzel-ab der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe organe-aufgaben der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe zwei-kressepflanzen der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe gaertner-feinwurzeln der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe nahrung-aus-dem-boden der Seite „Pflanzenorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe blueten-teile-aufgaben der Seite „Blüte und Bestäubung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe weg-des-pollens der Seite „Blüte und Bestäubung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe bestaeubung-oder-befruchtung der Seite „Blüte und Bestäubung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe frucht-und-weg der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A8: Aufgabe klette-weg der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A9: Aufgabe aussagen-frucht der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A10: Aufgabe ohne-samen der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A11: Aufgabe auslaeufer-bestaeubung der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A12: Aufgabe kopie-der-mutter der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A13: Aufgabe versuch-planen der Seite „Experiment zur Keimung“
-- A14: Aufgabe warum-nur-einen der Seite „Experiment zur Keimung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A15: Aufgabe ergebnis-auswerten der Seite „Experiment zur Keimung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A4: Aufgabe frucht-woraus der Seite „Der Bau der Blüte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A5: Aufgabe blueten-teile-aufgaben der Seite „Der Bau der Blüte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe pinsel-bestaeubung der Seite „Der Bau der Blüte“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A7: Aufgabe biene-folgen der Seite „Bestäubung und Befruchtung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe bestaeubung-oder-befruchtung der Seite „Bestäubung und Befruchtung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe imker-apfelgarten der Seite „Bestäubung und Befruchtung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A10: Aufgabe frucht-und-weg der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe klette-weg der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe aussagen-frucht der Seite „Verbreitung von Früchten und Samen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe ohne-samen der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A14: Aufgabe auslaeufer-bestaeubung der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe kopie-der-mutter der Seite „Ungeschlechtliche Vermehrung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A16: Aufgabe versuch-planen der Seite „Experiment zur Keimung“
+- A17: Aufgabe warum-nur-einen der Seite „Experiment zur Keimung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe ergebnis-auswerten der Seite „Experiment zur Keimung“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

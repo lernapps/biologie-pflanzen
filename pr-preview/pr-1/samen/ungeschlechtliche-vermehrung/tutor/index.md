@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=pflaenzchen-am-blatt`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=suesse-erdbeere`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/samen/ungeschlechtliche-vermehrung/?via=tutor#pflaenzchen-am-blatt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/samen/ungeschlechtliche-vermehrung/?via=tutor#suesse-erdbeere`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,11 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Geschlechtliche Fortpflanzung und ungeschlechtliche Vermehrung bei Pflanzen unterscheiden.
 
-### Pflänzchen am Blattrand
+### Die süßeste Erdbeere
 
-Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett. Bildunterschrift: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
-
-- Aufgabe `pflaenzchen-am-blatt` (unten)
+- Aufgabe `suesse-erdbeere` (unten)
 
 ### Mit und ohne Samen
 
@@ -70,6 +68,8 @@ Zwei Wege im Vergleich:
 #### Wege ohne Samen
 
 Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
+
+Bild: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett. Bildunterschrift: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
 
 Bild: Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze. Bildunterschrift: Eine Erdbeerpflanze mit Ausläufer. Beschriftungen: 1 Mutterpflanze, 2 Ausläufer, 3 Tochterpflanze, 4 Wurzeln der Tochterpflanze
 
@@ -98,17 +98,18 @@ Du kannst jetzt zwei Wege unterscheiden. Im Lebenskreis siehst du eine Abkürzun
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Bestäubung und Befruchtung, 4. Frucht und Samen und 5. Verbreitung sind geschafft, 6. Keimung und 7. Neue Pflanze kommen noch. Eine gestrichelte Linie führt als Abkürzung von der Pflanze direkt zur neuen Pflanze: Ein Stück der Pflanze wird ohne Blüte und Samen zur neuen Pflanze.
 
-### Aufgabe pflaenzchen-am-blatt
+### Aufgabe suesse-erdbeere
 
-- Aufgabe: Am Rand dieser Blätter wachsen winzige Pflänzchen. Was stimmt?
+- Aufgabe: Ein Gärtner hat eine Erdbeersorte mit besonders süßen Früchten. Er sät Samen aus diesen Früchten aus. Die neuen Pflanzen tragen Früchte, die mal süß und mal säuerlich schmecken. Wie bekommt er sicher wieder Pflanzen mit denselben süßen Früchten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus ihnen können neue Pflanzen wachsen, auch ohne Blüte. – Die Pflänzchen haben schon Blättchen und können Wurzeln bilden. Fallen sie ab, wachsen sie zu neuen Pflanzen.
-  - ✗ Es sind Samen, die aus einer Blüte entstanden sind. – Samen sind keine Pflänzchen mit Blättern. Und an diesen Blättern gibt es keine Blüte.
-  - ✗ Es sind Pilze, die dem Blatt schaden. – Pilze haben keine grünen Blättchen. Die Pflänzchen sind Teile der Pflanze selbst.
-- Lösung: Aus ihnen können neue Pflanzen wachsen, auch ohne Blüte.
-- Erklärung: Das Brutblatt vermehrt sich mit diesen Pflänzchen. Dafür braucht es keine Blüte und keinen Pollen.
-- Link: [../?via=tutor#pflaenzchen-am-blatt](../?via=tutor#pflaenzchen-am-blatt)
+  - ✓ Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein. – Tochterpflanzen vom Ausläufer sind wie Kopien der Mutterpflanze. Sie schmecken wie sie.
+  - ✗ Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter. – Aus Samen wachsen Pflanzen, die den Eltern nur ähneln. Süße Früchte sind dabei Glückssache.
+  - ✗ Er sät die Samen in besonders gute Erde. – Die Erde ändert nicht, wie süß die Früchte sind. Das liegt an der Pflanze selbst.
+  - ✗ Er stellt die Pflanzen in die Sonne, dann werden alle süß. – Sonne hilft allen Früchten beim Reifen. Sie macht aber nicht aus einer säuerlichen Sorte eine süße.
+- Lösung: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
+- Erklärung: Wer eine Pflanze genau so haben will, wie sie ist, vermehrt sie ohne Samen, zum Beispiel mit Ausläufern.
+- Link: [../?via=tutor#suesse-erdbeere](../?via=tutor#suesse-erdbeere)
 
 ### Aufgabe ohne-samen
 

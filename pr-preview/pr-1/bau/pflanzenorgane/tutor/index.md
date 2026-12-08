@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=wurzel-ab`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zwei-kressepflanzen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/pflanzenorgane/?via=tutor#wurzel-ab`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/bau/pflanzenorgane/?via=tutor#zwei-kressepflanzen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -41,9 +41,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wurzel, Sprossachse, Blatt und Blüte benennen und ihre Aufgaben erklären.
 
-### Was wäre, wenn die Wurzel fehlt?
+### Zwei Kressepflanzen, eine welkt
 
-- Aufgabe `wurzel-ab` (unten)
+- Aufgabe `zwei-kressepflanzen` (unten)
 
 ### Die Organe einer Blütenpflanze
 
@@ -72,6 +72,8 @@ stellt sie im Blatt selbst her.
 
 - Aufgabe `organe-aufgaben` (unten)
 
+- Aufgabe `gaertner-feinwurzeln` (unten)
+
 - Aufgabe `nahrung-aus-dem-boden` (unten)
 
 ### Das hast du geschafft
@@ -80,17 +82,18 @@ Du kennst jetzt die Organe der Pflanze. Der Lebenskreis beginnt mit der Pflanze.
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung und Befruchtung (kommt noch), 4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
-### Aufgabe wurzel-ab
+### Aufgabe zwei-kressepflanzen
 
-- Aufgabe: Du schneidest bei einer Kressepflanze die Wurzel ab und stellst die Pflanze ins Licht. Was passiert wahrscheinlich?
+- Aufgabe: Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz. Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Pflanze welkt nach kurzer Zeit. – Ohne Wurzel kann die Pflanze kein Wasser mehr aufnehmen. Die Blätter verlieren Wasser und werden schlaff.
-  - ✗ Die Pflanze wächst ganz normal weiter. – Das gelingt nicht. Die Wurzel nimmt das Wasser auf, das die Pflanze zum Leben braucht.
-  - ✗ Die Pflanze bildet sofort Blüten. – Blüten bilden sich nicht schneller. Ohne Wasser sterben die Teile der Pflanze eher ab.
-- Lösung: Die Pflanze welkt nach kurzer Zeit.
-- Erklärung: Die Wurzel gehört zu den Organen der Pflanze. Jedes Organ hat eine Aufgabe, die die Pflanze nicht entbehren kann.
-- Link: [../?via=tutor#wurzel-ab](../?via=tutor#wurzel-ab)
+  - ✓ Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen. – Die Wurzel nimmt Wasser auf. In trockener Erde gibt es keins, darum welken die Blätter.
+  - ✗ Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser. – Die Blätter nehmen kein Wasser aus dem Becher auf. Die Wurzeln nehmen es auf und leiten es nach oben.
+  - ✗ Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen. – Die Blätter holen nichts aus der Erde. Sie hängen über dem Boden, das Wasser kommt über Wurzel und Stängel zu ihnen.
+  - ✗ Keine, denn die Blätter holen sich ihr Wasser aus der Luft. – Die Blätter geben eher Wasser an die Luft ab. Das Wasser, das ihnen fehlt, muss durch die Wurzel kommen.
+- Lösung: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
+- Erklärung: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze, auch wenn der Rest gesund ist.
+- Link: [../?via=tutor#zwei-kressepflanzen](../?via=tutor#zwei-kressepflanzen)
 
 ### Aufgabe organe-benennen
 
@@ -107,6 +110,19 @@ Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Bl�
 - Lösung: Wurzel – nimmt Wasser auf und hält die Pflanze fest; Sprossachse – trägt Blätter und Blüten; Blatt – stellt Traubenzucker her; Blüte – dient der Fortpflanzung
 - Erklärung: Der Bau passt zur Aufgabe. Die Wurzel verzweigt sich im Boden, das Blatt ist flach und fängt viel Licht.
 - Link: [../?via=tutor#organe-aufgaben](../?via=tutor#organe-aufgaben)
+
+### Aufgabe gaertner-feinwurzeln
+
+- Aufgabe: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln nicht abzureißen. Warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die feinen Wurzeln nehmen das Wasser auf, ohne sie kann die Pflanze nicht genug trinken. – Viele feine Wurzeln haben zusammen eine große Oberfläche. Mit ihr nimmt die Pflanze Wasser und Mineralstoffe auf.
+  - ✗ Die feinen Wurzeln halten die Pflanze nur fest, Wasser nimmt sie anders auf. – Festhalten ist nur eine Aufgabe der Wurzel. Die feinen Wurzeln sind die Stellen, an denen das Wasser hineinkommt.
+  - ✗ In den feinen Wurzeln wird der Traubenzucker hergestellt. – Traubenzucker entsteht im Blatt, mit Licht. In der Wurzel gibt es kein Licht.
+  - ✗ Aus den feinen Wurzeln wachsen die Blüten. – Blüten wachsen oben an der Sprossachse, nicht an der Wurzel.
+- Lösung: Die feinen Wurzeln nehmen das Wasser auf, ohne sie kann die Pflanze nicht genug trinken.
+- Erklärung: Die Wurzel nimmt Wasser und Mineralstoffe auf, vor allem mit ihren feinen Verzweigungen. Gehen sie kaputt, kann die Pflanze welken.
+- Link: [../?via=tutor#gaertner-feinwurzeln](../?via=tutor#gaertner-feinwurzeln)
 
 ### Aufgabe nahrung-aus-dem-boden
 

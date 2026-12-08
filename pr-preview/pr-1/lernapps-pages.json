@@ -11,8 +11,15 @@
       ]
     },
     {
-      "path": "bau/bluete-und-bestaeubung/",
-      "title": "Blüte und Bestäubung",
+      "path": "bau/bluete-bau/",
+      "title": "Der Bau der Blüte",
+      "competencies": [
+        "bluete-und-bestaeubung"
+      ]
+    },
+    {
+      "path": "bau/bestaeubung-befruchtung/",
+      "title": "Bestäubung und Befruchtung",
       "competencies": [
         "bluete-und-bestaeubung"
       ]

@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=pusteblume-pusten`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=warum-weit-weg`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/samen/fruechte-und-samen/?via=tutor#pusteblume-pusten`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/samen/fruechte-und-samen/?via=tutor#warum-weit-weg`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -45,7 +45,7 @@ Verstehen, wie Früchte und Samen durch Wind, Wasser und Tiere verbreitet werden
 
 Bild: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund. Bildunterschrift: Eine Pusteblume. Jedes weiße Schirmchen ist eine kleine Frucht.
 
-- Aufgabe `pusteblume-pusten` (unten)
+- Aufgabe `warum-weit-weg` (unten)
 
 ### Wie Früchte und Samen reisen
 
@@ -99,17 +99,18 @@ Du weißt jetzt, wie Früchte und Samen reisen. Im Lebenskreis kommen Frucht und
 
 Interaktiv: Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft), 3. Bestäubung und Befruchtung (geschafft), 4. Frucht und Samen (geschafft), 5. Verbreitung (jetzt neu), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
 
-### Aufgabe pusteblume-pusten
+### Aufgabe warum-weit-weg
 
-- Aufgabe: Du pustest kräftig gegen eine Pusteblume. Was geschieht mit den Schirmchen?
+- Aufgabe: Ein Löwenzahn bildet sehr viele Früchte. Fast alle würden direkt unter der Mutterpflanze auf den Boden fallen, wenn der Wind sie nicht trüge. Warum wäre das für die jungen Pflanzen schlecht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie fliegen ein Stück weit weg. – Die feinen Haare fangen den Wind. Darum schweben die Schirmchen davon.
-  - ✗ Sie fallen sofort senkrecht zu Boden. – Das passiert bei schweren Früchten. Die Schirmchen sind sehr leicht und tragen viel Luft.
-  - ✗ Sie bleiben alle fest sitzen. – Wenn die Frucht reif ist, löst sie sich leicht. Dann reicht ein Windstoß.
-- Lösung: Sie fliegen ein Stück weit weg.
-- Erklärung: Jedes Schirmchen trägt eine Frucht mit einem Samen. Der Wind bringt ihn an einen neuen Ort.
-- Link: [../?via=tutor#pusteblume-pusten](../?via=tutor#pusteblume-pusten)
+  - ✓ Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle. – Viele junge Pflanzen auf einem Fleck wachsen schlecht.
+  - ✗ Aus Früchten, die unter der Mutter liegen, wächst nie etwas. – Doch, einige keimen auch dort. Aber es bleibt eng.
+  - ✗ Die Mutterpflanze würde die jungen Pflanzen auffressen. – Pflanzen fressen nichts. Sie nehmen anderen nur Platz und Licht.
+  - ✗ Die Früchte würden dort sofort verfaulen. – Sie verfaulen nicht schneller. Das Problem ist das Gedränge.
+- Lösung: Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle.
+- Erklärung: Wer weit weg landet, hat mehr Platz und Licht. Darum haben Pflanzen Wege, ihre Früchte zu verteilen.
+- Link: [../?via=tutor#warum-weit-weg](../?via=tutor#warum-weit-weg)
 
 ### Aufgabe windkanal-weitester
 

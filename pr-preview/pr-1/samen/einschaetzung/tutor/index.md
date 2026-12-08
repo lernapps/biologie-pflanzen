@@ -42,7 +42,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Pflanzenorgane“
-- „Blüte und Bestäubung“
+- „Der Bau der Blüte“
+- „Bestäubung und Befruchtung“
 
 ### Kapitel „Vom Samen zur neuen Pflanze“
 
