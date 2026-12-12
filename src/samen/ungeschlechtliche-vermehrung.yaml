@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ungeschlechtliche Vermehrung
+description: "Geschlechtliche Fortpflanzung und ungeschlechtliche Vermehrung bei Pflanzen unterscheiden."
+competencies: [ungeschlechtliche-vermehrung]
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Erdbeerpflanze genau ansehen
+    blocks:
+      - type: text
+        text: |
+          Eine Erdbeerpflanze bildet Blüten und Früchte. Sieh dir die Zeichnung an: Es gibt aber auch einen langen,
+          dünnen Trieb, der über den Boden läuft. Was wächst an ihm, und wo? Das ist neu, und du kannst gleich erklären, wozu es dient.
+      - type: labelled-figure
+        image: images/erdbeere-auslaeufer.svg
+        alt: "Eine Erdbeerpflanze, im Boden aufgeschnitten gezeigt. Links steht die große Mutterpflanze (1) mit dreiteiligen Blättern, einer weißen Blüte und braunen Wurzeln. Von ihr läuft ein langer, dünner, rötlich-brauner Ausläufer (2) über den Boden nach rechts. Am Ausläufer sitzt eine kleine Tochterpflanze (3), die eigene Wurzeln (4) in den Boden geschlagen hat, und weiter rechts eine zweite, noch kleinere Tochterpflanze."
+        caption: Eine Erdbeerpflanze mit Ausläufer.
+        legend: true
+        labels:
+          - { marker: "1", x: 14.8, y: 32.7, text: Mutterpflanze }
+          - { marker: "2", x: 37.1, y: 61.3, text: Ausläufer }
+          - { marker: "3", x: 59, y: 47.7, text: Tochterpflanze }
+          - { marker: "4", x: 58.5, y: 73.3, text: Wurzeln der Tochterpflanze }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Trieb
+        explanation: Ein junger Zweig oder Stängel einer Pflanze, oft mit Blättern.
+      - type: definition
+        term: Tochterpflanze
+        explanation: Eine neue Pflanze, die an der Mutterpflanze entsteht, zum Beispiel am Ausläufer.
+  - type: section
+    id: erklaerung
+    title: Mit und ohne Samen
+    blocks:
+      - type: section
+        id: zwei-wege
+        title: Zwei Wege zu neuen Pflanzen
+        blocks:
+          - type: text
+            text: |
+              Bisher hast du den Weg über die Blüte kennengelernt. Das ist die **geschlechtliche Fortpflanzung**, denn dabei verbinden sich zwei Zellen: männliche Zelle
+              und Eizelle verschmelzen, und es entsteht ein Samen. Die neue Pflanze ähnelt der Pflanze, die den Pollen und die Eizelle geliefert hat, ist aber nicht
+              ganz gleich.
+          - type: text
+            text: |
+              Es geht auch ohne Blüte: Bei der **ungeschlechtlichen Vermehrung** wächst ein Stück der Pflanze zu einer
+              neuen Pflanze. Es gibt keine Bestäubung und keine Befruchtung. Die neue Pflanze ist wie eine Kopie der
+              Mutterpflanze.
+          - type: table
+            caption: Zwei Wege im Vergleich
+            header: ["Merkmal", "Mit Samen", "Ohne Samen"]
+            rowHeaders: true
+            rows:
+              - ["Nötig", "Blüte, Bestäubung, Befruchtung", "ein Stück der Pflanze"]
+              - ["Neue Pflanze", "ähnlich, nicht gleich", "wie eine Kopie"]
+              - [
+                  "Grund",
+                  "Zwei Zellen verbinden sich und mischen ihre Eigenschaften",
+                  "Nur ein Stück wächst weiter, nichts mischt sich",
+                ]
+              - ["Vorteil", "viele verschiedene Pflanzen", "gleiche Eigenschaften, geht schnell"]
+          - type: definition
+            term: Ungeschlechtliche Vermehrung
+            explanation: Ein Teil der Pflanze wächst zu einer neuen Pflanze. Dafür braucht man keine Blüte, keine Bestäubung und keinen Samen.
+      - type: section
+        id: beispiele
+        title: Wege ohne Samen
+        blocks:
+          - type: text
+            text: Viele Pflanzen können beides. Die Erdbeere bildet Blüten und Früchte, aber auch Ausläufer.
+          - type: table
+            caption: Wege ohne Samen, ihr Bau und warum er passt
+            header: ["Weg", "Bau, Aufgabe und Grund"]
+            rowHeaders: true
+            rows:
+              - [
+                  "Ausläufer (Erdbeere)",
+                  "Lang, dünn, wächst über den Boden. Weil er dünn ist, braucht er wenig Material und kann weit wachsen. Weil er am Boden entlangläuft, erreicht er neue Stellen. Dort bildet er Wurzeln, und eine Tochterpflanze wächst. Solange die Verbindung besteht, bekommt sie Wasser und Nahrung von der Mutter.",
+                ]
+              - [
+                  "Knolle (Kartoffel)",
+                  "Ein dicker Teil im Boden, voll mit Vorrat, mit Augen (kleine Knospen). Weil sie Vorrat enthält, kann aus einem ihrer Augen ein neuer Trieb wachsen, auch ohne Blätter.",
+                ]
+              - [
+                  "Brutblatt (Kalanchoe)",
+                  "Winzige Pflänzchen am Blattrand mit eigenen Blättchen. Weil sie schon fertig gebaut sind, wachsen sie an, wenn sie abfallen.",
+                ]
+              - [
+                  "Steckling (Geranie, Weide)",
+                  "Ein abgeschnittener Trieb. Weil er Wasser und Vorrat enthält, kann er an der Schnittstelle neue Wurzeln bilden, bis er selbst Wasser aufnimmt. Dann wächst er zu einer neuen Pflanze.",
+                ]
+          - type: figure
+            image: images/brutblatt-kalanchoe.jpg
+            alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
+            caption: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
+            source: https://commons.wikimedia.org/wiki/File:Vivipary_in_Kalanchoe_daigremontiana.jpg
+            author: Gmihail
+            licence: CC-BY-SA-3.0
+          - type: definition
+            term: Knolle
+            explanation: Ein dicker Teil im Boden, in dem die Pflanze Vorräte speichert, zum Beispiel die Kartoffel. Aus den Augen wachsen neue Triebe.
+          - type: definition
+            term: Steckling
+            explanation: Ein abgeschnittener Trieb, der Wurzeln bildet und zu einer neuen Pflanze wird.
+          - type: definition
+            term: Ausläufer
+            explanation: Ein langer, dünner Trieb, der über den Boden wächst. An ihm entstehen Tochterpflanzen.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: suesse-erdbeere
+        text: Ein Gärtner sät Samen einer besonders süßen Erdbeere aus. Die neuen Pflanzen tragen mal süße, mal säuerliche Früchte. Wie bekommt er sicher wieder Pflanzen mit süßen Früchten?
+        options:
+          - text: Er trennt die Tochterpflanzen von den Ausläufern ab und pflanzt sie ein.
+            correct: true
+            info: Tochterpflanzen sind wie Kopien der Mutterpflanze.
+          - text: Er sät noch mehr Samen aus, dann sind sicher einige süß wie die Mutter.
+            correct: false
+            info: Aus Samen wachsen Pflanzen, die den Eltern nur ähneln.
+          - text: Er sät die Samen in besonders gute Erde.
+            correct: false
+            info: Gute Erde hilft allen Pflanzen, macht sie aber nicht zur süßen Sorte.
+          - text: Er stellt die Pflanzen in die Sonne, dann werden alle süß.
+            correct: false
+            info: Sonne macht aus einer säuerlichen Sorte keine süße.
+        explanation: Wer eine Pflanze genau so haben will, vermehrt sie ohne Samen.
+      - type: multiple-choice
+        id: ohne-samen
+        text: Welche Beispiele sind ungeschlechtliche Vermehrung?
+        options:
+          - text: Eine Erdbeere bildet einen Ausläufer mit einer Tochterpflanze.
+            correct: true
+            info: Der Ausläufer ist ein Stück der Mutterpflanze. Die Tochterpflanze entsteht ohne Blüte und ohne Samen.
+          - text: Eine Sonnenblume bildet Samen im Blütenkopf.
+            correct: false
+            info: Der Samen entsteht nach Bestäubung und Befruchtung. Das ist geschlechtliche Fortpflanzung.
+          - text: Ein Brutblatt wirft kleine Pflänzchen vom Blattrand ab.
+            correct: true
+            info: Die Pflänzchen wachsen am Blatt selbst und brauchen keine Befruchtung.
+          - text: Ein Apfelbaum bildet Früchte mit Kernen (das sind Samen).
+            correct: false
+            info: Die Kerne sind Samen. Sie entstehen nach der Befruchtung in der Blüte.
+        explanation: Ungeschlechtlich vermehrt sich die Pflanze, wenn ein Teil von ihr zur neuen Pflanze wird. Bei Sonnenblume und Apfel entstehen Samen nach der Befruchtung.
+      - type: single-choice
+        id: auslaeufer-ohne-bluete
+        text: Eine Gärtnerin schneidet von ihren Erdbeerpflanzen alle Blüten ab. Die Ausläufer lässt sie wachsen. Bilden sich Tochterpflanzen?
+        options:
+          - text: Ja, denn Ausläufer wachsen ohne Blüte.
+            correct: true
+            info: Ein Ausläufer ist ein Trieb. Er braucht keine Blüte und keinen Samen.
+          - text: Nein, ohne Blüten hat die Pflanze keine Kraft für Tochterpflanzen.
+            correct: false
+            info: Blüten und Ausläufer sind zwei getrennte Wege der Vermehrung.
+          - text: Nein, Tochterpflanzen wachsen aus Samen, und Samen brauchen Blüten.
+            correct: false
+            info: Tochterpflanzen am Ausläufer sind Teile der Mutterpflanze, keine Samenpflanzen.
+        explanation: Mit Blüte entstehen Früchte, ohne Blüte Tochterpflanzen am Ausläufer.
+      - type: single-choice
+        id: steckling-geranie
+        text: Eine Gärtnerin schneidet von ihrer rot blühenden Geranie zwei Triebe ab und stellt sie in Wasser. Beide bilden Wurzeln und blühen später auch rot. Warum, und was wäre mit Samen?
+        options:
+          - text: Die Triebe sind Teile der Mutterpflanze und wie Kopien. Aus Samen könnten auch andere Farben entstehen.
+            correct: true
+            info: Ein Steckling wächst ohne Befruchtung weiter. Aus Samen entstehen Pflanzen, die nur ähneln.
+          - text: Rot ist die einzige Farbe, die Geranien haben können.
+            correct: false
+            info: Geranien gibt es in vielen Farben. Es liegt am Weg der Vermehrung, nicht an der Pflanzenart.
+          - text: Das Wasser färbt die neuen Blüten rot.
+            correct: false
+            info: Wasser ändert die Blütenfarbe nicht. Die Farbe kommt von der Pflanze, von der der Trieb stammt.
+        explanation: Wer eine Pflanze genau so haben will, vermehrt sie mit Stecklingen, Ausläufern oder Knollen.
+      - type: single-choice
+        id: kartoffel-keller
+        text: Eine Kartoffelknolle liegt monatelang im dunklen Keller und treibt trotzdem lange Triebe. Wie ist das möglich?
+        options:
+          - text: Die Knolle ist ein dicker Vorrat, von dem die Triebe leben.
+            correct: true
+            info: Die Knolle ist ein Speicher. Sie versorgt die neuen Triebe, auch ohne Licht.
+          - text: Die Triebe stellen im Keller selbst Traubenzucker her.
+            correct: false
+            info: Dafür brauchen Blätter Licht. Im Dunkeln geht das nicht.
+          - text: Die Triebe holen sich Nahrung aus der Kellerluft.
+            correct: false
+            info: Aus der Luft allein können sie keine Nahrung beziehen.
+        explanation: Vom Bau auf die Aufgabe geschlossen. Wer viel Vorrat speichert, kann neue Triebe lange versorgen.
+      # ordering+ (Lebenskreis mit Abkürzung: Bilder und Ziehen, sobald der neue Block da ist)
+      - type: ordering
+        id: auslaeufer-schritte
+        text: "Bringe die Schritte in die richtige Reihenfolge: So entsteht eine Tochterpflanze am Ausläufer."
+        items:
+          - Die Mutterpflanze treibt einen langen Ausläufer.
+          - Der Ausläufer wächst über den Boden.
+          - Seine Spitze berührt die Erde.
+          - Dort wachsen Wurzeln, und eine Tochterpflanze wächst heran.
+        explanation: Der Ausläufer wächst erst und berührt dann den Boden. Dort bildet er Wurzeln und die Tochterpflanze.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kannst jetzt zwei Wege unterscheiden. Im Lebenskreis siehst du eine Abkürzung von der Pflanze zur neuen Pflanze. Als Nächstes geht es um die Keimung.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 5
+          ohneNeu: true
+          abkuerzung: true
+          abkuerzungText: "Die gestrichelte Linie in der Mitte ist die Abkürzung: Ein Stück der Pflanze wird ohne Blüte und Samen zur neuen Pflanze."
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung und Befruchtung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Bestäubung und Befruchtung, 4. Frucht und Samen
+          und 5. Verbreitung sind geschafft, 6. Keimung und 7. Neue Pflanze kommen noch. Eine gestrichelte Linie führt als
+          Abkürzung von der Pflanze direkt zur neuen Pflanze: Ein Stück der Pflanze wird ohne Blüte und Samen zur neuen
+          Pflanze.

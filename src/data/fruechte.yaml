@@ -1,0 +1,13 @@
+# Früchte für den Windkanal. weite: grober Modellwert in Metern bei mäßigem Wind, nicht gemessen.
+- name: Ahorn
+  weite: 30
+  bau: Die Frucht hat einen Flügel. Sie dreht sich beim Fallen wie ein kleiner Propeller und sinkt langsam.
+- name: Löwenzahn
+  weite: 50
+  bau: Die Frucht hängt an feinen Haaren wie an einem Schirm. Schon ein leichter Wind trägt sie weit.
+- name: Haselnuss
+  weite: 2
+  bau: Die Nuss ist schwer und rund. Der Wind kann sie nicht tragen, sie fällt fast senkrecht herunter. Tiere tragen sie fort und verstecken sie.
+- name: Kirsche
+  weite: 1
+  bau: Die Frucht ist saftig und schwer. Der Wind bewegt sie kaum, Tiere tragen sie fort.

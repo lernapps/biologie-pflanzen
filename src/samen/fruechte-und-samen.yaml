@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verbreitung von Früchten und Samen
+description: "Verstehen, wie Früchte und Samen durch Wind, Wasser und Tiere verbreitet werden."
+competencies: [fruechte-und-samen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Pusteblume genau ansehen
+    blocks:
+      - type: text
+        text: |
+          Auch die Kresse bildet Früchte, kleine Schoten mit Samen. Sieh dir die Pusteblume an: Jedes weiße Schirmchen hängt an einer winzigen Frucht. Wo hängt es, wie sind die
+          Haare angeordnet, und wie groß ist so eine Frucht wohl im Vergleich zum Schirm? Gleich siehst du, wie auch andere Früchte gebaut sind.
+      - type: figure
+        image: images/loewenzahn-pusteblume.jpg
+        alt: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund.
+        caption: Eine Pusteblume. Jedes weiße Schirmchen trägt eine kleine Frucht.
+        source: https://commons.wikimedia.org/wiki/File:Pusteblume_01.jpg
+        author: Armin Kübelbeck
+        licence: CC-BY-SA-3.0
+  - type: section
+    id: erklaerung
+    title: Wie Früchte und Samen reisen
+    blocks:
+      - type: section
+        id: frucht
+        title: Frucht und Samen
+        blocks:
+          - type: text
+            text: |
+              Auf der letzten Seite war die Befruchtung der Schluss. Danach wächst aus dem Fruchtknoten die **Frucht**. In ihr liegt der **Samen**, der aus der
+              Samenanlage geworden ist. Die Frucht schützt die Samen, bis sie reif sind, wie eine Verpackung, und hilft oft bei ihrer Reise. Eine Frucht ist nicht nur Obst: Auch kleine, trockene Früchte mit Flügel oder
+              Schirm gehören dazu, etwa beim Ahorn und beim Löwenzahn. Die Haselnuss ist ebenfalls eine Frucht.
+          - type: definition
+            term: Frucht
+            explanation: Sie entsteht aus dem Fruchtknoten der Blüte und umgibt die Samen.
+          - type: definition
+            term: Samen
+            explanation: Er entsteht aus der Samenanlage. Aus ihm kann eine neue Pflanze wachsen.
+      - type: section
+        id: wege
+        title: Drei Wege der Verbreitung
+        blocks:
+          - type: text
+            text: |
+              Fällt eine Frucht direkt unter die Pflanze, ist dort wenig Platz und Licht. Darum sind die meisten
+              Früchte so gebaut, dass sie weit reisen: mit dem Wind, mit Wasser oder mit Tieren.
+          - type: table
+            caption: Frucht und Bau, Weg der Verbreitung und warum er passt
+            header: ["Bau", "Weg, Aufgabe und Grund"]
+            rowHeaders: true
+            rows:
+              - [
+                  "Flügel (Ahorn)",
+                  "Wind. Weil der Flügel den Fall bremst und die Frucht dreht, sinkt sie langsam. Der Wind hat dann Zeit, sie weit zu tragen.",
+                ]
+              - [
+                  "Schirm aus feinen Haaren (Löwenzahn)",
+                  "Wind. Weil die Frucht winzig und der Schirm groß ist, fängt er viel Luft. Die Frucht schwebt weit.",
+                ]
+              - [
+                  "Luftgefüllte, schwimmfähige Hülle (Kokosnuss, Seerose)",
+                  "Wasser. Weil Luft leichter ist als Wasser, schwimmt die Frucht oder der Samen und treibt mit der Strömung.",
+                ]
+              - [
+                  "Haken am Kopf (Klette)",
+                  "Tiere. Weil die Haken sich im Fell verhaken, wird der Kopf mit den Früchten mitgetragen.",
+                ]
+              - [
+                  "Schwere, harte Nuss (Hasel)",
+                  "Tiere. Weil die Nuss schwer ist, trägt der Wind sie nicht. Eichhörnchen und Eichelhäher verstecken sie als Vorrat, und manche vergessen sie, dann können sie keimen.",
+                ]
+              - [
+                  "Saftiges Fruchtfleisch mit hartem Steinkern (Kirsche)",
+                  "Tiere. Weil sie lecker ist, wird sie gefressen. Der harte Steinkern schützt den Samen darin und übersteht die Verdauung. Der Samen kommt mit dem Kot weit entfernt wieder heraus.",
+                ]
+          - type: definition
+            term: Verbreitung
+            explanation: So heißt es, wenn Früchte oder Samen an einen anderen Ort kommen, oft weit weg von der Mutterpflanze.
+          - type: figure
+            image: images/ahorn-fluegelfruechte.jpg
+            alt: Ein Zweig mit vielen hellgrünen Früchten des Ahorns. Jede Frucht hat einen länglichen Flügel.
+            caption: Früchte des Ahorns mit je einem Flügel.
+            source: https://commons.wikimedia.org/wiki/File:Silver_Maple_Samaras.jpg
+            author: USFWS Midwest
+            licence: gemeinfrei
+          - type: vue-component
+            component: Windkanal
+            props:
+              fruechte: { data: fruechte }
+              titel: Der Windkanal
+              anleitung: Wähle eine Frucht und schalte den Wind an. Der Balken zeigt, wie weit sie fliegt.
+              windAn: Wind an
+              nochNichts: Du hast noch keine Frucht getestet.
+              weite: "Flugweite im Modell: {w} m"
+              getestet: Das hast du getestet
+              hinweis: Die Weiten sind grobe Werte aus einem Modell ohne Starthöhe, keine Messungen.
+            nojs: |
+              Der Windkanal vergleicht vier Früchte im Modell. Flugweite bei mäßigem Wind: Löwenzahn 50 m,
+              Ahorn 30 m, Haselnuss 2 m, Kirsche 1 m. Leichte Früchte mit Flügel oder Schirm fliegen weit,
+              schwere Früchte fallen fast senkrecht herunter.
+          - type: text
+            text: |
+              Tiere tragen Früchte auf zwei Arten. Der Kopf der Klette hat Haken und bleibt im Fell hängen, die kleinen
+              Früchte stecken darin. Saftige Früchte werden gefressen, und die Samen kommen mit dem Kot weit entfernt
+              wieder heraus. Manche Pflanzen, zum Beispiel das Springkraut, schleudern ihre Samen auch selbst weg.
+          - type: figure
+            image: images/klette-haken.jpg
+            alt: Mehrere kugelige Köpfe der Klette. Sie sind von vielen steifen, grünen Spitzen mit Haken umgeben. Einige tragen oben violette Blüten.
+            caption: Köpfe der Klette. Die Spitzen haben kleine Haken. Die Früchte entstehen im Inneren.
+            source: https://commons.wikimedia.org/wiki/File:ArctiumLappa4.jpg
+            author: Christian Fischer
+            licence: CC-BY-SA-3.0
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: single-choice
+        id: warum-weit-weg
+        text: Ein Löwenzahn bildet sehr viele Früchte. Fast alle würden direkt unter der Mutterpflanze auf den Boden fallen, wenn der Wind sie nicht trüge. Warum wäre das für die jungen Pflanzen schlecht?
+        options:
+          - text: Sie müssten sich Platz, Licht und Wasser teilen, das reicht nicht für alle.
+            correct: true
+            info: Zu viele Pflanzen auf einem Fleck wachsen schlecht.
+          - text: Aus Früchten, die unter der Mutter liegen, wächst nie etwas.
+            correct: false
+            info: Doch, einige wachsen auch dort an. Aber es bleibt eng.
+          - text: Die Mutterpflanze würde die jungen Pflanzen auffressen.
+            correct: false
+            info: Pflanzen fressen nichts. Sie nehmen anderen nur Platz und Licht.
+          - text: Die Früchte würden dort sofort verfaulen.
+            correct: false
+            info: Sie verfaulen nicht sofort. Das Hauptproblem ist das Gedränge.
+        explanation: Wer weit weg landet, hat mehr Platz und Licht. Darum haben Pflanzen Wege, ihre Früchte zu verteilen.
+      - type: single-choice
+        id: ohne-haare
+        text: "Du schneidest bei einer Löwenzahn-Frucht alle feinen Haare ab und lässt sie im Wind fliegen. Was erwartest du im Vergleich zu einer Haselnuss?"
+        options:
+          - text: Sie fällt fast senkrecht herunter, ähnlich wie die Haselnuss.
+            correct: true
+            info: Die Haare fangen den Wind wie ein Schirm. Ohne sie fällt die Frucht schnell zu Boden.
+          - text: Sie fliegt noch weiter, weil sie jetzt leichter ist.
+            correct: false
+            info: Ohne Haare fehlt die Fläche, die den Fall bremst.
+          - text: Sie fliegt genauso weit, die Haare sind nur Schmuck.
+            correct: false
+            info: Die Haare sind der Schirm, der die Frucht tragen lässt.
+        explanation: Viel Fläche bei wenig Gewicht trägt der Wind weit.
+      - type: matching
+        id: frucht-und-weg
+        text: Du findest unbekannte Früchte. Wie werden sie wahrscheinlich verbreitet? Verbinde jede Beschreibung mit einem Weg.
+        pairs:
+          - left: "sehr leicht und mit einem Haarschopf"
+            right: Der Wind trägt sie
+          - left: "kugelig mit vielen Haken und wächst am Wegrand"
+            right: Sie bleibt im Fell hängen
+          - left: "groß mit einer luftgefüllten, schwimmfähigen Hülle und wächst am Strand"
+            right: Sie schwimmt auf dem Wasser
+          - left: "saftig und süß mit einem harten Kern"
+            right: Ein Tier frisst sie
+        explanation: Aus dem Bau einer Frucht kann man ihren Weg ablesen.
+      - type: single-choice
+        id: klette-weg
+        text: Nach einem Spaziergang durch Gebüsch hängen viele kleine Köpfe mit Haken an deinen Socken. Was bedeutet das für die Pflanze?
+        options:
+          - text: Du trägst die Früchte weg, und die Pflanze kann an einem neuen Ort wachsen.
+            correct: true
+            info: Die Haken halten sich fest, so reist die Pflanze mit.
+          - text: Die Pflanze ist krank, und die Köpfe sind abgefallen.
+            correct: false
+            info: Die Köpfe sind nicht krank. Sie sollen mit Haken haften.
+          - text: Nichts, denn die Köpfe fallen immer direkt unter der Pflanze zu Boden.
+            correct: false
+            info: Die Haken sorgen dafür, dass sie hängen bleiben.
+        explanation: Haken sind eine Angepasstheit, ein Merkmal, das zum Weg der Verbreitung durch Tiere passt.
+      - type: multiple-choice
+        id: aussagen-frucht
+        text: Welche Aussagen über Früchte stimmen?
+        options:
+          - text: Eine Frucht umgibt einen oder mehrere Samen.
+            correct: true
+            info: So ist die Frucht für den Samen wie eine Verpackung.
+          - text: Nur süße, essbare Teile sind Früchte.
+            correct: false
+            info: Auch Früchte mit Flügel oder Schirm, zum Beispiel beim Ahorn und Löwenzahn, und die Haselnuss gehören dazu.
+          - text: Die Frucht entsteht aus der Blüte.
+            correct: true
+            info: Aus dem Fruchtknoten der Blüte wächst die Frucht.
+          - text: Die Samen sind schon da, bevor die Blüte aufgeht.
+            correct: false
+            info: Samen entstehen erst nach der Befruchtung, aus der Samenanlage.
+        explanation: Aus der Blüte wird nach der Befruchtung die Frucht, und in der Frucht liegen die Samen.
+      # ordering+ (Lebenskreis: Bilder, Kreislauf und Ziehen, sobald der neue Block da ist)
+      - type: ordering
+        id: bis-zur-verbreitung
+        text: "Bringe die Schritte in die richtige Reihenfolge: von der Bestäubung bis zur Verbreitung."
+        items:
+          - Der Pollen kommt auf die Narbe.
+          - Die männliche Zelle und die Eizelle verschmelzen.
+          - Aus dem Fruchtknoten wird die Frucht.
+          - Wind, Wasser oder Tiere tragen die Frucht weg.
+        explanation: Erst kommt die Bestäubung, dann die Befruchtung. Danach reift die Frucht, und zuletzt reist sie.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du weißt jetzt, wie Früchte und Samen reisen. Im Lebenskreis kommen Frucht und Samen und die Verbreitung dazu. Es gibt aber auch einen Weg ohne Samen.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 5
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung und Befruchtung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze (geschafft), 2. Blüte (geschafft),
+          3. Bestäubung und Befruchtung (geschafft), 4. Frucht und Samen (geschafft), 5. Verbreitung (jetzt neu),
+          6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).
