@@ -41,6 +41,7 @@ Lernende (Klasse 5-6) bauen den Lebenskreis der Blütenpflanze auf (Pflanze → 
 - Kein `scope`: keine `open-task`, kein Material des Auftraggebers; optional laut structure.md.
 - Zeichnungen (Nachtrag 3): Vorlage geprüft: `Mature flower diagram.svg` (Commons, gemeinfrei, LadyofHats): gute Zeichnung, aber die englische Beschriftung ist Teil des Bildes, sie zeigt für Klasse 5-6 zu viele Teile (Perianth, Konnektiv, Mikrosporangium, Nektarium) in einem Bild, und die Teile sind in Vergrößerungen ausgelagert. Meine eigene Zeichnung `blueten-laengsschnitt.svg` zeigt nur die acht Begriffe der Seite und trägt Marker an den Teilen. Für `pollenschlauch.svg`, `pflanze-organe.svg` und `erdbeere-auslaeufer.svg` habe ich nur kurz nach Vorlagen gesucht (Commons-Suche lieferte Buchscans und Fotos), keine passende gefunden; ungeprüft bleibt eine gründlichere Suche in BHL und Servier. Das 3D-Modell der Blüte entsteht neu (Fable), weil ich kein freies Modell mit benannten Teilen gefunden habe (Suche ohne Anmeldung auf NIH 3D, Smithsonian, Sketchfab nicht möglich; ungeprüft).
 - Musterseite ist `bluete-und-bestaeubung` (Orchestrator, Checkpoint Plan), nicht `pflanzenorgane`; der Plan-Task "Musterseite Pflanzenorgane" wird dafür umgebaut.
+- Entscheidung des Menschen (2026-12-12, über den Orchestrator): Die Apps der ersten Runde bleiben vorerst so, wie sie sind. Kein Merge, keine weiteren Änderungen. Der Checkpoint „Veröffentlichen“ bleibt offen, bis der Orchestrator sich meldet.
 
 
 ## Notes
