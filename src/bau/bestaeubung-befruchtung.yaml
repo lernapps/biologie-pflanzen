@@ -12,7 +12,8 @@ blocks:
         alt: Eine behaarte Biene sitzt in einer geöffneten, weiß-rosa Blüte zwischen gelben Staubblättern. Daneben stehen Knospen.
         caption: Eine Biene in einer Blüte, daneben noch Knospen.
         source: https://commons.wikimedia.org/wiki/File:Honey_bee_(%C3%81pis_mell%C3%ADfera)_on_quince_(Cyd%C5%8Dnia)_flower.jpg
-        licence: CC BY-SA 3.0, Ввласенко
+        author: Ввласенко
+        licence: CC-BY-SA-3.0
       - type: definition
         term: Pollen
         explanation: Der gelbe Blütenstaub. Er entsteht im Staubbeutel und enthält die männlichen Zellen.
@@ -74,7 +75,8 @@ blocks:
             alt: Ein Haselstrauch im Frühling, voller gelblicher, herabhängender Kätzchen vor blauem Himmel.
             caption: Ein Haselstrauch im Frühjahr. Die hängenden gelben Gebilde heißen Kätzchen. Sie hängen, damit der Wind den Pollen leicht herausschüttelt. In ihnen sitzen viele kleine Blüten mit Staubblättern.
             source: https://commons.wikimedia.org/wiki/File:Ehrenbach,_hazel_catkins.jpg
-            licence: CC0 1.0, Gerda Arendt
+            author: Gerda Arendt
+            licence: CC0-1.0
           - type: definition
             term: Insektenblüte
             explanation: Eine Blüte, die Insekten bestäuben. Sie ist bunt und duftet.
@@ -105,7 +107,8 @@ blocks:
               - { marker: "3", x: 43.1, y: 80.8, text: Samenanlage }
               - { marker: "4", x: 50, y: 75, text: Eizelle }
             source: eigene Zeichnung
-            licence: CC BY-SA 4.0, Oliver Jägle
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
           - type: definition
             term: Pollenschlauch
             explanation: Ein dünner Schlauch, der aus dem Pollenkorn wächst. Er führt durch den Griffel bis zur Samenanlage.

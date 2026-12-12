@@ -21,12 +21,13 @@ blocks:
           - { marker: "2", x: 33.3, y: 55, node: Kronblatt, text: Kronblatt }
           - { marker: "3", x: 35.8, y: 24.7, node: Staubbeutel, text: Staubbeutel }
           - { marker: "4", x: 42.5, y: 28.9, node: Staubfaden, text: Staubfaden }
-          - { marker: "5", x: 50, y: 16.4, node: Narbe, text: Narbe }
+          - { marker: "5", x: 50, y: 16.4, node: Narbe, at: Narbe_Punkt, text: Narbe }
           - { marker: "6", x: 50.2, y: 26, node: Griffel, text: Griffel }
-          - { marker: "7", x: 44.3, y: 42.2, node: Fruchtknoten, text: Fruchtknoten }
-          - { marker: "8", x: 52.5, y: 40.9, node: Samenanlage, text: Samenanlage }
+          - { marker: "7", x: 44.3, y: 42.2, node: Fruchtknoten, at: Fruchtknoten_Punkt, text: Fruchtknoten }
+          - { marker: "8", x: 52.5, y: 40.9, node: Samenanlage, at: Samenanlage_Punkt, text: Samenanlage }
         source: eigene Zeichnung
-        licence: CC BY-SA 4.0, Oliver Jägle
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
         model: models/bluete.glb
       - type: definition
         term: Kronblatt
@@ -110,7 +111,8 @@ blocks:
               - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten }
               - { marker: "8", x: 47.5, y: 65, text: Samenanlage }
             source: eigene Zeichnung
-            licence: CC BY-SA 4.0, Oliver Jägle
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
           - type: definition
             term: Fruchtblatt
             explanation: Der weibliche Teil der Blüte. Es besteht aus Narbe, Griffel und Fruchtknoten.
@@ -145,7 +147,8 @@ blocks:
               - { marker: "7", x: 56.5, y: 65, text: Fruchtknoten }
               - { marker: "8", x: 47.5, y: 65, text: Samenanlage }
             source: eigene Zeichnung
-            licence: CC BY-SA 4.0, Oliver Jägle
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
         pairsFrom: material
         explanation: Staubbeutel und Staubfaden gehören zum Staubblatt. Narbe, Griffel und Fruchtknoten gehören zum Fruchtblatt.
       - type: matching

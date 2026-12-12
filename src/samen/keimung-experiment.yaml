@@ -12,7 +12,8 @@ blocks:
         alt: Viele junge Kressepflanzen dicht an dicht, von der Seite fotografiert. Sie haben helle Stängel und kleine, ovale grüne Blätter.
         caption: Junge Kresse, ein paar Tage nach der Aussaat.
         source: https://commons.wikimedia.org/wiki/File:Close-up_of_garden_cress_(Lepidium_Sativum),_2025-01-19.jpeg
-        licence: CC0 1.0, Nylki
+        author: Nylki
+        licence: CC0-1.0
       - type: text
         text: |
           Du hast eine junge Kresse vor dir. Sie ist aus einem winzigen, trockenen Samenkorn gewachsen. Was ist das
@@ -68,7 +69,8 @@ blocks:
               - { marker: "3", x: 66, y: 29, text: Keimspross }
               - { marker: "4", x: 58, y: 54, text: Keimwurzel }
             source: https://commons.wikimedia.org/wiki/File:Monocot_dicot_seed.svg
-            licence: CC BY-SA 3.0, Cbenson1919
+            author: Cbenson1919
+            licence: CC-BY-SA-3.0
           - type: text
             text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt."
           - type: definition

@@ -16,7 +16,8 @@ blocks:
         alt: Der Fruchtstand eines Löwenzahns, eine runde Kugel aus vielen feinen, weißen Haaren, die wie kleine Schirme aussehen, auf einem grünen Stängel vor dunklem Hintergrund.
         caption: Eine Pusteblume. Jedes weiße Schirmchen trägt eine kleine Frucht.
         source: https://commons.wikimedia.org/wiki/File:Pusteblume_01.jpg
-        licence: CC BY-SA 3.0, Armin Kübelbeck
+        author: Armin Kübelbeck
+        licence: CC-BY-SA-3.0
   - type: section
     id: erklaerung
     title: Wie Früchte und Samen reisen
@@ -81,7 +82,8 @@ blocks:
             alt: Ein Zweig mit vielen hellgrünen Früchten des Ahorns. Jede Frucht hat einen länglichen Flügel.
             caption: Früchte des Ahorns mit je einem Flügel.
             source: https://commons.wikimedia.org/wiki/File:Silver_Maple_Samaras.jpg
-            licence: gemeinfrei, USFWS Midwest
+            author: USFWS Midwest
+            licence: gemeinfrei
           - type: vue-component
             component: Windkanal
             props:
@@ -107,7 +109,8 @@ blocks:
             alt: Mehrere kugelige Köpfe der Klette. Sie sind von vielen steifen, grünen Spitzen mit Haken umgeben. Einige tragen oben violette Blüten.
             caption: Köpfe der Klette. Die Spitzen haben kleine Haken. Die Früchte entstehen im Inneren.
             source: https://commons.wikimedia.org/wiki/File:ArctiumLappa4.jpg
-            licence: CC BY-SA 3.0, Christian Fischer
+            author: Christian Fischer
+            licence: CC-BY-SA-3.0
   - type: section
     id: uebung
     title: Übungen

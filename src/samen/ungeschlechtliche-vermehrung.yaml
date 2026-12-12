@@ -22,7 +22,8 @@ blocks:
           - { marker: "3", x: 59, y: 47.7, text: Tochterpflanze }
           - { marker: "4", x: 58.5, y: 73.3, text: Wurzeln der Tochterpflanze }
         source: eigene Zeichnung
-        licence: CC BY-SA 4.0, Oliver Jägle
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Trieb
         explanation: Ein junger Zweig oder Stängel einer Pflanze, oft mit Blättern.
@@ -95,7 +96,8 @@ blocks:
             alt: Zwei grüne Blätter des Brutblatts. Am gezackten Blattrand sitzen viele winzige Pflänzchen mit eigenen kleinen Blättchen in Blau und Violett.
             caption: Ein Brutblatt. Am Rand der Blätter sitzen winzige Pflänzchen.
             source: https://commons.wikimedia.org/wiki/File:Vivipary_in_Kalanchoe_daigremontiana.jpg
-            licence: CC BY-SA 3.0, Gmihail
+            author: Gmihail
+            licence: CC-BY-SA-3.0
           - type: definition
             term: Knolle
             explanation: Ein dicker Teil im Boden, in dem die Pflanze Vorräte speichert, zum Beispiel die Kartoffel. Aus den Augen wachsen neue Triebe.

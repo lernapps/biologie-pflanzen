@@ -23,7 +23,8 @@ blocks:
           - { marker: "4", x: 50, y: 74.2, text: Hauptwurzel }
           - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
         source: eigene Zeichnung
-        licence: CC BY-SA 4.0, Oliver Jägle
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
       - type: definition
         term: Sprossachse
         explanation: Der Stängel der Pflanze. Er trägt Blätter und Blüten.
@@ -93,7 +94,8 @@ blocks:
               - { marker: "4", x: 50, y: 74.2, text: Hauptwurzel }
               - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
             source: eigene Zeichnung
-            licence: CC BY-SA 4.0, Oliver Jägle
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
         pairsFrom: material
         explanation: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
       - type: single-choice
