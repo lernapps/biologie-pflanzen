@@ -1,0 +1,203 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Pflanzenorgane
+description: "Wurzel, Sprossachse, Blatt und Blüte benennen und ihre Aufgaben erklären."
+competencies: [pflanzenorgane]
+blocks:
+  - type: section
+    id: einstieg
+    title: Eine Pflanze genau ansehen
+    blocks:
+      - type: text
+        text: |
+          Du kennst eine Kressepflanze vom Fensterbrett. Sieh sie dir genau an: Was ist über der Erde, was darunter?
+          Und wie sieht jeder Teil aus: dünn oder dick, flach oder rund, verzweigt oder glatt?
+      - type: labelled-figure
+        image: images/pflanze-organe.svg
+        alt: "Eine ganze Blütenpflanze, im Boden aufgeschnitten gezeigt. Über der Erde trägt die grüne Sprossachse (3) oben eine rosa Blüte (1) und an den Seiten vier grüne Blätter (2). Unter der Erdlinie wächst die dicke Hauptwurzel (4) nach unten, von ihr zweigen dünnere Seitenwurzeln (5) ab."
+        caption: Eine Blütenpflanze, im Boden aufgeschnitten.
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 15, text: Blüte }
+          - { marker: "2", x: 38.7, y: 53.1, text: Blatt }
+          - { marker: "3", x: 50, y: 43.7, text: Sprossachse }
+          - { marker: "4", x: 50, y: 74.2, text: Hauptwurzel }
+          - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: Sprossachse
+        explanation: Der Stängel der Pflanze. Er trägt Blätter und Blüten.
+      - type: definition
+        term: Wurzelhaare
+        explanation: Winzige Härchen an den feinen Wurzeln. Mit ihnen nimmt die Wurzel Wasser auf.
+      - type: definition
+        term: Blattgrün
+        explanation: Der grüne Farbstoff im Blatt. Er fängt das Licht ein.
+  - type: section
+    id: erklaerung
+    title: Wie jedes Organ gebaut ist und wozu es dient
+    blocks:
+      - type: text
+        text: |
+          Eine **Samenpflanze** wie die Kresse hat vier Organe. Ein **Organ** ist ein Teil des Körpers mit einer
+          bestimmten Aufgabe. Zu jedem Organ gehört ein Bau, der zu seiner Aufgabe passt: Der Bau ist der Grund, warum es
+          die Aufgabe so gut erfüllt.
+      - type: table
+        caption: Organe, ihr Bau und warum er passt
+        header: ["Organ", "Bau, Aufgabe und Grund"]
+        rowHeaders: true
+        rows:
+          - [
+              "Wurzel",
+              "Die dicke Hauptwurzel wächst nach unten, dünnere Seitenwurzeln zweigen ab, und alle tragen viele winzige Wurzelhaare. Weil die Haare zusammen eine riesige Oberfläche haben, nimmt die Wurzel viel Wasser und Mineralstoffe auf, wie ein Frotteehandtuch mit vielen kleinen Schlaufen. Weil sie sich verzweigt, hält sie die Pflanze auch fest.",
+            ]
+          - [
+              "Sprossachse (der Stängel)",
+              "Sie ist fest, aufrecht und innen von feinen Röhrchen durchzogen, ähnlich wie Strohhalme. Weil die Röhrchen vom Boden bis zu den Blättern reichen, fließt Wasser nach oben. Der Zucker fließt dorthin, wo er gebraucht wird, zum Beispiel zur Wurzel und zur Blüte. Weil der Stängel fest ist, trägt er Blätter und Blüten ins Licht.",
+            ]
+          - [
+              "Blatt",
+              "Es ist flach, dünn und grün. Weil es flach ist, fängt es viel Licht auf, wie ein Sonnensegel. Weil es dünn ist, kommt Licht überall hin. Es ist grün durch das Blattgrün: Damit stellt das Blatt mit Licht aus Wasser und Luft Traubenzucker her, die Nahrung der Pflanze.",
+            ]
+          - [
+              "Blüte",
+              "Sie hat bunte Blätter und in der Mitte Teile, aus denen Samen entstehen. Aus den Samen wachsen neue Pflanzen: Das heißt Fortpflanzung. Weil die Blüte bunt ist, kommen Insekten. Was in der Blüte steckt, lernst du auf den nächsten Seiten.",
+            ]
+      - type: definition
+        term: Fortpflanzung
+        explanation: So entstehen neue Pflanzen, zum Beispiel aus Samen.
+      - type: text
+        text: "Die Vergleiche passen nur zum Bau: Die Wurzel und das Blatt arbeiten, ein Handtuch oder ein Strohhalm tut das nicht. Und ein Sonnensegel hält Licht ab, das Blatt nutzt es."
+      - type: definition
+        term: Mineralstoffe
+        explanation: Stoffe im Boden, die die Pflanze zum Wachsen braucht. Sie sind im Wasser gelöst.
+      - type: definition
+        term: Traubenzucker
+        explanation: Der Zucker, den die Blätter herstellen. Er ist die Nahrung der Pflanze.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: matching
+        id: organe-benennen
+        text: Benenne die Teile der Pflanze. Ordne jede Nummer dem richtigen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/pflanze-organe.svg
+            alt: "Eine Blütenpflanze im Boden mit fünf Nummern: 1 Blüte, 2 Blatt, 3 Sprossachse, 4 Hauptwurzel, 5 Seitenwurzel."
+            legend: false
+            labels:
+              - { marker: "1", x: 50, y: 15, text: Blüte }
+              - { marker: "2", x: 38.7, y: 53.1, text: Blatt }
+              - { marker: "3", x: 50, y: 43.7, text: Sprossachse }
+              - { marker: "4", x: 50, y: 74.2, text: Hauptwurzel }
+              - { marker: "5", x: 64.6, y: 75.2, text: Seitenwurzel }
+            source: eigene Zeichnung
+            author: Oliver Jägle
+            licence: CC-BY-SA-4.0
+        pairsFrom: material
+        explanation: Die Hauptwurzel und die Seitenwurzeln gehören zur Wurzel, die Blätter und die Blüte sitzen an der Sprossachse.
+      - type: single-choice
+        id: zwei-kressepflanzen
+        text: "Zwei gleiche Kressepflanzen stehen im Licht. Pflanze A hat ihre Wurzeln in Wasser mit Nährsalz (darin sind Mineralstoffe gelöst). Pflanze B steht in trockener Erde. Nach drei Tagen ist eine von beiden welk. Welche, und warum?"
+        options:
+          - text: Pflanze B, denn ihre Wurzeln finden kein Wasser zum Aufnehmen.
+            correct: true
+            info: Die Wurzel nimmt das Wasser auf. In trockener Erde gibt es keins.
+          - text: Pflanze A, denn im Wasser bekommen die Blätter zu viel Wasser.
+            correct: false
+            info: Die Wurzeln nehmen das Wasser auf und leiten es nach oben.
+          - text: Pflanze B, denn die Blätter bekommen aus der Erde nichts zu essen.
+            correct: false
+            info: Die Blätter holen nichts aus der Erde. Das Wasser kommt über Wurzel und Stängel.
+          - text: Keine, denn die Blätter holen sich ihr Wasser aus der Luft.
+            correct: false
+            info: Die Blätter geben eher Wasser ab. Es muss durch die Wurzel nachkommen.
+        explanation: Die Wurzel nimmt Wasser auf. Fehlt es, welkt die ganze Pflanze.
+      - type: single-choice
+        id: wueste-wurzel
+        text: Eine Pflanze in einer trockenen Gegend hat Wurzeln, die zehn Meter tief in den Boden reichen. Wozu ist dieser Bau gut?
+        options:
+          - text: Die tiefen Wurzeln erreichen Wasser, das tief im Boden liegt.
+            correct: true
+            info: Wurzeln nehmen Wasser auf. Je weiter sie reichen, desto mehr Wasser finden sie.
+          - text: Die Wurzeln tragen die Blätter hoch in die Luft.
+            correct: false
+            info: Das macht die Sprossachse, nicht die Wurzel.
+          - text: Die Wurzeln stellen im Dunkeln Traubenzucker her.
+            correct: false
+            info: Traubenzucker entsteht im Blatt, mit Licht.
+        explanation: Bau und Aufgabe gehören zusammen. Wer Wasser aufnehmen muss, hat Wurzeln, die dorthin reichen, wo es Wasser gibt.
+      - type: matching
+        id: organe-aufgaben
+        text: Welches Organ ist betroffen? Verbinde jede Beobachtung mit dem Organ.
+        pairs:
+          - left: "Nach einer Frostnacht sind alle Blätter schwarz. Die Pflanze kann kaum noch Traubenzucker herstellen."
+            right: Blatt
+          - left: "Die Pflanze lässt sich leicht aus dem Boden ziehen und welkt."
+            right: Wurzel
+          - left: "Ein Hase frisst die Spitzen mit den Blüten. Es entstehen keine Samen."
+            right: Blüte
+          - left: "Der Stängel ist geknickt. Wurzel und Blätter sind gesund, aber oben kommt kein Wasser an."
+            right: Sprossachse
+        explanation: Aus der Aufgabe eines Organs folgt, was ausfällt, wenn es fehlt oder kaputt ist.
+      - type: single-choice
+        id: gaertner-feinwurzeln
+        text: Ein Gärtner topft eine Tomatenpflanze um. Er achtet darauf, die feinen Wurzeln mit den Wurzelhaaren nicht abzureißen. Warum?
+        options:
+          - text: Die feinen Wurzeln nehmen das Wasser auf, ohne sie kann die Pflanze nicht genug trinken.
+            correct: true
+            info: Viele feine Wurzeln haben zusammen eine große Oberfläche. Mit ihr nimmt die Pflanze Wasser und Mineralstoffe auf.
+          - text: Die feinen Wurzeln halten die Pflanze nur fest, Wasser nimmt sie anders auf.
+            correct: false
+            info: Festhalten ist nur eine Aufgabe der Wurzel. Die feinen Wurzeln sind die Stellen, an denen das Wasser hineinkommt.
+          - text: In den feinen Wurzeln wird der Traubenzucker hergestellt.
+            correct: false
+            info: Traubenzucker entsteht im Blatt, mit Licht. In der Wurzel gibt es kein Licht.
+          - text: Aus den feinen Wurzeln wachsen die Blüten.
+            correct: false
+            info: Blüten wachsen oben an der Sprossachse, nicht an der Wurzel.
+        explanation: Die Wurzel nimmt Wasser und Mineralstoffe auf, vor allem mit ihren feinen Verzweigungen. Gehen sie kaputt, kann die Pflanze welken.
+      - type: single-choice
+        id: zucker-woher
+        text: Eine Kresse wächst in einem Glas nur mit Wasser und Nährsalz, ganz ohne Erde, im Licht. Sie wird größer. Woher bekommt sie den Traubenzucker, den sie als Nahrung braucht?
+        options:
+          - text: Ihre Blätter stellen ihn mit Licht selbst her.
+            correct: true
+            info: Der Traubenzucker entsteht im Blatt. Das Nährsalz liefert Mineralstoffe, aber keinen Zucker.
+          - text: Er steckt im Nährsalz, die Wurzeln nehmen ihn auf.
+            correct: false
+            info: Nährsalz enthält Mineralstoffe, aber keinen Zucker.
+          - text: Die Wurzeln holen ihn aus dem Wasser.
+            correct: false
+            info: Die Wurzeln nehmen Wasser und Mineralstoffe auf, keinen Zucker.
+          - text: Sie braucht keinen, weil Pflanzen nichts essen.
+            correct: false
+            info: Auch Pflanzen brauchen Nahrung. Sie stellen sie selbst her.
+        explanation: Pflanzen holen ihre Nahrung nicht aus der Erde. Mit Licht stellen sie den Traubenzucker im Blatt selbst her.
+  - type: section
+    id: rueckblick
+    title: Das hast du geschafft
+    blocks:
+      - type: text
+        text: Du kennst jetzt die Organe der Pflanze. Der Lebenskreis beginnt mit der Pflanze. Als Nächstes schneidest du die Blüte auf.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 1
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung und Befruchtung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze (jetzt neu), 2. Blüte (kommt noch), 3. Bestäubung und Befruchtung (kommt noch),
+          4. Frucht und Samen (kommt noch), 5. Verbreitung (kommt noch), 6. Keimung (kommt noch), 7. Neue Pflanze (kommt noch).

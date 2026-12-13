@@ -1,0 +1,283 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Experiment zur Keimung
+description: "Einen Keimungsversuch planen, bei dem nur ein Faktor verändert wird, und ein Ergebnis auswerten."
+competencies: [keimung-experiment]
+blocks:
+  - type: section
+    id: einstieg
+    title: Vom Samenkorn zur jungen Kresse
+    blocks:
+      - type: figure
+        image: images/kresse-keimlinge.jpg
+        alt: Viele junge Kressepflanzen dicht an dicht, von der Seite fotografiert. Sie haben helle Stängel und kleine, ovale grüne Blätter.
+        caption: Junge Kresse, ein paar Tage nach der Aussaat.
+        source: https://commons.wikimedia.org/wiki/File:Close-up_of_garden_cress_(Lepidium_Sativum),_2025-01-19.jpeg
+        author: Nylki
+        licence: CC0-1.0
+      - type: text
+        text: |
+          Du hast eine junge Kresse vor dir. Sie ist aus einem winzigen, trockenen Samenkorn gewachsen. Was ist das
+          Besondere an einem Samenkorn: Wie sieht es aus, wie fühlt es sich an, und was steckt wohl darin?
+  - type: section
+    id: erklaerung
+    title: Wie man einen Versuch plant
+    blocks:
+      - type: section
+        id: keimung
+        title: Was bei der Keimung passiert
+        blocks:
+          - type: text
+            text: |
+              Auch der Samen deines Kresse-Töpfchens vom Anfang war einmal trocken und ruhte. Damit er keimt, braucht er Wasser, Wärme und Luft. Das Wasser lässt ihn aufquellen und weckt den Keimling. Wärme braucht er, weil in der Kälte alles Leben langsamer geht. Luft braucht er zum Atmen. Ob er Licht braucht, ist von Art zu Art verschieden. Bei der **Keimung** quillt es mit Wasser auf, die Samenschale platzt, und der
+              **Keimling** wächst heraus. Zuerst kommt die Keimwurzel, dann der Keimspross mit den Keimblättern, den ersten kleinen Blättern.
+              Anfangs lebt der Keimling von den Reservestoffen im Samen, das sind Vorräte, die der Samen mitbringt.
+          - type: definition
+            term: Keimling
+            explanation: Die kleine junge Pflanze im Samen. Sie wächst bei der Keimung heraus.
+          - type: definition
+            term: Keimung
+            explanation: Der Samen quillt auf, und der Keimling wächst aus der Samenschale heraus.
+          - type: table
+            caption: Der Samen, sein Bau und warum er so gebaut ist
+            header: ["Teil", "Bau, Aufgabe und Grund"]
+            rowHeaders: true
+            rows:
+              - [
+                  "Samenschale",
+                  "Hart und dicht. Weil sie den Samen umhüllt, schützt sie den Keimling vor Austrocknen und Verletzung, bis die Zeit zum Keimen da ist.",
+                ]
+              - [
+                  "Keimling und Vorrat",
+                  "Der Keimling ist klein, sein Vorrat liegt im Samen, bei der Bohne in den dicken Keimblättern. Weil er noch keine Blätter hat, die Nahrung herstellen, lebt er vom Vorrat, bis seine Blätter da sind.",
+                ]
+              - [
+                  "Keimwurzel",
+                  "Sie bricht zuerst durch die Schale. Weil sie nach unten wächst, verankert sie den Keimling und nimmt gleich Wasser auf.",
+                ]
+              - [
+                  "Keimspross mit Keimblättern",
+                  "Er wächst danach nach oben. Weil er zum Licht wächst, können die ersten Blätter bald Nahrung herstellen.",
+                ]
+          - type: labelled-figure
+            image: images/samen-aufbau.svg
+            alt: "Ein aufgeklappter Bohnensamen im Schnitt. Außen liegt die dunkelorange Samenschale (1). Den größten Teil füllen zwei dicke hellorange Keimblätter (2). Zwischen ihnen liegt der kleine Keimling: ein grüner Keimspross (3) und eine blaue Keimwurzel (4)."
+            caption: Ein Bohnensamen, aufgeklappt (Ausschnitt, ohne Beschriftung). Der Keimling sitzt zwischen den dicken Keimblättern.
+            legend: true
+            labels:
+              - { marker: "1", x: 4, y: 45, text: Samenschale }
+              - { marker: "2", x: 22, y: 60, text: Keimblatt }
+              - { marker: "3", x: 66, y: 29, text: Keimspross }
+              - { marker: "4", x: 58, y: 54, text: Keimwurzel }
+            source: https://commons.wikimedia.org/wiki/File:Monocot_dicot_seed.svg
+            author: Cbenson1919
+            licence: CC-BY-SA-3.0
+          - type: text
+            text: "Der Vergleich mit einem Proviantpaket passt für den Vorrat: Der Keimling lebt davon, bis er selbst Nahrung hat. Er passt nicht ganz, weil der Samen sich den Vorrat nicht selbst packt: Die Mutterpflanze hat ihn angelegt."
+          - type: definition
+            term: Keimwurzel
+            explanation: Die erste Wurzel des Keimlings. Sie bricht zuerst durch die Samenschale.
+          - type: definition
+            term: Reservestoffe
+            explanation: Der Vorrat im Samen. Von ihm lebt der Keimling, bis seine Blätter selbst Nahrung herstellen.
+      - type: section
+        id: versuch
+        title: Die vier Schritte eines Versuchs
+        blocks:
+          - type: text
+            text: |
+              Wenn du wissen willst, was ein Samen zum Keimen braucht, probierst du es aus. Das nennt man einen
+              **Versuch**. Du änderst dabei nur **einen** Faktor, alles andere bleibt gleich. Sonst weißt du nicht, was
+              gewirkt hat.
+          - type: table
+            caption: Die vier Schritte eines Versuchs
+            header: ["Schritt", "Frage", "Beispiel"]
+            rowHeaders: true
+            rows:
+              - ["Vermutung", "Was glaube ich?", "Ohne Wasser keimt Kresse nicht."]
+              - ["Variable", "Was ändere ich?", "Wasser: feucht oder trocken"]
+              - [
+                  "Kontrolle",
+                  "Womit vergleiche ich? Was bleibt gleich?",
+                  "Schale mit guten Bedingungen; Licht und Wärme gleich",
+                ]
+              - ["Ergebnis", "Was sehe ich nach einigen Tagen?", "Wie viele Samen keimen?"]
+          - type: definition
+            term: Variable
+            explanation: Der eine Faktor, den du bei einem Versuch veränderst, zum Beispiel Wasser, Licht oder Temperatur.
+          - type: definition
+            term: Kontrolle
+            explanation: Die Schale mit guten, üblichen Bedingungen, mit der du vergleichst. In beiden Schalen bleibt alles gleich außer der Variablen.
+          - type: note
+            title: Versuch für zu Hause oder die Klasse
+            blocks:
+              - type: text
+                text: |
+                  Du brauchst zwei flache Schalen, Watte und Kressesamen. Lege in jede Schale Watte und streue etwa
+                  20 Samen darauf. Verändere nur einen Faktor und stelle beide Schalen nebeneinander. Zähle jeden Tag,
+                  wie viele Samen keimen. Wasche dir nach dem Versuch die Hände.
+  - type: section
+    id: uebung
+    title: Übungen
+    blocks:
+      - type: multiple-choice
+        id: vermutung-keimung
+        text: Ein trockenes Kressesamenkorn soll keimen. Was braucht es vermutlich dafür?
+        options:
+          - text: Wasser
+            correct: true
+            info: Ohne Wasser quillt das Samenkorn nicht auf. Erst dann beginnt es zu keimen.
+          - text: Wärme
+            correct: true
+            info: Im Kühlschrank passiert fast nichts. Das Korn braucht eine Temperatur, die nicht zu kalt ist.
+          - text: Erde
+            correct: false
+            info: Zum Keimen reicht feuchte Watte. Erde brauchen die Pflanzen später, wenn sie weiterwachsen.
+          - text: Dünger
+            correct: false
+            info: Das Samenkorn hat Reservestoffe für den Start. Dünger ist zum Keimen nicht nötig.
+        explanation: Wasser und Wärme gehören dazu, und das Samenkorn braucht auch Luft. Ob eine Samenart Licht braucht, ist von Art zu Art verschieden.
+      - type: single-choice
+        id: keimwurzel-zuerst
+        text: Bei einer keimenden Bohne bricht zuerst die Wurzel durch die Schale, lange bevor ein Blatt zu sehen ist. Warum ist diese Reihenfolge günstig?
+        options:
+          - text: Die Wurzel verankert den Keimling und nimmt Wasser auf, das er zum Wachsen braucht.
+            correct: true
+            info: Ohne Wasser und festen Halt kann der Keimspross nicht wachsen.
+          - text: Die Wurzel stellt als Erstes Traubenzucker für den Keimling her.
+            correct: false
+            info: Zucker stellen Blätter mit Licht her. Anfangs lebt der Keimling vom Vorrat.
+          - text: Die Blätter brauchen noch keine Erde, deshalb kommen sie später.
+            correct: false
+            info: Die Blätter bekommen ihr Wasser über die Wurzel. Ohne Wurzel fehlt es ihnen.
+        explanation: Zuerst Halt und Wasser, dann der Spross ins Licht. Der Bau der Keimung folgt der Aufgabe.
+      - type: vue-component
+        id: versuch-planen
+        component: Keimungsplaner
+        props:
+          aufgaben:
+            - "Du willst herausfinden, ob Kressesamen {gefragt} zum Keimen brauchen. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor."
+            - "Du willst herausfinden, ob Kressesamen {gefragt} zum Keimen brauchen. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor."
+            - "Du willst herausfinden, ob die {gefragt} für das Keimen von Kressesamen wichtig ist. Plane den Versuch mit zwei Schalen: Verändere nur diesen einen Faktor."
+          faktoren: [Wasser, Licht, Temperatur]
+          werte:
+            - [feucht, trocken]
+            - [hell, dunkel]
+            - [warm, kühl]
+          schale: "Schale {n}"
+          meldungen:
+            - Beide Schalen sind gleich eingestellt. So gibt es nichts zu vergleichen. Eine Schale muss anders sein.
+            - "Du hast mehrere Faktoren verändert: {geaendert}. Dann weißt du nicht, welcher gewirkt hat. Ändere nur einen."
+            - "Du hast {geaendert} verändert, gefragt war aber {gefragt}. Verändere genau den Faktor aus der Aufgabe."
+            - "Du hast nur {gefragt} verändert, das ist gut. Aber in einer Schale ist es trocken ({geaendert}). Ohne Wasser keimt nichts. Stelle beide Schalen feucht."
+        examples:
+          accepted:
+            - { answer: { a: [0, 0, 0], b: [1, 0, 0] }, seed: 1 }
+            - { answer: { a: [0, 1, 0], b: [0, 0, 0] }, seed: 2 }
+            - { answer: { a: [0, 0, 0], b: [0, 0, 1] }, seed: 3 }
+          rejected:
+            - { answer: { a: [0, 0, 0], b: [0, 0, 0] }, seed: 1 }
+            - { answer: { a: [0, 0, 0], b: [1, 1, 0] }, seed: 1 }
+            - { answer: { a: [0, 0, 0], b: [0, 1, 0] }, seed: 1 }
+            - { answer: { a: [1, 0, 0], b: [1, 1, 0] }, seed: 2 }
+      - type: single-choice
+        id: warum-nur-einen
+        text: Ein Kind stellt Schale 1 feucht aufs helle Fensterbrett. Schale 2 stellt es trocken in den dunklen Keller. In Schale 2 keimt nichts. Was kann das Kind daraus sicher schließen?
+        options:
+          - text: Nichts Sicheres, denn Wasser und Licht waren zugleich anders.
+            correct: true
+            info: Es kann an der Trockenheit oder am Licht liegen. Darum ändert man nur einen Faktor.
+          - text: Kressesamen brauchen Licht zum Keimen.
+            correct: false
+            info: Das folgt nicht. Schale 2 war auch trocken.
+          - text: Kressesamen brauchen kein Wasser.
+            correct: false
+            info: Das Wasser spielt vermutlich eine Rolle. Aber aus diesem Versuch kann man das nicht sicher folgern, weil auch das Licht anders war.
+        explanation: Bei einem Versuch ist genau ein Faktor die Variable. Nur dann kann man ein Ergebnis auf ihn zurückführen.
+      - type: single-choice
+        id: ergebnis-auswerten
+        text: "Eine Schülerin sagt: Der Versuch beweist, dass Kressesamen Licht zum Keimen brauchen. Was ist an der Aussage falsch?"
+        material:
+          - type: table
+            caption: Beispielwerte eines Versuchs mit 20 Kressesamen je Schale (erfunden)
+            header: ["Tag", "Schale 1 (feucht)", "Schale 2 (trocken)"]
+            rowHeaders: true
+            rows:
+              - ["Tag 1", "0 gekeimt", "0 gekeimt"]
+              - ["Tag 2", "6 gekeimt", "0 gekeimt"]
+              - ["Tag 3", "12 gekeimt", "0 gekeimt"]
+              - ["Tag 5", "18 gekeimt", "0 gekeimt"]
+          - type: text
+            text: Beide Schalen standen gleich hell und gleich warm. Nur das Wasser war verschieden.
+        options:
+          - text: Das Licht war in beiden Schalen gleich, über Licht sagt der Versuch nichts.
+            correct: true
+            info: Nur das Wasser wurde geändert. Nur für das Wasser gilt das Ergebnis.
+          - text: Es sind zu wenige Samen, mit 20 Samen kann man nichts sagen.
+            correct: false
+            info: "Der Unterschied ist groß: 18 gegen 0."
+          - text: Nichts, denn die Samen keimten ja im Hellen.
+            correct: false
+            info: Es keimte nur in der feuchten Schale, obwohl es in beiden gleich hell war.
+          - text: Kressesamen brauchen gar kein Licht, das weiß man sicher.
+            correct: false
+            info: Das zeigt dieser Versuch nicht. Dafür bräuchte man einen Versuch nur mit Licht.
+        explanation: Aus einem Versuch folgt nur etwas über die Variable.
+      - type: single-choice
+        id: erde-noetig
+        text: Ein Kind keimt je 20 Kressesamen in drei Schalen. Alles ist gleich, nur das Material ist verschieden. Was zeigt der Versuch über Erde?
+        material:
+          - type: table
+            caption: Beispielwerte nach fünf Tagen (erfunden)
+            header: ["Material", "Gekeimte Samen von 20"]
+            rowHeaders: true
+            rows:
+              - ["Feuchte Watte", "18"]
+              - ["Feuchte Blumenerde", "18"]
+              - ["Feuchter Sand", "17"]
+        options:
+          - text: Kressesamen brauchen zum Keimen keine Erde, in Watte keimen fast so viele.
+            correct: true
+            info: In allen drei Schalen keimen fast gleich viele Samen.
+          - text: Erde ist besser, denn dort sind am meisten Samen gekeimt.
+            correct: false
+            info: 18 von 20 in Erde und in Watte ist praktisch dasselbe.
+          - text: Sand ist schlecht, weil dort weniger Samen keimten.
+            correct: false
+            info: 17 statt 18 ist kein deutlicher Unterschied.
+        explanation: Samen brauchen zum Keimen Wasser, Wärme und Luft, nicht unbedingt Erde.
+      # ordering+ (Keimstadien: Bilder und Ziehen, sobald der neue Block da ist)
+      - type: ordering
+        id: keimstadien
+        text: "Bringe die Stadien der Keimung in die richtige Reihenfolge."
+        items:
+          - Der trockene Samen quillt mit Wasser auf.
+          - Die Samenschale platzt, und die Keimwurzel kommt heraus.
+          - Der Keimspross wächst nach oben, die Keimblätter entfalten sich.
+          - Die ersten richtigen Blätter (Laubblätter) wachsen.
+        explanation: Zuerst kommt das Wasser, dann bricht die Wurzel heraus, danach wächst der Spross, und zuletzt wachsen die ersten Laubblätter.
+  - type: section
+    id: rueckblick
+    title: Der Kreis ist geschlossen
+    blocks:
+      - type: text
+        text: Aus dem Samen ist wieder eine Pflanze geworden, so wie dein Kresse-Töpfchen vom Anfang. Im Lebenskreis sind jetzt alle Stationen geschafft, und er beginnt wieder von vorn.
+      - type: vue-component
+        component: Lebenskreis
+        props:
+          stufe: 7
+          ohneNeu: true
+          namen:
+            - Pflanze
+            - Blüte
+            - Bestäubung und Befruchtung
+            - Frucht und Samen
+            - Verbreitung
+            - Keimung
+            - Neue Pflanze
+          titel: Der Lebenskreis der Blütenpflanze
+          erreicht: geschafft
+          neu: jetzt neu
+          offen: kommt noch
+        nojs: |
+          Der Lebenskreis hat sieben Stationen: 1. Pflanze, 2. Blüte, 3. Bestäubung und Befruchtung, 4. Frucht und Samen,
+          5. Verbreitung, 6. Keimung und 7. Neue Pflanze. Alle sieben sind geschafft, der Kreis ist geschlossen.

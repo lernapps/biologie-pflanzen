@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/vielfalt
+title: "Blütenpflanzen: vom Samen zum Samen"
+intro: |
+  Auf dem Fensterbrett steht ein Töpfchen mit Kresse. Du begleitest die Pflanze durch ihren **Lebenskreis**:
+  von der Pflanze über die Blüte und den Samen bis zur neuen Pflanze und wieder von vorn. Der Lebenskreis ist dieser Weg im Kreis. Du siehst genau hin, zerlegst eine Blüte,
+  folgst dem Weg des Pollens und planst später einen Keimungsversuch.
+languages: [de]
+chapters: [bau, samen]
